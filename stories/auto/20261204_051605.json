@@ -1,0 +1,131 @@
+{
+  "title": "Max Hired A Guard Dog",
+  "topic": "Max rents a surprisingly lazy dog to guard the backyard.",
+  "scenes": [
+    {
+      "bg": "backyard",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Why is there a giant hound sleeping on my barbecue?",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "He is our new professional security consultant.",
+          "emotion": "smug",
+          "pose": "hips"
+        },
+        {
+          "who": "dad",
+          "text": "He is drooling directly on my burger patties!",
+          "emotion": "angry",
+          "pose": "up",
+          "sfx": "crash"
+        },
+        {
+          "who": "max",
+          "text": "Security comes at a high price, Dad.",
+          "emotion": "neutral",
+          "pose": "idle"
+        },
+        {
+          "who": "dad",
+          "text": "He just snored so loud the fence rattled!",
+          "emotion": "shocked",
+          "pose": "hips",
+          "react": {
+            "max": "happy"
+          }
+        },
+        {
+          "who": "max",
+          "text": "That was an intimidation tactic.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Gary, stop shouting. I hired the dog.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "dad",
+          "text": "You hired the burger-sleeping monster?",
+          "emotion": "shocked",
+          "pose": "up"
+        },
+        {
+          "who": "mom",
+          "text": "He guards the fridge from your midnight snacks.",
+          "emotion": "happy",
+          "pose": "idle"
+        },
+        {
+          "who": "dad",
+          "text": "So my own wife locked me out of the kitchen?",
+          "emotion": "sad",
+          "pose": "hips",
+          "sfx": "slide_down"
+        },
+        {
+          "who": "max",
+          "text": "Smart asset allocation. Zero percent risk.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Mom Hired A Guard Dog 🐕 #shorts #cartoon",
+    "description": "Max found a new security expert. Dad is not invited to the kitchen. 😂\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "dog"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Kenapa ada anjing raksasa tidur di atas pemanggang barbekyuku?\nMax: Dia konsultan keamanan profesional baru kita.\nDad: Dia ngiler pas di atas patty burgerku!\nMax: Keamanan itu harganya mahal, Ayah.\nDad: Dia baru saja mendengkur begitu keras sampai pagar bergetar!\nMax: Itu taktik intimidasi.\nMom: Gary, berhenti berteriak. Aku yang menyewa anjing itu.\nDad: Kamu menyewa monster yang tidur di burger?\nMom: Dia menjaga kulkas dari camilan tengah malammu.\nDad: Jadi istriku sendiri mengunci dapur dariku?\nMax: Alokasi aset yang cerdas. Risiko nol persen.",
+    "kenapa_lucu": "Guyonan ini berpusat pada hubungan rumah tangga yang relatable dan penggunaan jargon korporat seperti 'konsultan keamanan' dan 'alokasi aset' untuk situasi yang konyol. Penonton Barat menyukai sindiran halus tentang diet malam hari dan dinamika keluarga di mana sang Ibu selalu selangkah lebih maju.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara dengkuran bass yang menggetarkan layar di detik pertama untuk memperkuat hook.",
+    "lolos": true
+  }
+}
