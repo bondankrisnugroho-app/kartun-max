@@ -65,6 +65,10 @@ WRITE ONE EPISODE. Rules:
 8. "title": short clickable title max 6 words. "topic": one sentence summary.
 9. "youtube": {"title": max 70 chars incl. 1 emoji and #shorts, "description": 1-2 lines + 4-6 hashtags,
    "tags": 6-10 tags}.
+10. VISUAL LIMIT (very important): the viewer ONLY sees Max, Dad, Mom and the room background.
+   No other people, animals, objects or props are ever shown. Never build a joke on SEEING something.
+   Other things may only be talked about as being off-screen ("the dog is in the garage",
+   "I sold it this morning"). The comedy must work through dialogue and the characters' reactions.
 Output ONLY valid JSON, no markdown.
 """
 
@@ -142,6 +146,8 @@ Score each 1-10:
 - twist: is there a clever reversal, not just a predictable joke?
 - clarity: easy to understand for viewers whose English is a second language? No obscure references?
 - characters: Max = calm smug genius, Dad = lazy and easily fooled, Mom = smartest, wins in the end?
+  The video only shows these 3 characters and a room. If the joke needs the viewer to SEE an animal,
+  object or another person, give "clarity" at most 4.
 
 Answer ONLY JSON:
 {
