@@ -1,0 +1,127 @@
+{
+  "title": "Max Sold Dad's Recliner",
+  "topic": "Max sells Dad's favorite chair online",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Max! Where is my recliner?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Okay. I have good news and bad news.",
+          "emotion": "smug",
+          "pose": "hips"
+        },
+        {
+          "who": "dad",
+          "text": "Bad news. Now.",
+          "emotion": "angry",
+          "pose": "hips"
+        },
+        {
+          "who": "max",
+          "text": "I sold your chair online.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "You did WHAT?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "crash",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "Good news! I got eighty bucks and a trampoline!",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "boing",
+          "action": "jump"
+        },
+        {
+          "who": "dad",
+          "text": "That chair knew the shape of my soul, Max.",
+          "emotion": "sad",
+          "pose": "idle",
+          "sfx": "slide_down"
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Gary, relax. I'm the one who bought it.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "dad",
+          "text": "Linda?! You bought my chair... from our son?!",
+          "emotion": "shocked",
+          "pose": "point",
+          "zoom": true
+        },
+        {
+          "who": "mom",
+          "text": "He gave me the family discount. Eighty bucks.",
+          "emotion": "happy",
+          "pose": "idle"
+        },
+        {
+          "who": "dad",
+          "text": "So we lost eighty dollars AND a chair!",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {
+            "max": "smug",
+            "mom": "happy"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Correct. Welcome to capitalism, Dad.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "My Kid Sold Dad's Recliner 😂 #shorts #cartoon",
+    "description": "Max had a business idea. Dad did not approve. Mom had other plans. 😂\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts"
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "title": "Max Monetized the Thermostat",
+  "topic": "Max turns the house thermostat into a pay-to-use subscription service.",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Max, why is the thermostat demanding my credit card?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "It's called microtransactions, Dad. Seventy degrees costs two dollars.",
+          "emotion": "smug",
+          "pose": "hips"
+        },
+        {
+          "who": "dad",
+          "text": "I am freezing! I am wearing three bathrobes!",
+          "emotion": "angry",
+          "pose": "up",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "Fleece blankets are currently fifty percent off in my bedroom.",
+          "emotion": "neutral",
+          "pose": "point",
+          "sfx": "ding"
+        },
+        {
+          "who": "dad",
+          "text": "This is my house! I pay the mortgage!",
+          "emotion": "angry",
+          "pose": "hips",
+          "sfx": "crash"
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Gary, stop yelling. I bought the executive bundle.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "dad",
+          "text": "You paid our ten-year-old for heat?!",
+          "emotion": "shocked",
+          "pose": "point",
+          "zoom": true
+        },
+        {
+          "who": "mom",
+          "text": "No. I paid him ten dollars to freeze you out.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {
+            "dad": "sad"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Wait, so who controls the temperature now?!",
+          "emotion": "shocked",
+          "pose": "up"
+        },
+        {
+          "who": "max",
+          "text": "Technically, Mom owns fifty-one percent of household voting shares.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Monetized The Thermostat 🥶 #shorts",
+    "description": "Dad just wanted to stay warm, but Max instituted microtransactions. Mom made the winning bid.\n\n#cartoon #funny #animation #familycomedy #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "humor"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 10,
+      "characters": 9
+    },
+    "total": 43,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Max, kenapa termostat meminta kartu kreditku?!\nMax: Namanya transaksi mikro, Ayah. Suhu tujuh puluh derajat harganya dua dolar.\nDad: Aku kedinginan! Aku memakai tiga jubah mandi!\nMax: Selimut bulu sedang diskon lima puluh persen di kamarku.\nDad: Ini rumahku! Aku yang bayar cicilan!\nMom: Gary, berhenti berteriak. Aku sudah beli paket eksekutif.\nDad: Kamu bayar anak sepuluh tahun kita untuk pemanas?!\nMom: Tidak. Aku bayar dia sepuluh dolar untuk membekukanmu.\nDad: Tunggu, jadi siapa yang mengontrol suhu sekarang?!\nMax: Secara teknis, Ibu memiliki lima puluh satu persen saham suara rumah tangga.",
+    "kenapa_lucu": "Lelucon ini memparodikan tren monetisasi game modern (seperti mikrotransaksi) yang diterapkan pada fasilitas rumah tangga dasar yang sangat relatable bagi penonton barat. Twist di mana Ibu, yang biasanya dianggap pasif, ternyata menyogok anak mereka untuk melawan Ayah memberikan kepuasan komedik yang kuat.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara 'cha-ching' kasir saat Max menyebutkan transaksi mikro untuk mempertegas punchline.",
+    "lolos": true
+  }
+}

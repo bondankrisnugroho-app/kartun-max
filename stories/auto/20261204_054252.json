@@ -1,0 +1,137 @@
+{
+  "title": "Max Charges For Family Advice",
+  "topic": "Max opens a professional consultancy business charging his parents for basic life advice.",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Why is there a legal contract on the kitchen table, Max?",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Consultancy services ain't free, Dad. I charge per word.",
+          "emotion": "smug",
+          "pose": "hips"
+        },
+        {
+          "who": "dad",
+          "text": "I am your father! I demand free advice immediately!",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "crash"
+        },
+        {
+          "who": "max",
+          "text": "Family discounts expired at noon. That outburst cost ten dollars.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Ten dollars?! For complaining about a contract?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "Plus a service fee for raising your voice at me.",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Gary, stop arguing. I already hired him this morning.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "dad",
+          "text": "You hired our ten-year-old son as a professional consultant?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "zoom": true
+        },
+        {
+          "who": "mom",
+          "text": "Yes. He advised me to invest our savings in snacks.",
+          "emotion": "happy",
+          "pose": "idle"
+        },
+        {
+          "who": "dad",
+          "text": "That is the worst financial advice in human history!",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {
+            "max": "smug",
+            "mom": "happy"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Actually, snack futures are up twelve percent since breakfast.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Son Charges Parents For Advice 💼😂 #shorts #funny",
+    "description": "Max starts a consulting business at home. Dad is furious. Mom is already invested. 😂\n\n#cartoon #animation #funny #comedy #shorts #family",
+    "tags": [
+      "cartoon",
+      "animated sitcom",
+      "funny shorts",
+      "family comedy",
+      "animation",
+      "comedy",
+      "kids",
+      "parents"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 10
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Kenapa ada kontrak hukum di meja dapur, Max?\nMax: Jasa konsultasi tidak gratis, Ayah. Aku mengenakan biaya per kata.\nDad: Aku ayahmu! Aku menuntut saran gratis sekarang juga!\nMax: Diskon keluarga kedaluwarsa jam dua belas siang tadi. Ledakan emosi itu berbiaya sepuluh dolar.\nDad: Sepuluh dolar?! Hanya untuk mengeluhkan kontrak?!\nMax: Ditambah biaya layanan karena membentakku.\nMom: Gary, berhenti berdebat. Aku sudah mempekerjakannya pagi ini.\nDad: Kamu mempekerjakan anak kita yang berumur sepuluh tahun sebagai konsultan profesional?!\nMom: Ya. Dia menyarankanku untuk menginvestasikan tabungan kita ke makanan ringan.\nDad: Itu adalah nasihat finansial terburuk dalam sejarah umat manusia!\nMax: Sebenarnya, masa depan makanan ringan naik dua belas persen sejak sarapan.",
+    "kenapa_lucu": "Humor ini bersumber dari dinamika keluarga sitkom klasik di mana anak yang terlalu pintar memperdaya ayahnya yang malas, sementara sang ibu keluar sebagai pemenang yang cerdik. Penonton Barat menyukai sindiran tajam tentang kapitalisme modern dan birokrasi yang diterapkan pada hubungan keluarga.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara kasir (ding!) setiap kali Max menyebutkan biaya tambahan untuk mempertegas komedinya secara visual dan audio.",
+    "lolos": true
+  }
+}
