@@ -1,0 +1,93 @@
+name: Kartun Harian
+
+on:
+  schedule:
+    - cron: "0 23 * * *"        # 23:00 UTC = 06:00 WIB setiap hari
+  workflow_dispatch:            # tombol "Run workflow" manual
+    inputs:
+      topic:
+        description: "Topik cerita (kosongkan = dipilih AI)"
+        required: false
+      count:
+        description: "Jumlah video"
+        required: false
+        default: "1"
+
+permissions:
+  contents: write
+
+jobs:
+  make-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ffmpeg & library
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2
+          pip install -r requirements.txt
+
+      - name: Cache model suara
+        id: cache-models
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0
+
+      - name: Download model suara Kokoro (sekali saja)
+        if: steps.cache-models.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models
+          curl -sL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sL -o models/voices-v1.0.bin  https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+
+      - name: Download font subtitle
+        run: |
+          mkdir -p fonts
+          curl -sL -o fonts/LuckiestGuy-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/apache/luckiestguy/LuckiestGuy-Regular.ttf
+
+      - name: Buat cerita + render video + kirim ke Telegram
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          MIN_SCORE: ${{ vars.MIN_SCORE || '33' }}
+          CANDIDATES: ${{ vars.CANDIDATES || '3' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          STORY_TOPIC: ${{ github.event.inputs.topic }}
+          VIDEO_COUNT: ${{ github.event.inputs.count || vars.VIDEO_COUNT || '2' }}
+        run: python run_daily.py
+
+      - name: Terbitkan video sebagai GitHub Release (link publik untuk vidIQ)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="video-$(date -u +%Y%m%d)-${{ github.run_number }}"
+          gh release create "$TAG" output/*.mp4 output/*.json \
+            --title "Video $(date -u +%Y-%m-%d) #${{ github.run_number }}" \
+            --notes "Dibuat otomatis. Belum diposting." --repo "${{ github.repository }}"
+
+      - name: Simpan video (bisa diunduh dari tab Actions, 7 hari)
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_number }}
+          path: |
+            output/*.mp4
+            output/*.json
+          retention-days: 7
+
+      - name: Simpan riwayat topik
+        run: |
+          git config user.name "cartoon-bot"
+          git config user.email "cartoon-bot@users.noreply.github.com"
+          git add history.json || true
+          git add used_bank.json 2>/dev/null || true
+          git add stories/auto 2>/dev/null || true
+          git commit -m "Riwayat cerita ${{ github.run_number }}" || echo "tidak ada perubahan"
+          git push
