@@ -321,7 +321,7 @@ def draw_mom(expr, mouth, blink, pose, look):
 
 
 # ============================================================== RENDERING
-@lru_cache(maxsize=4096)
+@lru_cache(maxsize=400)   # dibatasi supaya memori GitHub tidak penuh
 def render(key, expr="neutral", mouth=0, blink=False, pose="idle", look=0, scale=1.0):
     """Kembalikan PIL.Image RGBA karakter (ukuran W x 900 * scale). Titik tengah karakter = W/2."""
     body = CHARACTERS[key]["draw"](expr, mouth, blink, pose, look)

@@ -276,6 +276,9 @@ def mix_audio(events, total):
 
 
 def render(story_path, out_path):
+    characters.render.cache_clear()       # bersihkan memori dari video sebelumnya
+    backgrounds.render.cache_clear()
+    import gc; gc.collect()
     story = validate(json.load(open(story_path, encoding="utf-8")))
     events, total = build_timeline(story)
     if total > MAX_SECONDS:

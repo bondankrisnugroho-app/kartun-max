@@ -39,8 +39,11 @@ def telegram(method, fields, files=None):
     body += f"--{boundary}--\r\n".encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=body,
                                  headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
-    with urllib.request.urlopen(req, timeout=300) as r:
-        print("[telegram]", method, r.status)
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            print("[telegram]", method, r.status)
+    except Exception as e:                      # Telegram error tidak boleh menggagalkan video
+        print("[telegram] gagal:", e)
 
 
 def backup_story():
@@ -65,7 +68,14 @@ def one_video(i):
             try:
                 story_path = generate_story.generate(os.environ.get("STORY_TOPIC") or None)
                 out = os.path.join(HERE, "output", os.path.basename(story_path).replace(".json", ".mp4"))
-                render.render(story_path, out)
+                try:
+                    render.render(story_path, out)
+                except render.StoryError:
+                    raise
+                except Exception:
+                    traceback.print_exc()
+                    print("[run] render gagal, coba sekali lagi...")
+                    render.render(story_path, out)
                 return story_path, out
             except render.StoryError as e:      # mis. durasi > 59 detik -> buat cerita baru
                 print(f"[run] cerita ditolak saat render: {e}")
