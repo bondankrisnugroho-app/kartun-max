@@ -1,0 +1,302 @@
+"""
+Render cerita JSON -> video MP4 vertikal (1080x1920, maks 59 detik).
+
+Pemakaian:
+    python render.py stories/001_recliner.json output/video.mp4
+"""
+import json
+import math
+import os
+import random
+import subprocess
+import sys
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+import audio
+import backgrounds
+import characters
+
+FPS = 30
+W, H = 1080, 1920
+FEET_Y = 1730
+MAX_SECONDS = 59.0
+GAP = 0.22          # jeda antar dialog (detik)
+HERE = os.path.dirname(os.path.abspath(__file__))
+FONT = os.path.join(HERE, "fonts", "LuckiestGuy-Regular.ttf")
+
+SLOTS = {1: ([540], 1.35), 2: ([290, 790], 1.22), 3: ([185, 540, 895], 1.02)}
+
+
+class StoryError(Exception):
+    pass
+
+
+# --------------------------------------------------------------- validasi
+def validate(story):
+    if not story.get("scenes"):
+        raise StoryError("cerita tidak punya scene")
+    for si, sc in enumerate(story["scenes"]):
+        if sc.get("bg") not in backgrounds.BACKGROUNDS:
+            raise StoryError(f"scene {si}: latar '{sc.get('bg')}' tidak dikenal")
+        cast = sc.get("cast", [])
+        if not 1 <= len(cast) <= 3 or any(c not in characters.CHARACTERS for c in cast):
+            raise StoryError(f"scene {si}: cast tidak valid {cast}")
+        for li, ln in enumerate(sc.get("lines", [])):
+            if ln.get("who") not in cast:
+                raise StoryError(f"scene {si} line {li}: '{ln.get('who')}' tidak ada di cast")
+            ln.setdefault("emotion", "neutral")
+            if ln["emotion"] not in characters.EXPRESSIONS:
+                ln["emotion"] = "neutral"
+            if ln.get("pose") not in ("idle", "point", "up", "hips"):
+                ln["pose"] = "idle"
+            if ln.get("sfx") and ln["sfx"] not in audio.SFX_NAMES:
+                ln["sfx"] = None
+            for k, v in list(ln.get("react", {}).items()):
+                if k not in cast or v not in characters.EXPRESSIONS:
+                    ln["react"].pop(k)
+    return story
+
+
+# --------------------------------------------------------------- timeline
+def build_timeline(story):
+    t = 0.3
+    events = []
+    for si, sc in enumerate(story["scenes"]):
+        if si > 0:
+            t += 0.25
+        for ln in sc["lines"]:
+            ch = characters.CHARACTERS[ln["who"]]
+            wav = audio.speak(ln["text"], ch["voice"])
+            dur = len(wav) / audio.SR
+            # amplitudo per frame -> bukaan mulut
+            hop = audio.SR // FPS
+            n = int(math.ceil(dur * FPS))
+            rms = np.array([np.sqrt(np.mean(wav[i * hop:(i + 1) * hop] ** 2) + 1e-9) for i in range(n)])
+            rms = rms / (rms.max() or 1)
+            levels = np.digitize(rms, [0.12, 0.35, 0.62])
+            events.append({"scene": si, "start": t, "end": t + dur, "wav": wav, "levels": levels, **ln})
+            t += dur + GAP
+    total = t + 0.9
+    return events, total
+
+
+# --------------------------------------------------------------- caption
+def _chunks(text):
+    words = text.split()
+    chunks, cur = [], []
+    for w in words:
+        if cur and (len(cur) >= 4 or len(" ".join(cur + [w])) > 22):
+            chunks.append(cur)
+            cur = []
+        cur.append(w)
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+class Captioner:
+    def __init__(self):
+        self.font = ImageFont.truetype(FONT, 92)
+        self.title_font = ImageFont.truetype(FONT, 70)
+        self.cache = {}
+
+    def word_index(self, ev, t):
+        words = ev["text"].split()
+        weights = np.array([len(w) + 2 for w in words], float)
+        cum = np.cumsum(weights) / weights.sum() * (ev["end"] - ev["start"])
+        k = int(np.searchsorted(cum, t - ev["start"]))
+        return min(k, len(words) - 1)
+
+    def layer(self, ev, wi):
+        key = (id(ev), wi)
+        if key in self.cache:
+            return self.cache[key]
+        chunks = _chunks(ev["text"])
+        acc, ci, wci = 0, 0, 0
+        for i, c in enumerate(chunks):
+            if wi < acc + len(c):
+                ci, wci = i, wi - acc
+                break
+            acc += len(c)
+        words = chunks[ci]
+        img = Image.new("RGBA", (W, 260), (0, 0, 0, 0))
+        d = ImageDraw.Draw(img)
+        font = self.font
+        space = 40
+        widths = [d.textlength(w.upper(), font=font) for w in words]
+        full = sum(widths) + space * (len(words) - 1)
+        if full > W - 70:                       # kecilkan otomatis bila terlalu lebar
+            font = ImageFont.truetype(FONT, int(92 * (W - 70) / full))
+            space = 32
+            widths = [d.textlength(w.upper(), font=font) for w in words]
+        x = (W - (sum(widths) + space * (len(words) - 1))) / 2
+        color = characters.CHARACTERS[ev["who"]]["color"]
+        for i, w in enumerate(words):
+            fill = color if i == wci else "#ffffff"
+            d.text((x, 130), w.upper(), font=font, fill=fill, stroke_width=11, stroke_fill="#111111", anchor="lm")
+            x += widths[i] + space
+        self.cache[key] = img
+        return img
+
+    def title(self, text):
+        if "title" in self.cache:
+            return self.cache["title"]
+        img = Image.new("RGBA", (W, 200), (0, 0, 0, 0))
+        d = ImageDraw.Draw(img)
+        tw = d.textlength(text.upper(), font=self.title_font)
+        pad = 34
+        d.rounded_rectangle(((W - tw) / 2 - pad, 40, (W + tw) / 2 + pad, 160), 30, fill="#ffd23f", outline="#111111", width=8)
+        d.text((W / 2, 102), text.upper(), font=self.title_font, fill="#111111", anchor="mm")
+        self.cache["title"] = img
+        return img
+
+
+# --------------------------------------------------------------- frames
+def _ease(x):
+    x = max(0.0, min(1.0, x))
+    return x * x * (3 - 2 * x)
+
+
+def render_frames(story, events, total, pipe):
+    cap = Captioner()
+    rng = random.Random(42)
+    # jadwal kedip mata per karakter
+    blinks = {}
+    for k in characters.CHARACTERS:
+        s, tt = set(), rng.uniform(0.5, 2.0)
+        while tt < total:
+            f0 = int(tt * FPS)
+            s.update({f0, f0 + 1, f0 + 2})
+            tt += rng.uniform(2.0, 4.5)
+        blinks[k] = s
+
+    nframes = int(total * FPS)
+    state = {}          # ekspresi/pose bertahan per karakter
+    cur_scene = -1
+    title = story.get("title", "")
+    for fi in range(nframes):
+        t = fi / FPS
+        # event aktif = event terakhir yang sudah mulai
+        ev = None
+        for e in events:
+            if e["start"] <= t:
+                ev = e
+            else:
+                break
+        si = ev["scene"] if ev else 0
+        if si != cur_scene:
+            cur_scene = si
+            state = {c: {"expr": "neutral", "pose": "idle"} for c in story["scenes"][si]["cast"]}
+        scene = story["scenes"][si]
+        cast = scene["cast"]
+        xs, scale = SLOTS[len(cast)]
+        speaking = ev is not None and ev["start"] <= t < ev["end"]
+
+        if ev:
+            state[ev["who"]] = {"expr": ev["emotion"], "pose": ev["pose"]}
+            for k, v in ev.get("react", {}).items():
+                state[k]["expr"] = v
+
+        frame = backgrounds.render(scene["bg"]).copy()
+        spk_x = None
+        for ci, key in enumerate(cast):
+            cx = xs[ci]
+            st = state[key]
+            pose = st["pose"]
+            if not (ev is not None and ev["who"] == key and t < ev["end"] + 0.4) and pose in ("point", "up"):
+                pose = "idle"                   # tangan turun lagi setelah selesai bicara
+            if pose == "point" and cx > 540:
+                pose = "point_l"
+            mouth = 0
+            dy = 0
+            is_spk = ev is not None and ev["who"] == key
+            if is_spk:
+                spk_x = cx
+                if speaking:
+                    li = min(int((t - ev["start"]) * FPS), len(ev["levels"]) - 1)
+                    mouth = int(ev["levels"][li])
+                    dy = -10 * abs(math.sin(2 * math.pi * 1.6 * (t - ev["start"])))
+                if ev.get("action") == "jump" and t - ev["start"] < 0.6:
+                    dy -= 170 * math.sin(math.pi * (t - ev["start"]) / 0.6)
+            # arah pandang: ke pembicara, pembicara melihat ke tengah
+            if is_spk or ev is None:
+                look = 1 if cx < 540 else (-1 if cx > 540 else 0)
+            else:
+                sx = xs[cast.index(ev["who"])]
+                look = 1 if sx > cx else -1
+            blink = fi in blinks[key]
+            img = characters.render(key, st["expr"], mouth, blink, pose, look, scale)
+            frame.alpha_composite(img, (int(cx - img.width / 2), int(FEET_Y - 880 * scale + dy)))
+
+        # kamera zoom ke pembicara
+        if ev is not None and ev.get("zoom") and t < ev["end"] + GAP:
+            z = 1 + 0.32 * _ease((t - ev["start"]) / 0.25)
+            fx = spk_x
+            fy = FEET_Y - 620 * scale
+            cw, chh = W / z, H / z
+            x0 = min(max(fx - cw / 2, 0), W - cw)
+            y0 = min(max(fy - chh * 0.55, 0), H - chh)
+            frame = frame.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + chh))
+        # getar layar
+        if ev is not None and ev.get("action") == "shake" and t - ev["start"] < 0.7:
+            ox, oy = rng.randint(-22, 22), rng.randint(-22, 22)
+            frame = Image.Image.transform(frame, frame.size, Image.AFFINE, (1, 0, ox, 0, 1, oy), fillcolor="#000000")
+
+        # judul (2,5 detik pertama) + subtitle
+        if t < 2.5 and title:
+            frame.alpha_composite(cap.title(title), (0, 230))
+        if speaking:
+            frame.alpha_composite(cap.layer(ev, cap.word_index(ev, t)), (0, 430))
+        pipe.write(frame.convert("RGB").tobytes())
+
+
+# --------------------------------------------------------------- audio mix
+def mix_audio(events, total):
+    n = int(total * audio.SR) + audio.SR
+    voice = np.zeros(n, np.float32)
+    fx = np.zeros(n, np.float32)
+    for e in events:
+        s = int(e["start"] * audio.SR)
+        voice[s:s + len(e["wav"])] += e["wav"]
+        if e.get("sfx"):
+            x = audio.sfx(e["sfx"])
+            at = e["end"] if e["sfx"] in ("rimshot", "slide_down", "fart") else e["start"]
+            s2 = int(at * audio.SR)
+            fx[s2:s2 + len(x)] += x[: max(0, n - s2)]
+    mus = audio.music(n / audio.SR)
+    # ducking: musik mengecil saat ada suara
+    env = np.convolve(np.abs(voice), np.ones(2400) / 2400, mode="same")
+    duck = np.where(env > 0.02, 0.07, 0.16)
+    duck = np.convolve(duck, np.ones(4800) / 4800, mode="same")
+    out = voice + fx * 0.8 + mus * duck
+    out = out / max(1.0, np.max(np.abs(out)) / 0.95)
+    return out[: int(total * audio.SR)]
+
+
+def render(story_path, out_path):
+    story = validate(json.load(open(story_path, encoding="utf-8")))
+    events, total = build_timeline(story)
+    if total > MAX_SECONDS:
+        raise StoryError(f"durasi {total:.1f} detik > {MAX_SECONDS} detik, cerita terlalu panjang")
+    os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
+    wav_path = out_path + ".wav.f32"
+    mix_audio(events, total).astype(np.float32).tofile(wav_path)
+    cmd = ["ffmpeg", "-y", "-v", "error",
+           "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "pipe:0",
+           "-f", "f32le", "-ar", str(audio.SR), "-ac", "1", "-i", wav_path,
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out_path]
+    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    render_frames(story, events, total, p.stdin)
+    p.stdin.close()
+    if p.wait() != 0:
+        raise RuntimeError("ffmpeg gagal")
+    os.remove(wav_path)
+    print(f"OK {out_path}  ({total:.1f} detik)")
+    return total
+
+
+if __name__ == "__main__":
+    render(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "output/video.mp4")
