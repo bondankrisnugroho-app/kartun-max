@@ -77,7 +77,8 @@ def load_history():
 
 
 def build_prompt(topic=None):
-    example = json.load(open(os.path.join(HERE, "stories", "bank", "001_recliner.json"), encoding="utf-8"))
+    import bank
+    example = bank.STORIES["001_recliner.json"]
     past = [h["topic"] for h in load_history()][-80:]
     p = SERIES_BIBLE + RULES
     p += "\nEXAMPLE EPISODE (copy the format, NOT the joke):\n" + json.dumps(example, ensure_ascii=False)

@@ -44,13 +44,17 @@ def telegram(method, fields, files=None):
 
 
 def backup_story():
+    import bank
     used = json.load(open(USED_BANK)) if os.path.exists(USED_BANK) else []
-    for f in sorted(glob.glob(os.path.join(HERE, "stories", "bank", "*.json"))):
-        name = os.path.basename(f)
+    for name, story in bank.STORIES.items():
         if name not in used:
             used.append(name)
             json.dump(used, open(USED_BANK, "w"), indent=2)
-            return f
+            d = os.path.join(HERE, "stories", "auto")
+            os.makedirs(d, exist_ok=True)
+            path = os.path.join(d, "bank_" + name)
+            json.dump(story, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+            return path
     return None
 
 
