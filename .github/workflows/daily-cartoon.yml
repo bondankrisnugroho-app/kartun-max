@@ -2,7 +2,8 @@ name: Kartun Harian
 
 on:
   schedule:
-    - cron: "0 23 * * *"        # 23:00 UTC = 06:00 WIB setiap hari
+    - cron: "17 22 * * *"       # 05:17 WIB (jadwal utama)
+    - cron: "47 23 * * *"       # 06:47 WIB (cadangan, dilewati kalau video hari ini sudah ada)
   workflow_dispatch:            # tombol "Run workflow" manual
     inputs:
       topic:
@@ -11,13 +12,32 @@ on:
       count:
         description: "Jumlah video"
         required: false
-        default: "1"
+        default: "2"
 
 permissions:
-  contents: write
+  contents: write               # untuk menyimpan riwayat topik agar tidak berulang
 
 jobs:
+  guard:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.cek.outputs.skip }}
+    steps:
+      - name: Cek apakah video hari ini sudah dibuat
+        id: cek
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && \
+             gh release list --repo "${{ github.repository }}" --limit 30 | grep -q "video-$(date -u +%Y%m%d)-"; then
+            echo "Video hari ini sudah ada, dilewati."; echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
   make-video:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
