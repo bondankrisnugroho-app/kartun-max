@@ -1,0 +1,132 @@
+{
+  "title": "Max Outsources His Chores",
+  "topic": "Max hires the neighbor's kid to do his chores for a profit.",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Max! Why is the neighbor's kid mowing our lawn?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "I outsourced my chores to boost operational efficiency.",
+          "emotion": "smug",
+          "pose": "hips"
+        },
+        {
+          "who": "dad",
+          "text": "I pay YOU ten dollars to do that!",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "crash",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "And I pay him five. That is pure profit.",
+          "emotion": "happy",
+          "pose": "point"
+        },
+        {
+          "who": "dad",
+          "text": "You cannot exploit child labor in my backyard!",
+          "emotion": "angry",
+          "pose": "hips",
+          "sfx": "slide_down",
+          "react": {
+            "max": "smug"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Gary, relax. The yard has never looked better.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "dad",
+          "text": "Linda, our son is running an illegal landscaping cartel!",
+          "emotion": "shocked",
+          "pose": "up",
+          "zoom": true
+        },
+        {
+          "who": "mom",
+          "text": "Actually, Timmy pays me three dollars for equipment rental.",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "ding"
+        },
+        {
+          "who": "dad",
+          "text": "Wait! So who is the only one losing money?!",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {
+            "mom": "smug",
+            "max": "happy"
+          }
+        },
+        {
+          "who": "max",
+          "text": "You, Dad. Welcome to middle management.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Outsources His Chores 😂 #shorts",
+    "description": "Max found a clever way to avoid mowing the lawn, but Dad isn't having it. Until Mom drops the hammer. 😂\n\n#cartoon #funny #animation #shorts #comedy",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "dad moments",
+      "sitcom"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 9,
+      "clarity": 9,
+      "characters": 10
+    },
+    "total": 44,
+    "verdict": "LAYAK",
+    "terjemahan": "Ayah: Max! Kenapa anak tetangga yang motong rumput halaman kita?!\nMax: Aku mengalihdayakan tugasku demi meningkatkan efisiensi operasional.\nAyah: Aku bayar KAMU sepuluh dolar buat ngerjain itu!\nMax: Dan aku bayar dia lima dolar. Itu keuntungan murni.\nAyah: Kamu nggak bisa mengeksploitasi pekerja anak di halaman belakangku!\nIbu: Gary, santai. Halamannya nggak pernah terlihat sebagus ini.\nAyah: Linda, anak kita menjalankan kartel pertamanan ilegal!\nIbu: Sebenarnya, Timmy membayar Ibu tiga dolar untuk sewa peralatan.\nAyah: Tunggu! Jadi siapa satu-satunya orang yang rugi di sini?!\nMax: Ayah. Selamat datang di manajemen tingkat menengah.",
+    "kenapa_lucu": "Lelucon ini mengeksekusi sindiran korporat dan kapitalisme ke dalam ranah domestik keluarga dengan sangat cerdas. Penonton Barat menyukai dinamika saat Max bersikap seperti CEO dingin, namun twist terbaik datang dari Ibu yang diam-diam memonetisasi alat rumput, menjadikan Ayah satu-satunya korban sistem ekonomi rumah tangganya sendiri.",
+    "risiko": "-",
+    "saran": "Beri jeda hening sekitar setengah detik sebelum kalimat terakhir Max agar punchline 'middle management' mendarat dengan dampak komedi yang lebih maksimal.",
+    "lolos": true
+  }
+}

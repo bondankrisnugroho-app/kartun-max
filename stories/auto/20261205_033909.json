@@ -1,0 +1,131 @@
+{
+  "title": "Max Sells the Home Wi-Fi",
+  "topic": "Max charges his parents a subscription fee to access the home Wi-Fi.",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Max, why is the Wi-Fi asking for my credit card?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Free trial expired, Gary. Welcome to the Premium Tier.",
+          "emotion": "smug",
+          "pose": "hips"
+        },
+        {
+          "who": "dad",
+          "text": "I pay eighty dollars a month for this internet!",
+          "emotion": "angry",
+          "pose": "hips"
+        },
+        {
+          "who": "max",
+          "text": "To the cable company. I manage local router distribution.",
+          "emotion": "neutral",
+          "pose": "point"
+        },
+        {
+          "who": "dad",
+          "text": "Change it back or you are grounded for life!",
+          "emotion": "angry",
+          "pose": "up",
+          "sfx": "crash",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "Grounding incurs a fifty-dollar server maintenance fee.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {
+            "dad": "shocked"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Just pay him, Gary. The Gold Package is fantastic.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "dad",
+          "text": "Linda?! You negotiated with our ten-year-old cyber-terrorist?!",
+          "emotion": "shocked",
+          "pose": "point",
+          "zoom": true
+        },
+        {
+          "who": "mom",
+          "text": "He threw in high-speed streaming for five bucks.",
+          "emotion": "happy",
+          "pose": "idle"
+        },
+        {
+          "who": "dad",
+          "text": "What do I get for five bucks?!",
+          "emotion": "sad",
+          "pose": "up"
+        },
+        {
+          "who": "max",
+          "text": "Guest Wi-Fi. It only loads printable tax forms.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "My Kid Monetized the Home Wi-Fi 📶 #shorts",
+    "description": "Max locked Dad out of the home internet. Mom found the VIP plan. 😂\n\n#cartoon #animation #funny #sitcom #shorts",
+    "tags": [
+      "cartoon",
+      "funny animation",
+      "sitcom",
+      "family comedy",
+      "shorts",
+      "wifi",
+      "funny shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 9,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 43,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Max, kenapa Wi-Fi minta nomor kartu kredit Ayah?!\nMax: Masa uji coba gratis sudah habis, Gary. Selamat datang di Tingkat Premium.\nDad: Ayah bayar delapan puluh dolar sebulan buat internet ini!\nMax: Itu ke perusahaan kabel. Aku yang kelola distribusi router lokal.\nDad: Balikin seperti semula atau kamu dihukum seumur hidup!\nMax: Hukuman dikenakan biaya pemeliharaan server sebesar lima puluh dolar.\nMom: Bayar saja dia, Gary. Paket Emas-nya luar biasa.\nDad: Linda?! Kamu bernegosiasi sama teroris siber kita yang baru sepuluh tahun?!\nMom: Dia kasih bonus streaming kecepatan tinggi cuma lima dolar.\nDad: Ayah dapat apa dengan lima dolar?!\nMax: Wi-Fi Tamu. Isinya cuma bisa memuat formulir pajak yang siap cetak.",
+    "kenapa_lucu": "Lelucon ini menyindir budaya langganan digital dan kapitalisme mikro korporat yang diterapkan secara absurd oleh anak berusia 10 tahun di rumahnya sendiri. Penonton Barat menyukai sindiran birokrasi ini, terutama kontras antara kepatuhan pragmatis Ibu dan nasib Ayah yang cuma diberi akses ke 'formulir pajak'.",
+    "risiko": "-",
+    "saran": "Beri jeda ketukan komedi (beat) sebelum Max mengucapkan 'Guest Wi-Fi' agar pukulan sarkasmenya terasa lebih tajam.",
+    "lolos": true
+  }
+}
