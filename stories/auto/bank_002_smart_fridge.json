@@ -1,0 +1,120 @@
+{
+  "title": "Max Hacked The Fridge",
+  "topic": "Max programs the smart fridge to lock Dad out of snacks",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Why is the fridge asking me for a password?!",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Security upgrade. You're welcome.",
+          "emotion": "smug",
+          "pose": "hips"
+        },
+        {
+          "who": "dad",
+          "text": "Max, I just want my cheese.",
+          "emotion": "sad",
+          "pose": "idle"
+        },
+        {
+          "who": "max",
+          "text": "Cheese access is a premium feature. Five dollars a month.",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "ding"
+        },
+        {
+          "who": "dad",
+          "text": "I am NOT paying a subscription for my own cheese!",
+          "emotion": "angry",
+          "pose": "hips",
+          "action": "shake",
+          "sfx": "crash"
+        },
+        {
+          "who": "max",
+          "text": "Then try the free plan. You get one pickle a day.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {
+            "dad": "sad"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Gary, the password is 'I love my wife'.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "max",
+          "text": "Mom! How did you know?",
+          "emotion": "shocked",
+          "pose": "up",
+          "zoom": true
+        },
+        {
+          "who": "mom",
+          "text": "Who do you think sold you the fridge app, sweetie?",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "I love my wife! I love my wife!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "boing"
+        },
+        {
+          "who": "mom",
+          "text": "Wrong. It's case sensitive.",
+          "emotion": "smug",
+          "pose": "idle",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "My Son Put a Password on the Fridge 🧀 #shorts #cartoon",
+    "description": "Dad just wanted cheese. Max had a business model. Mom had the password. 😂\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "smart fridge"
+    ]
+  }
+}

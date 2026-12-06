@@ -1,0 +1,117 @@
+{
+  "title": "Dad Gets Fired",
+  "topic": "Max and Mom demote Dad to unpaid intern after a bad quarterly performance review",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "max",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Max, why did you send me a formal termination letter?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Gary, your fourth-quarter household performance was deeply unacceptable.",
+          "emotion": "smug",
+          "pose": "hips"
+        },
+        {
+          "who": "dad",
+          "text": "I am your father! You can't fire your father!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "Seven unapproved naps during yard work. The board voted.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "What board?! There is no board in this house!",
+          "emotion": "shocked",
+          "pose": "up"
+        },
+        {
+          "who": "mom",
+          "text": "Actually, there is. And the vote was unanimous, Gary.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "dad",
+          "text": "Linda! You voted to fire your own husband?!",
+          "emotion": "shocked",
+          "pose": "point",
+          "zoom": true
+        },
+        {
+          "who": "mom",
+          "text": "Not fired. You have been demoted to unpaid intern.",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "pop"
+        },
+        {
+          "who": "dad",
+          "text": "Do interns at least get Saturday barbecue privileges?!",
+          "emotion": "angry",
+          "pose": "hips",
+          "sfx": "slide_down"
+        },
+        {
+          "who": "max",
+          "text": "Interns clean the grill. Thank you for your service, Gary.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Dad Gets Fired From The Family 😂 #shorts",
+    "description": "Max and Mom conduct Dad's quarterly performance review with tragic results. 😂\n\n#cartoon #animation #funny #sitcom #shorts",
+    "tags": [
+      "cartoon",
+      "animated sitcom",
+      "funny animation",
+      "family comedy",
+      "shorts",
+      "max attacks",
+      "funny shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 7,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Max, kenapa kamu kirim surat pemecatan resmi ke Ayah?!\nMax: Gary, performa rumah tanggamu di kuartal keempat sangat tidak memuaskan.\nDad: Aku ayahmu! Kamu nggak bisa memecat ayahmu sendiri!\nMax: Tujuh kali tidur siang tanpa izin saat kerja bakti halaman. Dewan direksi sudah mengambil voting.\nDad: Dewan apaan?! Nggak ada dewan direksi di rumah ini!\nMom: Sebenarnya ada. Dan voting-nya suara bulat, Gary.\nDad: Linda! Kamu ikut memilih untuk memecat suamimu sendiri?!\nMom: Bukan dipecat. Kamu diturunkan jabatannya jadi anak magang tanpa gaji.\nDad: Apakah anak magang setidaknya dapat jatah bakar-bakar daging hari Sabtu?!\nMax: Anak magang tugasnya membersihkan pemanggang. Terima kasih atas dedikasimu, Gary.",
+    "kenapa_lucu": "Lelucon ini berhasil karena memparodikan budaya birokrasi korporat yang kaku dan diterapkan secara dingin ke dalam dinamika keluarga. Penonton Barat menyukai kontras ketika seorang anak kecil memanggil ayahnya dengan nama depan dan memperlakukannya seperti karyawan pemalas yang performanya buruk.",
+    "risiko": "-",
+    "saran": "Di akhir dialog Mom, buat Mom memberikan papan nama bertuliskan 'Intern' atau celemek agar penghinaan visual terhadap Dad terasa lebih nyata.",
+    "lolos": true
+  }
+}

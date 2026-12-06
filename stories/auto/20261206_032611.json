@@ -1,0 +1,139 @@
+{
+  "title": "The Refrigerator Foreclosure",
+  "topic": "Max charges Dad storage fees for keeping leftovers in the fridge.",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Max, why did you charge my credit card forty dollars?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Storage fees. You parked your leftover meatloaf on shelf three.",
+          "emotion": "neutral",
+          "pose": "hips"
+        },
+        {
+          "who": "dad",
+          "text": "I own that refrigerator, Max! It is my food!",
+          "emotion": "angry",
+          "pose": "hips",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "You own the appliance. I control the airspace inside.",
+          "emotion": "smug",
+          "pose": "point"
+        },
+        {
+          "who": "dad",
+          "text": "That is not a real law! Where is my meatloaf?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "crash"
+        },
+        {
+          "who": "max",
+          "text": "Evicted. Repossessed and liquidated.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {
+            "dad": "sad"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Linda, our son foreclosed on my dinner!",
+          "emotion": "angry",
+          "pose": "point"
+        },
+        {
+          "who": "mom",
+          "text": "I know, Gary. I bought it at the foreclosure auction.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "dad",
+          "text": "You bought my own dinner back from our ten-year-old?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "zoom": true
+        },
+        {
+          "who": "mom",
+          "text": "Fifty percent discount. The free market is beautiful, Gary.",
+          "emotion": "happy",
+          "pose": "idle"
+        },
+        {
+          "who": "dad",
+          "text": "Can I please just have one single bite?!",
+          "emotion": "sad",
+          "pose": "hips",
+          "sfx": "slide_down"
+        },
+        {
+          "who": "max",
+          "text": "Fork rental starts at five dollars, sir.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Foreclosed on Dad's Leftovers 😂 #shorts",
+    "description": "Max charges Dad for fridge storage. Mom knows how to play the market. 😂\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "parenting",
+      "sitcom",
+      "relatable"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 8,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Max, kenapa kamu menagih kartu kreditku empat puluh dolar?!\nMax: Biaya penyimpanan. Ayah memarkir sisa meatloaf di rak nomor tiga.\nDad: Kulkas itu punyaku, Max! Itu makananku!\nMax: Ayah memang punya barangnya. Tapi aku yang mengendalikan ruang udaranya.\nDad: Itu bukan hukum sungguhan! Di mana meatloaf-ku?!\nMax: Digusur. Disita dan dilikuidasi.\nDad: Linda, anak kita menyita makan malamku!\nMom: Aku tahu, Gary. Aku membelinya di lelang sitaan.\nDad: Kamu membeli makan malamku sendiri dari bocah sepuluh tahun?!\nMom: Diskon lima puluh persen. Pasar bebas memang indah, Gary.\nDad: Boleh minta satu gigitan saja, kumohon?!\nMax: Biaya sewa garpu mulai dari lima dolar, Pak.",
+    "kenapa_lucu": "Lelucon ini berhasil karena menyindir birokrasi korporat dan absurditas kapitalisme yang diterapkan secara dingin oleh anak kecil. Penonton Barat sangat akrab dengan lelucon biaya tersembunyi (hidden fees), dan dinamika Mom yang bukannya membela suami malah ikut mengambil keuntungan diskon membuat komedinya semakin menggigit.",
+    "risiko": "Istilah finansial seperti 'foreclosure' dan 'liquidated' mungkin butuh sedikit pemahaman kosakata hukum, namun dinamika adegannya tetap sangat jelas.",
+    "saran": "Biarkan Mom yang menutup video dengan mematok harga sewa piring atau pisau, agar status Mom sebagai pemenang mutlak di akhir cerita tetap terjaga utuh.",
+    "lolos": true
+  }
+}
