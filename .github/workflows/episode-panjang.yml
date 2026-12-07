@@ -1,0 +1,99 @@
+name: Episode Panjang
+
+on:
+  schedule:
+    - cron: "37 22 * * 1,4"     # Selasa & Jumat 05:37 WIB (jadwal utama)
+    - cron: "7 0 * * 2,5"       # Selasa & Jumat 07:07 WIB (cadangan, dilewati kalau episode hari ini sudah ada)
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Topik episode (kosongkan = dipilih AI)"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.cek.outputs.skip }}
+    steps:
+      - name: Cek apakah episode hari ini sudah dibuat
+        id: cek
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TODAY=$(TZ=Asia/Jakarta date +%Y%m%d)
+          if [ "${{ github.event_name }}" = "schedule" ] && \
+             gh release list --repo "${{ github.repository }}" --limit 30 | grep -q "episode-$TODAY-"; then
+            echo "Episode hari ini sudah ada, dilewati."; echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  make-episode:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ffmpeg & library
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2
+          pip install -r requirements.txt
+
+      - name: Cache model suara
+        id: cache-models
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0
+
+      - name: Download model suara Kokoro (sekali saja)
+        if: steps.cache-models.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models
+          curl -sL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sL -o models/voices-v1.0.bin  https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+
+      - name: Download font
+        run: |
+          mkdir -p fonts
+          curl -sL -o fonts/LuckiestGuy-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/apache/luckiestguy/LuckiestGuy-Regular.ttf
+
+      - name: Tulis episode + render 8-10 menit + kirim ke Telegram
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          EPISODE_TOPIC: ${{ github.event.inputs.topic }}
+        run: python run_episode.py
+
+      - name: Terbitkan episode sebagai GitHub Release (link publik untuk vidIQ)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="episode-$(TZ=Asia/Jakarta date +%Y%m%d)-${{ github.run_number }}"
+          gh release create "$TAG" output/*.mp4 output/*.json output/*_thumb.jpg \
+            --title "Episode $(TZ=Asia/Jakarta date +%Y-%m-%d) #${{ github.run_number }}" \
+            --notes "Episode panjang otomatis. Belum diposting." --repo "${{ github.repository }}"
+
+      - name: Simpan riwayat episode
+        run: |
+          git config user.name "cartoon-bot"
+          git config user.email "cartoon-bot@users.noreply.github.com"
+          git add history_episodes.json 2>/dev/null || true
+          git add used_episode_bank.json 2>/dev/null || true
+          git add episodes 2>/dev/null || true
+          git commit -m "Riwayat episode ${{ github.run_number }}" || echo "tidak ada perubahan"
+          git pull --rebase -q || true
+          git push
