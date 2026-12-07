@@ -100,6 +100,16 @@ def sfx(name):
             tone = sum(np.sign(np.sin(2 * np.pi * f0 * h * t)) / h for h in (1, 2, 3))
             parts.append(tone * _env(len(t), r=d * 0.6) * 0.5)
         x = np.concatenate(parts)
+    elif name == "bark":             # gonggongan anjing (dibuat dari nol)
+        parts = []
+        for f0 in (520, 470):
+            t = _t(0.17)
+            f = f0 * np.exp(-t * 4)
+            tone = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.6 + np.sin(2 * np.pi * np.cumsum(f * 2) / SR) * 0.4
+            noise = rng.standard_normal(len(t)) * 0.35
+            parts.append((tone + noise) * _env(len(t), 0.004, 0.06))
+            parts.append(np.zeros(int(SR * 0.09)))
+        x = np.concatenate(parts)
     elif name == "fart":
         t = _t(0.7)
         f = 70 + 25 * np.sin(2 * np.pi * 7 * t) + rng.standard_normal(len(t)) * 8
@@ -110,7 +120,7 @@ def sfx(name):
     return (x * 0.6).astype(np.float32)
 
 
-SFX_NAMES = ["boing", "rimshot", "crash", "whoosh", "slide_down", "slide_up", "pop", "ding", "gasp", "fart"]
+SFX_NAMES = ["boing", "rimshot", "crash", "whoosh", "slide_down", "slide_up", "pop", "ding", "gasp", "fart", "bark"]
 
 
 # ---------------------------------------------------------------- MUSIK
