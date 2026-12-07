@@ -1,0 +1,135 @@
+{
+  "title": "Max Charges Dad For Walking Speed",
+  "topic": "Max implements a walking speed tax in the hallway.",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Why is there a toll booth in our hallway, Max?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "It is a dynamic corridor throughput tax, Dad.",
+          "emotion": "smug",
+          "pose": "hips"
+        },
+        {
+          "who": "dad",
+          "text": "I am walking to the kitchen for a sandwich!",
+          "emotion": "angry",
+          "pose": "up"
+        },
+        {
+          "who": "max",
+          "text": "And your current velocity is costing you two dollars.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "I refuse to pay to walk in my own house!",
+          "emotion": "angry",
+          "pose": "hips",
+          "sfx": "crash",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "Fine. Crawling is free, but it voids your warranty.",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Gary, stop crawling on the floor. It looks pathetic.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "dad",
+          "text": "Linda, I am saving money on hallway transit fees!",
+          "emotion": "shocked",
+          "pose": "point"
+        },
+        {
+          "who": "mom",
+          "text": "I own fifty percent of that toll booth, dear.",
+          "emotion": "happy",
+          "pose": "idle"
+        },
+        {
+          "who": "dad",
+          "text": "You are partners with our ten-year-old son?!",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {
+            "max": "smug",
+            "mom": "happy"
+          }
+        },
+        {
+          "who": "max",
+          "text": "She is the majority shareholder. Keep crawling, Dad.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Dad Pays For Walking 💸 #shorts #animation",
+    "description": "Max finds a new way to monetize family life. Mom approves. Dad crawls. 💸\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "comedy"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Kenapa ada gerbang tol di lorong rumah kita, Max?!\nMax: Ini adalah pajak kelancaran koridor dinamis, Ayah.\nDad: Ayah mau jalan ke dapur buat ambil sandwich!\nMax: Dan kecepatan gerak Ayah saat ini membuat Ayah harus bayar dua dolar.\nDad: Ayah menolak bayar cuma untuk jalan di rumah sendiri!\nMax: Baiklah. Merangkak itu gratis, tapi garansi Ayah jadi hangus.\nMom: Gary, berhenti merangkak di lantai. Kelihatan menyedihkan.\nDad: Linda, aku lagi menghemat biaya transit lorong!\nMom: Aku punya lima puluh persen saham gerbang tol itu, sayang.\nDad: Kamu bekerja sama dengan anak kita yang umur sepuluh tahun?!\nMax: Dia pemegang saham mayoritas. Lanjutkan merangkaknya, Ayah.",
+    "kenapa_lucu": "Lelucon ini berhasil karena mengeksploitasi kapitalisme korporat yang diterapkan secara absurd di lingkungan rumah tangga yang santai. Penonton Barat menyukai sindiran tentang biaya tersembunyi, pajak, dan pengkhianatan dalam pernikahan di mana sang ibu ternyata bergabung dengan anak mereka untuk memeras sang ayah.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara mesin pembaca kartu tol elektronik (BEEEP) saat Max menagih biaya agar visualisasinya lebih terasa.",
+    "lolos": true
+  }
+}

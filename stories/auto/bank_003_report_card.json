@@ -1,0 +1,110 @@
+{
+  "title": "Max Graded His Teacher",
+  "topic": "Max hides his bad report card by giving Dad a report card instead",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Dad, it's report card day. Here's yours.",
+          "emotion": "neutral",
+          "pose": "point",
+          "sfx": "pop"
+        },
+        {
+          "who": "dad",
+          "text": "MY report card?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "zoom": true,
+          "sfx": "gasp"
+        },
+        {
+          "who": "max",
+          "text": "Snack sharing: D minus. Dad jokes: F.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {
+            "dad": "sad"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "An F?! My jokes are legendary!",
+          "emotion": "angry",
+          "pose": "hips",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "Teacher's comment: 'Laughs at his own jokes. Alone.'",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "slide_down"
+        },
+        {
+          "who": "dad",
+          "text": "Wait. Where's YOUR report card?",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {
+            "max": "shocked"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "living_room",
+      "cast": [
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Looking for this? It was in the cereal box.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "max",
+          "text": "That's... a very old cereal box.",
+          "emotion": "sad",
+          "pose": "idle"
+        },
+        {
+          "who": "mom",
+          "text": "Max, you got a C in honesty.",
+          "emotion": "neutral",
+          "pose": "point"
+        },
+        {
+          "who": "max",
+          "text": "Technically, that's my best grade.",
+          "emotion": "smug",
+          "pose": "idle",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Kid Gives His Dad a Report Card 📝 #shorts #cartoon",
+    "description": "Max graded Dad before Dad could grade him. It didn't go as planned. 😂\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "report card",
+      "family comedy",
+      "shorts"
+    ]
+  }
+}
