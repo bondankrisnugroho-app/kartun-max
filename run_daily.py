@@ -63,7 +63,7 @@ def backup_story():
 
 def one_video(i):
     story_path = None
-    if os.environ.get("GEMINI_API_KEY"):
+    if os.environ.get("GEMINI_API_KEY") or os.environ.get("OPENROUTER_API_KEY"):
         for attempt in range(2):
             try:
                 story_path = generate_story.generate(os.environ.get("STORY_TOPIC") or None)

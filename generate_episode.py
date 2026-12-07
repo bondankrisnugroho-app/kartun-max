@@ -1,5 +1,5 @@
 """
-Penulis EPISODE PANJANG (8-10 menit) dengan Gemini, bertahap supaya ceritanya rapi:
+Penulis EPISODE PANJANG (8-10 menit) dengan Claude (OpenRouter) atau Gemini, bertahap supaya ceritanya rapi:
   1. Outline: judul, plot utama & sampingan, 3 babak x 3-4 adegan
   2. Tulis dialog per babak (3 panggilan, tiap babak melanjutkan babak sebelumnya)
   3. AI juri menilai + ringkasan bahasa Indonesia untuk pengguna
@@ -94,14 +94,14 @@ SCRIPT:
 
 
 def _json(raw):
-    return json.loads(raw.strip().removeprefix("```json").removesuffix("```"))
+    return gs.parse_json(raw)
 
 
-def _ask(prompt, key, check=None, tries=3, temperature=1.0):
+def _ask(prompt, key, check=None, tries=3, temperature=1.0, role="writer"):
     err = None
     for _ in range(tries):
         raw = gs.call_gemini(prompt if not err else prompt + f"\n\nYour previous answer was rejected: {err}. Fix it.",
-                             key, temperature=temperature)
+                             key, temperature=temperature, role=role)
         try:
             data = _json(raw)
             if check:
@@ -141,8 +141,8 @@ def load_history():
 
 def generate(topic=None, out_dir=None):
     key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        raise SystemExit("GEMINI_API_KEY belum diisi.")
+    if not gs.has_ai_key():
+        raise SystemExit("Isi OPENROUTER_API_KEY atau GEMINI_API_KEY.")
     out_dir = out_dir or os.path.join(HERE, "episodes")
     os.makedirs(out_dir, exist_ok=True)
     past = [h["topic"] for h in load_history()][-60:]
@@ -185,7 +185,7 @@ def generate(topic=None, out_dir=None):
           "scenes": scenes, "youtube": outline["youtube"]}
     script = "\n".join(f'[{sc["bg"]}] ' + " / ".join(f'{l["who"]}: {l["text"]}' for l in sc["lines"]) for sc in scenes)
     try:
-        review = _ask(JUDGE_PROMPT + script, key, temperature=0.3, tries=2)
+        review = _ask(JUDGE_PROMPT + script, key, temperature=0.3, tries=2, role="judge")
         sc = review["scores"]
         review["total"] = sum(int(sc[k]) for k in ("hook", "story", "jokes", "ending", "clarity"))
         review["lolos"] = review["total"] >= int(os.environ.get("MIN_SCORE_EPISODE", "32"))

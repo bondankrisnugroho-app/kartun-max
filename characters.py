@@ -320,6 +320,160 @@ def draw_mom(expr, mouth, blink, pose, look):
     return "".join(s)
 
 
+# ======================================================= KARAKTER TAMBAHAN
+# (untuk episode panjang; Max/Dad/Mom di atas TIDAK diubah)
+
+# ---------------------------------------------------------------- LEO
+@character("leo", "Leo", {"voice": "af_nova", "speed": 1.1, "pitch": 1.18}, "#7ee081")
+def draw_leo(expr, mouth, blink, pose, look):
+    """Sahabat Max: polos, setia, 'karyawan' semua bisnis Max."""
+    skin = "#7a4a2e"
+    shirt = "#ff8c2a"
+    s = []
+    # rambut kribo besar (belakang)
+    for cx, cy, r in ((150, 330, 70), (350, 330, 70), (175, 250, 78), (325, 250, 78), (250, 225, 88)):
+        s.append(_e(cx, cy, r, r, "#1c1310"))
+    # kaki, celana panjang jeans, sepatu
+    s.append(_p("M 185,680 L 315,680 L 318,845 L 262,845 L 250,740 L 238,845 L 182,845 Z", "#3d5a99"))
+    s.append(_p("M 160,880 Q 160,846 200,846 L 244,846 L 244,880 Z", "#2bb3a3"))
+    s.append(_p("M 256,846 L 300,846 Q 340,846 340,880 L 256,880 Z", "#2bb3a3"))
+    # kaos oranye dengan bintang + tali ransel
+    s.append(_p("M 165,560 Q 168,525 210,520 L 290,520 Q 332,525 335,560 L 338,690 L 162,690 Z", shirt))
+    s.append(_p("M 250,575 L 262,605 L 294,606 L 268,625 L 278,656 L 250,638 L 222,656 L 232,625 L 206,606 L 238,605 Z", "#ffe066", 5))
+    s.append(_p("M 188,522 L 178,690", "none", 14) + _p("M 312,522 L 322,690", "none", 14))
+    s.append(_arms({"shoulders": ((172, 548), (328, 548)), "arm_len": 135, "sleeve": shirt,
+                    "skin": skin, "arm_thick": 26, "hand_r": 21}, pose))
+    # kepala bulat
+    s.append(_e(118, 400, 26, 30, skin) + _e(382, 400, 26, 30, skin))
+    s.append(_e(250, 395, 135, 128, skin))
+    for cx, cy, r in ((190, 285, 44), (250, 272, 48), (310, 285, 44)):    # poni kribo
+        s.append(_e(cx, cy, r, r, "#1c1310"))
+    face = {"skin": skin, "eyeL": (200, 392), "eyeR": (300, 392), "eye_rx": 38, "eye_ry": 44,
+            "pupil_r": 15, "brow": "#1c1310", "brow_w": 11, "brow_gap": 12,
+            "mouth": (250, 478), "mouth_w": 78}
+    s.append(_eyes(face, expr, blink, look))
+    s.append(_e(250, 440, 16, 11, "#5e3721", 5))                             # hidung bulat
+    s.append(_mouth(face, expr, mouth, "leo"))
+    return "".join(s)
+
+
+# ------------------------------------------------------------- BISCUIT
+@character("biscuit", "Biscuit", None, "#f4b860")
+def draw_biscuit(expr, mouth, blink, pose, look):
+    """Anjing keluarga. Tidak bicara; 'dialog'-nya berupa gonggongan."""
+    fur = "#d9963f"
+    s = []
+    # ekor (bergoyang saat happy lewat pose 'up')
+    tail = "M 345,700 Q 420,600 400,560" if pose == "up" or expr == "happy" else "M 345,720 Q 410,700 430,740"
+    s.append(_line([(345, 715), (395, 650), (410, 600)] if pose == "up" or expr == "happy" else [(345, 720), (405, 705), (432, 742)], fur, 24))
+    # badan + kaki
+    s.append(_e(255, 735, 120, 85, fur))
+    for x in (175, 215, 295, 335):
+        s.append(_p(f"M {x-16},770 L {x-16},862 Q {x},880 {x+16},862 L {x+16},770 Z", fur))
+    s.append(_e(250, 765, 70, 45, "#f6dcae", 0))                              # perut terang
+    # kalung merah + liontin
+    s.append(_p("M 180,640 Q 250,690 320,640 L 318,660 Q 250,708 182,660 Z", "#d62828", 5))
+    s.append(f'<circle cx="250" cy="690" r="14" fill="#ffd23f" stroke="{OUT}" stroke-width="5"/>')
+    # kepala
+    s.append(_p("M 140,470 Q 110,560 150,610 Q 185,575 178,500 Z", "#8a5a25"))          # telinga kiri
+    s.append(_p("M 360,470 Q 390,560 350,610 Q 315,575 322,500 Z", "#8a5a25"))          # telinga kanan
+    s.append(_e(250, 545, 112, 100, fur))
+    s.append(_e(250, 600, 62, 46, "#f6dcae"))                                     # moncong
+    face = {"skin": fur, "eyeL": (208, 525), "eyeR": (292, 525), "eye_rx": 24, "eye_ry": 28,
+            "pupil_r": 12, "brow": "#8a5a25", "brow_w": 9, "brow_gap": 10,
+            "mouth": (250, 625), "mouth_w": 52}
+    s.append(_eyes(face, expr, blink, look))
+    s.append(_e(250, 583, 22, 16, OUT, 0))                                        # hidung
+    if mouth > 0:                                                                 # gonggong
+        h = 10 + mouth * 9
+        s.append(_p(f"M 222,618 Q 250,{618 + h * 2} 278,618 Z", "#5a1414"))
+        s.append(_e(250, 618 + h * 1.2, 12, 7, "#e8737f", 0))
+    elif expr == "happy":                                                         # lidah menjulur
+        s.append(_p("M 228,622 Q 250,640 272,622", "none", 6))
+        s.append(_p("M 240,630 Q 240,668 256,666 Q 266,664 262,630 Z", "#e8737f", 5))
+    else:
+        s.append(_p("M 228,622 Q 250,636 272,622", "none", 6))
+    return "".join(s)
+
+
+# ---------------------------------------------------------------- BRAD
+@character("brad", "Brad", {"voice": "am_eric", "speed": 1.08, "pitch": 1.03}, "#ffb347")
+def draw_brad(expr, mouth, blink, pose, look):
+    """Tetangga sebelah: atletis, terlalu ceria, rumput halamannya sempurna. Rival Gary."""
+    skin = "#f2b48e"
+    top = "#2f8fd6"
+    s = []
+    s.append(_p("M 172,640 L 328,640 L 330,760 L 262,760 L 250,700 L 238,760 L 170,760 Z", "#2b2b38"))   # celana pendek olahraga
+    s.append(_p("M 185,760 L 185,840 L 225,840 L 225,760 Z", skin) + _p("M 275,760 L 275,840 L 315,840 L 315,760 Z", skin))
+    s.append(_p("M 150,880 Q 150,840 195,840 L 235,840 L 235,880 Z", "#ffffff"))
+    s.append(_p("M 265,840 L 305,840 Q 350,840 350,880 L 265,880 Z", "#ffffff"))
+    s.append(_p("M 150,868 L 235,868 M 265,868 L 350,868", "none", 5))
+    # badan tegap (kaos tanpa lengan)
+    s.append(_p("M 140,395 Q 150,360 205,355 L 295,355 Q 350,360 360,395 L 330,650 L 170,650 Z", top))
+    s.append(_p("M 205,357 Q 250,400 295,357", skin, 5))
+    s.append(_p("M 232,470 L 268,470 M 250,452 L 250,488", "none", 8))               # logo plus di kaos
+    s.append(_arms({"shoulders": ((150, 405), (350, 405)), "arm_len": 205, "sleeve": skin,
+                    "skin": skin, "arm_thick": 36, "hand_r": 26}, pose))
+    # kepala kotak-ish
+    s.append(_e(140, 240, 22, 28, skin) + _e(360, 240, 22, 28, skin))
+    s.append(_p("M 145,170 Q 150,110 250,108 Q 350,110 355,170 L 352,290 Q 345,345 250,350 Q 155,345 148,290 Z", skin))
+    # rambut pirang klimis + ikat kepala
+    s.append(_p("M 140,185 Q 130,85 250,78 Q 375,82 362,170 Q 320,120 250,128 Q 180,120 140,185 Z", "#f2d15c"))
+    s.append(_p("M 140,165 Q 250,140 360,165 L 360,192 Q 250,168 140,192 Z", "#e63946", 5))
+    face = {"skin": skin, "eyeL": (208, 256), "eyeR": (292, 256), "eye_rx": 26, "eye_ry": 28,
+            "pupil_r": 11, "brow": "#c9a227", "brow_w": 11, "brow_gap": 8,
+            "mouth": (250, 318), "mouth_w": 92}
+    s.append(_eyes(face, expr, blink, look))
+    s.append(_p("M 250,272 L 240,298 L 258,298", "none", 6))
+    if mouth == 0 and expr in ("neutral", "happy", "smug"):                          # senyum lebar gigi putih
+        s.append(_p("M 205,308 Q 250,350 295,308 Z", "#ffffff", 6))
+        s.append(_p("M 215,319 L 285,319", "none", 3))
+    else:
+        s.append(_mouth(face, expr, mouth, "brad"))
+    return "".join(s)
+
+
+# ---------------------------------------------------------- MS. PICKETT
+@character("pickett", "Ms. Pickett", {"voice": "bf_emma", "speed": 0.97, "pitch": 0.97}, "#c8a2ff")
+def draw_pickett(expr, mouth, blink, pose, look):
+    """Guru Max: tegas, tidak pernah tertipu oleh Max."""
+    skin = "#f5cfae"
+    cardigan = "#3f8f5f"
+    s = []
+    # rok panjang + sepatu
+    s.append(_p("M 185,600 L 315,600 L 345,845 L 155,845 Z", "#5b4a7a"))
+    s.append(_p("M 165,880 Q 165,850 205,848 L 240,848 L 240,880 Z", "#2b2b2b"))
+    s.append(_p("M 260,848 L 295,848 Q 335,850 335,880 L 260,880 Z", "#2b2b2b"))
+    # kardigan panjang di atas blus putih
+    s.append(_p("M 178,410 Q 182,385 215,382 L 285,382 Q 318,385 322,410 L 330,640 L 170,640 Z", "#fafafa"))
+    s.append(_p("M 178,410 Q 182,385 215,382 L 238,382 L 236,640 L 170,640 Z", cardigan))
+    s.append(_p("M 262,382 L 285,382 Q 318,385 322,410 L 330,640 L 264,640 Z", cardigan))
+    for y in (450, 510, 570):
+        s.append(f'<circle cx="236" cy="{y}" r="6" fill="#ffd23f" stroke="{OUT}" stroke-width="4"/>')
+    s.append(_p("M 218,392 Q 250,440 282,392", "none", 4))                          # kalung mutiara
+    for i, x in enumerate(range(222, 282, 10)):
+        y = 392 + 40 * (1 - ((x - 250) / 32) ** 2)
+        s.append(f'<circle cx="{x}" cy="{y:.0f}" r="5" fill="#ffffff" stroke="{OUT}" stroke-width="2"/>')
+    s.append(_arms({"shoulders": ((182, 415), (318, 415)), "arm_len": 175, "sleeve": cardigan,
+                    "skin": skin, "arm_thick": 26, "hand_r": 21}, pose))
+    # kepala lonjong + sanggul abu-abu
+    s.append(_e(250, 92, 52, 46, "#a9a9b3"))
+    s.append(_e(158, 260, 20, 26, skin) + _e(342, 260, 20, 26, skin))
+    s.append(_e(250, 250, 96, 122, skin))
+    s.append(_p("M 155,230 Q 150,128 250,122 Q 350,128 345,230 Q 330,170 250,168 Q 170,170 155,230 Z", "#a9a9b3"))
+    face = {"skin": skin, "eyeL": (212, 245), "eyeR": (288, 245), "eye_rx": 24, "eye_ry": 26,
+            "pupil_r": 10, "brow": "#6d6d78", "brow_w": 8, "brow_gap": 12,
+            "mouth": (250, 335), "mouth_w": 52, "lashes": True, "lip": "#9c2f45"}
+    s.append(_eyes(face, expr, blink, look))
+    # kacamata cat-eye + rantai
+    s.append(f'<path d="M 176,232 L 244,226 L 240,268 Q 210,276 182,262 Z M 256,226 L 324,232 L 318,262 Q 290,276 260,268 Z" fill="none" stroke="#8a2be2" stroke-width="7" stroke-linejoin="round"/>')
+    s.append(f'<path d="M 244,236 L 256,236" stroke="#8a2be2" stroke-width="6"/>')
+    s.append('<path d="M 178,250 Q 165,330 190,380 M 322,250 Q 335,330 310,380" fill="none" stroke="#e0b43a" stroke-width="3"/>')
+    s.append(_p("M 250,270 L 242,302 L 258,302", "none", 5))
+    s.append(_mouth(face, expr, mouth, "pickett"))
+    return "".join(s)
+
+
 # ============================================================== RENDERING
 @lru_cache(maxsize=400)   # dibatasi supaya memori GitHub tidak penuh
 def render(key, expr="neutral", mouth=0, blink=False, pose="idle", look=0, scale=1.0):
@@ -332,12 +486,15 @@ def render(key, expr="neutral", mouth=0, blink=False, pose="idle", look=0, scale
 
 
 if __name__ == "__main__":
+    import sys
     # Lembar karakter (character sheet) untuk dicek
     sheet = Image.new("RGBA", (W * 6, 900 * 3), "#ffffff")
-    for r, key in enumerate(["max", "dad", "mom"]):
+    keys = sys.argv[1:] or ["max", "dad", "mom"]
+    sheet = Image.new("RGBA", (W * 6, 900 * len(keys)), "#ffffff")
+    for r, key in enumerate(keys):
         for c, ex in enumerate(EXPRESSIONS):
             pose = ["idle", "point", "hips", "up", "point_l", "hips"][c]
             im = render(key, ex, 2 if c % 2 else 0, False, pose, 0)
             sheet.alpha_composite(im, (c * W, r * 900))
-    sheet.convert("RGB").resize((W * 3, 1350)).save("character_sheet.png")
+    sheet.convert("RGB").resize((W * 3, 450 * len(keys))).save("character_sheet.png")
     print("saved character_sheet.png")

@@ -32,7 +32,7 @@ def backup_episode():
 
 
 def make():
-    if os.environ.get("GEMINI_API_KEY"):
+    if os.environ.get("GEMINI_API_KEY") or os.environ.get("OPENROUTER_API_KEY"):
         for attempt in range(2):
             try:
                 path = generate_episode.generate(os.environ.get("EPISODE_TOPIC") or None)

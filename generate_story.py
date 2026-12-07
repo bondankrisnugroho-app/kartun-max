@@ -96,7 +96,37 @@ def build_prompt(topic=None):
     return p
 
 
-def call_gemini(prompt, key, temperature=1.0):
+OPENROUTER_MODEL = os.environ.get("OPENROUTER_MODEL") or "anthropic/claude-sonnet-5.5"
+
+
+def _post(url, body, headers):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", **headers})
+    with urllib.request.urlopen(req, timeout=300) as r:
+        return json.load(r)
+
+
+def call_openrouter(prompt, key, temperature=1.0):
+    """Claude lewat OpenRouter (berbayar per pemakaian)."""
+    body = {"model": OPENROUTER_MODEL, "temperature": min(temperature, 1.0), "max_tokens": 9000,
+            "messages": [{"role": "system", "content": "You are a sitcom writer. Reply with valid JSON only, no markdown."},
+                         {"role": "user", "content": prompt}]}
+    for attempt in range(3):
+        try:
+            data = _post("https://openrouter.ai/api/v1/chat/completions", body,
+                         {"Authorization": f"Bearer {key}", "X-Title": "Max Attacks cartoon"})
+            text = data["choices"][0]["message"]["content"]
+            print(f"[story] model: {OPENROUTER_MODEL}")
+            return text
+        except urllib.error.HTTPError as e:
+            msg = e.read()[:300]
+            print(f"[story] OpenRouter HTTP {e.code} {msg!r}")
+            if e.code in (401, 402, 403):          # kunci salah / saldo habis -> jangan diulang
+                raise RuntimeError(f"OpenRouter menolak (HTTP {e.code}): cek kunci atau saldo")
+            time.sleep(15)
+    raise RuntimeError("OpenRouter gagal 3 kali")
+
+
+def _call_gemini_only(prompt, key, temperature=1.0):
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"},
@@ -121,6 +151,34 @@ def call_gemini(prompt, key, temperature=1.0):
             last_err = f"{model}: {e}"
             print("[story] gagal", last_err)
     raise RuntimeError(f"Semua model Gemini gagal. Terakhir: {last_err}")
+
+
+def has_ai_key():
+    return bool(os.environ.get("OPENROUTER_API_KEY") or os.environ.get("GEMINI_API_KEY"))
+
+
+def call_gemini(prompt, key=None, temperature=1.0, role="writer"):
+    """Pilih AI otomatis.
+    - Penulis (writer): Claude lewat OpenRouter kalau OPENROUTER_API_KEY ada, kalau tidak Gemini.
+    - Juri (judge): Gemini kalau GEMINI_API_KEY ada (gratis & independen), kalau tidak Claude."""
+    orkey, gkey = os.environ.get("OPENROUTER_API_KEY"), os.environ.get("GEMINI_API_KEY")
+    use_or = bool(orkey) and (role == "writer" or not gkey)
+    if use_or:
+        try:
+            return call_openrouter(prompt, orkey, temperature)
+        except Exception as e:  # noqa
+            if not gkey:
+                raise
+            print(f"[story] Claude gagal ({e}), pindah ke Gemini")
+    return _call_gemini_only(prompt, gkey, temperature)
+
+
+def parse_json(raw):
+    raw = raw.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        return json.loads(raw[raw.index("{"): raw.rindex("}") + 1])
 
 
 def check(story):
@@ -172,7 +230,7 @@ def write_one(prompt, key):
     for attempt in range(4):
         raw = call_gemini(prompt if not err else prompt + f"\n\nYour previous answer was rejected: {err}. Fix it.", key)
         try:
-            story = json.loads(raw.strip().removeprefix("```json").removesuffix("```"))
+            story = parse_json(raw)
             check(story)
             return story
         except (json.JSONDecodeError, render.StoryError, KeyError, TypeError, AttributeError) as e:
@@ -186,7 +244,7 @@ def judge(story, key):
     script = "\n".join(f'{characters_name(ln["who"])}: {ln["text"]}' for sc in story["scenes"] for ln in sc["lines"])
     for _ in range(2):
         try:
-            r = json.loads(call_gemini(JUDGE_PROMPT + script, key, temperature=0.3))
+            r = parse_json(call_gemini(JUDGE_PROMPT + script, key, temperature=0.3, role="judge"))
             sc = r["scores"]
             r["total"] = sum(int(sc[k]) for k in ("hook", "punchline", "twist", "clarity", "characters"))
             return r
@@ -203,8 +261,8 @@ def characters_name(key):
 def generate(topic=None, out_dir=None):
     """Tulis beberapa naskah, nilai dengan AI juri, simpan yang terbaik."""
     key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        raise SystemExit("GEMINI_API_KEY belum diisi.")
+    if not has_ai_key():
+        raise SystemExit("Isi OPENROUTER_API_KEY atau GEMINI_API_KEY.")
     out_dir = out_dir or os.path.join(HERE, "stories", "auto")
     os.makedirs(out_dir, exist_ok=True)
     prompt = build_prompt(topic)
