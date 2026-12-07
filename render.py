@@ -265,7 +265,7 @@ def mix_audio(events, total):
             at = e["end"] if e["sfx"] in ("rimshot", "slide_down", "fart") else e["start"]
             s2 = int(at * audio.SR)
             fx[s2:s2 + len(x)] += x[: max(0, n - s2)]
-    mus = audio.music(n / audio.SR)
+    mus = audio.music(n / audio.SR, n=n)
     # ducking: musik mengecil saat ada suara
     env = np.convolve(np.abs(voice), np.ones(2400) / 2400, mode="same")
     duck = np.where(env > 0.02, 0.07, 0.16)

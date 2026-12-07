@@ -352,7 +352,7 @@ def mix(events, scene_starts, total):
     for s in scene_starts[1:]:
         put(fx, s, audio.sfx("whoosh") * 0.7)
     put(fx, total - OUTRO, audio.sfx("ding"))
-    mus = audio.music(n / audio.SR)
+    mus = audio.music(n / audio.SR, n=n)
     env = np.convolve(np.abs(voice), np.ones(2400) / 2400, mode="same")
     duck = np.where(env > 0.02, 0.05, 0.13)
     t = np.arange(n) / audio.SR

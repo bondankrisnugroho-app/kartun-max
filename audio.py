@@ -164,11 +164,13 @@ def music_loop():
     return (x / np.max(np.abs(x)) * 0.5).astype(np.float32)
 
 
-def music(duration):
+def music(duration, n=None):
+    """Musik latar sepanjang n sampel (n diberikan langsung supaya panjangnya selalu pas)."""
     loop = music_loop()
-    n = int(SR * duration)
+    n = int(round(SR * duration)) if n is None else int(n)
     reps = n // len(loop) + 1
     m = np.tile(loop, reps)[:n]
-    fade = int(SR * 1.0)
-    m[-fade:] *= np.linspace(1, 0, fade)
+    fade = min(int(SR * 1.0), n)
+    if fade:
+        m[-fade:] *= np.linspace(1, 0, fade)
     return m

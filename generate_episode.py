@@ -113,8 +113,25 @@ def _ask(prompt, key, check=None, tries=3, temperature=1.0, role="writer"):
     raise RuntimeError(f"Gemini gagal memberi jawaban valid: {err}")
 
 
+ALIASES = {"gary": "dad", "father": "dad", "linda": "mom", "mother": "mom", "ms. pickett": "pickett",
+           "ms pickett": "pickett", "mrs. pickett": "pickett", "teacher": "pickett", "dog": "biscuit",
+           "neighbor": "brad", "max's dad": "dad", "max's mom": "mom"}
+
+
+def fix_names(scenes):
+    """Ubah nama tokoh yang ditulis AI (mis. 'Gary') menjadi kode karakter ('dad')."""
+    for sc in scenes:
+        sc["cast"] = [ALIASES.get(str(c).strip().lower(), str(c).strip().lower()) for c in sc.get("cast", [])]
+        for ln in sc.get("lines", []):
+            w = str(ln.get("who", "")).strip().lower()
+            ln["who"] = ALIASES.get(w, w)
+            ln["react"] = {ALIASES.get(k.lower(), k.lower()): v for k, v in (ln.get("react") or {}).items()}
+
+
 def check_outline(o):
     acts = o["acts"]
+    for a in acts:
+        fix_names(a["scenes"])
     if len(acts) != 3:
         raise ValueError("harus 3 babak")
     for a in acts:
@@ -163,6 +180,7 @@ def generate(topic=None, out_dir=None):
 
         def check_act(d, n=n, act=act):
             sc = d["scenes"]
+            fix_names(sc)
             if len(sc) != n:
                 raise ValueError(f"harus {n} adegan, ada {len(sc)}")
             for got, want in zip(sc, act["scenes"]):
