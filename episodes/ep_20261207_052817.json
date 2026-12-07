@@ -1,0 +1,1399 @@
+{
+  "title": "Max Attacks: Terms and Conditions",
+  "thumbnail_text": "DAD PAYS RENT?!",
+  "topic": "Max turns the household into a subscription service, charging the family for Wi-Fi, the recliner and lawn care, until Mom reads the fine print nobody else did.",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        "mom",
+        "max",
+        "dad"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Breakfast announcement: the Wi-Fi is now MaxNet Premium. One dollar per hour, effective immediately.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Fascinating. Do you have a business license, sweetheart?",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {
+            "max": "smug"
+          }
+        },
+        {
+          "who": "max",
+          "text": "I have a very detailed crayon drawing of one.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Does the crayon drawing have an official stamp?",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Purple crayon. Very official. Stamps are for people with less confidence.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Mmm... what's happening? I only came in for coffee.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Dad, please accept the terms and conditions.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Yeah, yeah, I agree.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Wonderful. Section nine: you have signed away your left sock. Forever.",
+          "emotion": "smug",
+          "pose": "up",
+          "zoom": true,
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "My left sock? I'm wearing it right now!",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "gasp",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Then you're already in violation. Hand it over.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Gary, you just sold your sock to a ten-year-old.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {
+            "dad": "sad"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "It was a good sock. We had history.",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Can I at least keep the right one?",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "That's the Premium Sock Tier. One more dollar.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Gary, please stop agreeing to things.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Yeah, yeah, I agree.",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "living_room",
+      "cast": [
+        "leo",
+        "max",
+        "dad",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Living room. Dad's recliner just became my newest revenue stream.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Introducing Recliner Plus. Five dollars per nap, cushion included.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Five dollars to sit in my own chair? Absolutely not!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Leo is our Chief Seat Inspector. He verifies every nap.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "I get paid in cookies, so I'm extremely motivated!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Max, this chair has held me through every season. It's basically family.",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Then your family member can pay five dollars.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Fine. Here's five dollars. Just don't tell the chair.",
+          "emotion": "sad",
+          "pose": "idle",
+          "sfx": "slide_down",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Leo, please begin the inspection.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Yes, sir! Inspecting very, very closely.",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "whoosh",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Leo, why is your face an inch from my lap?",
+          "emotion": "shocked",
+          "pose": "idle",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "The manual says inspect every crumb and every cushion.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Leo, please stop. You're breathing on my knees.",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Found a pretzel from 2019. Should I eat it?",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "No! That's a historical artifact!",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "gasp",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof...",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Biscuit just left for the cookie jar. That's an unauthorized withdrawal.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Those are my wages!",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": "jump",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "front_yard",
+      "cast": [
+        "dad",
+        "max",
+        "leo",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Front yard. My lawn looks like tired lettuce, and Brad's looks like a postcard.",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Yard of the Year judging is this Saturday!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "My lawn is barely trying this year, buddy.",
+          "emotion": "happy",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Barely trying? That grass looks like a palace carpet!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "I'm winning this year, Brad. Mark my words.",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "I smell a customer. Dad, meet Lawn Care Premium.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Now with a satisfaction guarantee-ish.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Guarantee-ish? Is that even a word?",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "It's legally flexible. Please accept the terms and conditions.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Yeah, yeah, I agree. Let's shake on it.",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "pop",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Section four: you must salute the grass every morning.",
+          "emotion": "smug",
+          "pose": "up",
+          "zoom": true,
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Salute the grass?",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "gasp",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "I'll supervise! I love saluting!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, you can borrow my gardener! He's never been wrong.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Never? Not even once?",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Not once, buddy! Ha ha!",
+          "emotion": "happy",
+          "pose": "hips",
+          "react": {
+            "dad": "angry"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Max, will the grass be greener by Saturday?",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Greener-ish.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "backyard",
+      "cast": [
+        "leo",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Welcome to the backyard, Leo. Today you are a Landscape Associate.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Wow! Do I get a hat?",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Hats are a premium tier. You get cookies.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Yay! Cookies are my favorite tier!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Your task: make Gary's grass greener by Saturday. Whatever it takes.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Whatever it takes. Got it. I'll be right back!",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "whoosh",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Two hours later, I assume he has watered something.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Max! I did it! I painted the whole lawn green!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "pop",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Painted. As in, with paint.",
+          "emotion": "shocked",
+          "pose": "idle",
+          "react": {
+            "biscuit": "shocked"
+          }
+        },
+        {
+          "who": "leo",
+          "text": "Yes! And extra green on the weak spots. Those were sad.",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Leo, grass is supposed to grow green by itself.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "You said whatever it takes. It took four cans and a roller.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Technically, I did say that. So technically, this is a success.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof!",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {
+            "max": "neutral"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Biscuit is staring at the tree, then the fence. Why?",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Maybe he's scared of rain. The paint can says weatherproof-ish.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Ish is legally binding. I checked. In crayon.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        "max",
+        "pickett",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Next morning, class. Max is selling Homework Express before the bell rings.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Ten dollars a week, and your homework basically does itself.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "I already signed up! Twice! I forgot I signed the first time.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "Good morning, Maximilian. What a lovely little sheet of paper.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Ms. Pickett. That is a private business document.",
+          "emotion": "shocked",
+          "pose": "idle",
+          "sfx": "gasp",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "Clause seven: refunds are available at any time, for any reason.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "That clause is for customers. You have not paid anything.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "Then I shall be refunded nothing, with great enthusiasm. I am requesting one.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "Clause twelve: every subscriber receives peace and quiet during lessons. Activated.",
+          "emotion": "smug",
+          "pose": "up",
+          "zoom": true,
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "That was a typo. I never meant to include that.",
+          "emotion": "angry",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "Then it is a very quiet typo, and it begins now.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "But Max said you'd never read it!",
+          "emotion": "sad",
+          "pose": "point",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Leo. We talked about this. Facts are not always helpful.",
+          "emotion": "angry",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "Five hundred words on the ethics of fine print. Due tomorrow.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "slide_down",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Is that billable?",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "No. Peace and quiet, Maximilian.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "supermarket",
+      "cast": [
+        "dad",
+        "brad",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Supermarket, Saturday looming. Gary needs fertilizer, and he needs it now.",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "One bag left. Mine. Come to Daddy, you beautiful sack of dirt.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Great minds! I was reaching for the same bag!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Brad. Your lawn is perfect. Why do you need fertilizer?",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "It's not for me, buddy. I'm buying the whole display for the neighborhood!",
+          "emotion": "happy",
+          "pose": "hips",
+          "zoom": true,
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "The whole display. Of course you are.",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Excuse me, sir! Would you like the Max Bundle? It's very bundled.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "pop",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Sure, I agree! Sounds fantastic, buddy!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "But I haven't said the terms and conditions yet.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Love terms! Love conditions! Go ahead, buddy!",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Great! You now get monthly lawn surprises and a mandatory gratitude song.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "A song? Buddy, I'm a baritone! This is the best day!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Brad just signed a contract and is happy about it. Unbelievable.",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Don't worry, Mr. Gary. Max has no gardening experience either.",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Excuse me?",
+          "emotion": "shocked",
+          "pose": "idle",
+          "sfx": "gasp",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "And the grass is painted. I painted it. It's very green!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "PAINTED?! Brad, I need your gardener. And a very large bucket!",
+          "emotion": "shocked",
+          "pose": "up",
+          "zoom": true,
+          "action": "shake",
+          "sfx": "crash",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "bedroom",
+      "cast": [
+        "max",
+        "mom",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Max's bedroom, that night. The CEO is counting his money.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Wi-Fi, recliner, lawn care. Everyone paid. On time. Which is suspicious.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Still up, sweetheart? Counting your little empire?",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Mom, you paid a full year of MaxNet in advance. Nobody does that.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "I like to be a supportive investor.",
+          "emotion": "smug",
+          "pose": "idle",
+          "zoom": true,
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "An investor in what, exactly?",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Growth. Goodnight, honey. Don't stay up too late.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "She left with a polite smile. That's never a good sign.",
+          "emotion": "shocked",
+          "pose": "idle",
+          "sfx": "whoosh",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Biscuit, why are you reading my filing shelf?",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof!",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "That's the fine print. I wrote it. I know what's in it.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Nobody reads that. Right?",
+          "emotion": "shocked",
+          "pose": "idle",
+          "sfx": "gasp",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof!",
+          "emotion": "smug",
+          "pose": "idle",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "front_yard",
+      "cast": [
+        "dad",
+        "max",
+        "leo",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "leo",
+          "text": "It's Yard of the Year judging day! Our lawn is so green it's shouting!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Technically, that shade of green is not found in nature. We call it innovation.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Love the bold color! Mine's just regular grass this year. Barely trying!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {
+            "dad": "angry"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Madam Judge, please! Why are you frowning? Look at those... shiny... blades!",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "She wrote 'wet paint' on her clipboard and underlined it twice, Mr. Gary.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Max! You promised me a greener lawn! This is a crime scene!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "And it is greener. Section four never defined 'greener.' Also, satisfaction guarantee-ish.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "'Ish' is not a legal word, Max!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, I signed up for the song! Time for the mandatory gratitude song!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "It's in the bundle, Mr. Gary. I helped write verse two.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Thank you for the grass! Thank you for the dirt! Thank you for the worms!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Brad, stop singing! The judge is writing even faster now!",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {
+            "max": "neutral"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Hmm. That's odd. The sprinkler isn't on my schedule.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "sfx": "whoosh",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Max, the paint is running! The lawn is crying green tears!",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "gasp",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "I'm green up to my ankles! I want a refund! Right now!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "sfx": "crash",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Great news, buddy! The song has a refund verse!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "living_room",
+      "cast": [
+        "mom",
+        "dad",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Family meeting. Sit down, everyone. Gary, you're dripping green on my rug.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "That's Max's fault. Linda, he painted our whole lawn and called it service!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Mother, I run a lawful enterprise. Every client signed the terms and conditions.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "About that. I own the account behind MaxNet, the recliner, and the lawn.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "That's impossible. I'm the CEO. I have a crayon drawing of a license!",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "gasp",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Page nine, sweetheart. You're a sub-subscriber under my household plan.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Nobody reads page nine.",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "I do. Every dollar you earned went straight to the family Max Fund.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Ha! Beaten by your own mother! Linda, you're a genius! I love this!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Thank you, Gary. By the way, your recliner lease has a clause too.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "My recliner? It's basically a family member! What clause?",
+          "emotion": "shocked",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Clause twelve. If you lose to Brad, the recliner goes to the highest bidder.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "I never agreed to that!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Last Thanksgiving. You said 'Yeah, yeah, I agree' with a drumstick in your mouth.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof!",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Biscuit's in my recliner. Biscuit, that's my seat! Hey! Why won't he move?",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "crash",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "He paid five dollars per nap, Gary. In advance.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "max",
+        "mom",
+        "dad",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Max, come into the kitchen. Your Household Services Statement is ready.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Mother, I'm the one who sends statements here. What are these charges?",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Rent for your bedroom. Food. Wi-Fi. Please accept the terms and conditions.",
+          "emotion": "smug",
+          "pose": "idle",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Fine. Whatever. I accept the terms and conditions.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Wonderful. Page three says you wash the dishes for one year.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "One year? I said that without reading it. Did I just say 'Yeah, yeah'?",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "gasp",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "You did. Beautifully. Gary, you can stop sulking now.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "I'm not sulking. I'm annoyed. Wait, who won Yard of the Year?",
+          "emotion": "angry",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Biscuit won. He dug a perfect spiral in Brad's yard last night.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "A hole beat my lawn? Judge called it 'modern art'? That's insane!",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Prize money goes to the Max Fund. Biscuit gets a cookie bonus.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Biscuit read the fine print, and I'm washing his dishes. He's the real CEO.",
+          "emotion": "sad",
+          "pose": "idle",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {}
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Charges Dad for Wi-Fi AND the Recliner! 😂",
+    "description": "Max launches a subscription service for the whole family, and Dad is the first customer. Brad has a perfect lawn. Mom has the fine print. Biscuit has the trophy.\nWatch the full episode of MAX ATTACKS!, the family sitcom with a tiny CEO.\nSubscribe for a new episode every week.\n#MaxAttacks #FamilyCartoon #AnimatedSitcom #FunnyCartoon #CleanComedy",
+    "tags": [
+      "Max Attacks",
+      "family sitcom",
+      "animated sitcom",
+      "clean comedy",
+      "funny cartoon",
+      "kids prank",
+      "subscription humor",
+      "dad vs neighbor",
+      "genius kid",
+      "cartoon for adults",
+      "family cartoon",
+      "funny dog",
+      "terms and conditions",
+      "sitcom"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "story": 9,
+      "jokes": 8,
+      "ending": 9,
+      "clarity": 9
+    },
+    "total": 43,
+    "ringkasan": "Max mendirikan berbagai bisnis jasa palsu di rumahnya dan membuat semua orang menandatangani syarat dan ketentuan yang berisi jebakan. Leo membantu mengerjakannya dengan cara mengecat rumput halaman agar terlihat hijau demi kontes Yard of the Year. Namun, rencana Max berbalik ketika ibunya mengungkapkan bahwa Max sebenarnya adalah sub-subscriber dari rencana rumah tangga mereka dan seluruh keuntungannya telah diambil. Di akhir cerita, anjing mereka yang bernama Biscuit justru memenangkan kontes tersebut dan membuat Max harus bekerja mencuci piring.",
+    "kenapa_lucu": "Humor dalam episode ini sangat disukai pemirsa Barat karena mengandalkan lelucon ironi situasi korporasi seperti syarat dan ketentuan (terms and conditions) yang tidak pernah dibaca orang. Karakter ayah yang selalu menjawab 'Yeah, yeah, I agree' tanpa berpikir panjang dan anjing yang ikut membaca dokumen hukum kecil memberikan sentuhan komedi satir yang cerdas.",
+    "risiko": "-",
+    "saran": "Pertahankan tempo dialog yang cepat agar nuansa sitkom animasi seperti 'The Simpsons' atau 'South Park' semakin terasa kuat di setiap pergantian adegan.",
+    "lolos": true,
+    "kata": 1482
+  }
+}
