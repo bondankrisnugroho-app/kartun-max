@@ -1,0 +1,143 @@
+{
+  "title": "Max Moved The Clocks",
+  "topic": "Max sets every clock forward to get dinner early, but Mom uses his fake time to send him to bed.",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Seven o'clock?! I slept through my entire Saturday!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Every clock in this house says seven. So, technically, yes.",
+          "emotion": "smug",
+          "pose": "hips"
+        },
+        {
+          "who": "dad",
+          "text": "I missed my whole barbecue window!",
+          "emotion": "angry",
+          "pose": "hips",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "Relax. Dinner is now. Dessert is first. Company policy.",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "ding"
+        },
+        {
+          "who": "dad",
+          "text": "I lost a whole day. But I am very hungry.",
+          "emotion": "sad",
+          "pose": "idle",
+          "sfx": "slide_down"
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Gary, it's four-thirty. I checked the sun.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "dad",
+          "text": "Max changed every clock?! Even the oven?!",
+          "emotion": "shocked",
+          "pose": "point",
+          "zoom": true,
+          "react": {
+            "max": "neutral"
+          }
+        },
+        {
+          "who": "max",
+          "text": "I adjusted time. People do it twice a year.",
+          "emotion": "neutral",
+          "pose": "idle"
+        },
+        {
+          "who": "mom",
+          "text": "Great. Then I adjusted your bedtime. It's almost eight.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Mom, those are the fake clocks. That's not legally binding.",
+          "emotion": "neutral",
+          "pose": "point"
+        },
+        {
+          "who": "mom",
+          "text": "Your clocks, your rules. Goodnight, sweetheart.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding"
+        },
+        {
+          "who": "max",
+          "text": "Objection. Overruled by my own paperwork. Well played, Linda.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Changed Every Clock In The House 😂 #shorts",
+    "description": "Max moved time itself to get dessert early. Mom moved bedtime. 😂\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "kid genius"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 10
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Jam tujuh?! Aku tidur sepanjang hari Sabtu!\nMax: Semua jam di rumah ini menunjukkan jam tujuh. Jadi, secara teknis, ya.\nDad: Aku melewatkan seluruh waktu barbekyu-ku!\nMax: Santai. Makan malam sekarang. Makanan penutup duluan. Kebijakan perusahaan.\nDad: Aku kehilangan satu hari penuh. Tapi aku sangat lapar.\nMom: Gary, ini jam empat lewat tiga puluh. Aku sudah mengecek matahari.\nDad: Max mengubah setiap jam?! Bahkan ovennya?!\nMax: Aku menyesuaikan waktu. Orang-orang melakukannya dua kali setahun.\nMom: Bagus. Kalau begitu aku menyesuaikan jam tidurmu. Ini hampir jam delapan.\nMax: Ibu, itu jam-jam palsu. Itu tidak mengikat secara hukum.\nMom: Jammu, aturanmu. Selamat malam, sayang.\nMax: Keberatan. Ditolak oleh berkas-berkas milikku sendiri. Permainan yang bagus, Linda.",
+    "kenapa_lucu": "Lelucon ini lucu karena membalikkan siasat Max yang manipulatif menggunakan logikanya sendiri, yang sangat disukai penonton Barat. Dinamika keluarga di mana anak yang sombong akhirnya dikalahkan oleh ibu yang cerdas terasa sangat memuaskan.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara jam berdetak atau suara jam weker berdering di awal untuk memperkuat transisi visual dan mempertahankan penonton.",
+    "lolos": true
+  }
+}

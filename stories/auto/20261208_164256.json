@@ -1,0 +1,138 @@
+{
+  "title": "Max Sells Rain Insurance",
+  "topic": "Max sells Dad rain insurance for the barbecue on a sunny day, but Mom bought a policy too and set off the sprinklers.",
+  "scenes": [
+    {
+      "bg": "backyard",
+      "cast": [
+        "dad",
+        "max",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Max! Why did you charge me twenty dollars for rain insurance?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Your barbecue is today. Rain would ruin it. I'm protecting you.",
+          "emotion": "smug",
+          "pose": "hips"
+        },
+        {
+          "who": "dad",
+          "text": "But it's sunny! There's not one cloud!",
+          "emotion": "angry",
+          "pose": "point"
+        },
+        {
+          "who": "max",
+          "text": "Exactly. Rain pays fifty dollars. Very low risk.",
+          "emotion": "neutral",
+          "pose": "idle"
+        },
+        {
+          "who": "mom",
+          "text": "Funny. I bought the same policy yesterday.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "dad",
+          "text": "Linda, you bought it too?!",
+          "emotion": "shocked",
+          "pose": "point"
+        },
+        {
+          "who": "mom",
+          "text": "Yes. Then I set the sprinklers for noon.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {
+            "max": "neutral"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Sprinklers aren't rain. Claim denied.",
+          "emotion": "neutral",
+          "pose": "point"
+        },
+        {
+          "who": "mom",
+          "text": "Page six: any water falling from above. You wrote it, sweetie.",
+          "emotion": "happy",
+          "pose": "hips",
+          "sfx": "ding",
+          "zoom": true
+        },
+        {
+          "who": "dad",
+          "text": "So he owes us a hundred dollars?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "action": "jump",
+          "react": {
+            "max": "neutral"
+          }
+        },
+        {
+          "who": "max",
+          "text": "I'd like to speak with my lawyer.",
+          "emotion": "neutral",
+          "pose": "idle"
+        },
+        {
+          "who": "dad",
+          "text": "Max, you ARE your lawyer!",
+          "emotion": "angry",
+          "pose": "point"
+        },
+        {
+          "who": "max",
+          "text": "Yes. And he says I'm fired.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "My Kid Sold Dad Rain Insurance ☔ #shorts #cartoon",
+    "description": "Max sold Dad rain insurance on a sunny day. Mom read the fine print. ☔😂\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "kid genius"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Max! Mengapa kau menagihku dua puluh dolar untuk asuransi hujan?!\nMax: Barbeque-mu hari ini. Hujan akan merusaknya. Aku melindungimu.\nDad: Tapi ini cerah! Tidak ada satu pun awan!\nMax: Tepat sekali. Hujan membayar lima puluh dolar. Risiko sangat rendah.\nMom: Lucu. Aku membeli polis yang sama kemarin.\nDad: Linda, kau juga membelinya?!\nMom: Ya. Lalu aku menyalakan alat penyiram rumput untuk jam dua siang.\nMax: Penyiram rumput bukan hujan. Klaim ditolak.\nMom: Halaman enam: air apa pun yang jatuh dari atas. Kau yang menulisnya, sayang.\nDad: Jadi dia berutang seratus dolar kepada kita?!\nMax: Aku ingin berbicara dengan pengacaraku.\nDad: Max, kau ADALAH pengacaramu!\nMax: Ya. Dan dia bilang aku dipecat.",
+    "kenapa_lucu": "Komedi ini bekerja sangat baik karena penonton Amerika dan Eropa menyukai trope anak jenius arogan yang akhirnya dikalahkan oleh ibu mereka yang jauh lebih cerdas. Twist di akhir di mana Max memecat dirinya sendiri sebagai pengacara demi menghindari utang adalah jenis humor absurd ala sitkom keluarga modern yang sangat disukai penonton barat.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara 'cha-ching' kasir atau ketukan gavel pengadilan kecil saat Max memecat dirinya sendiri untuk memperkuat komedi slapsticknya.",
+    "lolos": true
+  }
+}
