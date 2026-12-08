@@ -1,0 +1,1435 @@
+{
+  "title": "Max and the Missing Ribs",
+  "thumbnail_text": "WHO ATE DAD'S RIBS?",
+  "topic": "Dad's prized cookout ribs vanish from the fridge, and Max opens a detective agency to solve the case, billing by the hour and making sure it takes as long as possible.",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "My ribs! My secret-recipe cookoff ribs are gone from the fridge!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Twelve hours of marinating. I named that rack Kevin. We were close.",
+          "emotion": "sad",
+          "pose": "idle",
+          "zoom": true,
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Dad, please. You're contaminating the crime scene with your feelings.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Where did you come from?! The door's closed!",
+          "emotion": "shocked",
+          "pose": "point",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "I appear wherever there is injustice. Or a billable opportunity.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Allow me to present my card. Max Investigations: Justice, Billed Hourly.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "You're ten. Why does your business card have a gold border?",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Presentation matters. Justice is expensive, and so is cardstock.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof!",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Not now, Biscuit. Daddy's grieving. How much will this cost me?",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Nothing up front. Just a modest hourly rate and my full attention.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Fine. Just find whoever did this. I want justice.",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Naturally. And the longer I look, the more thorough I am.",
+          "emotion": "smug",
+          "pose": "up",
+          "zoom": true,
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Biscuit looks awfully relaxed for a dog whose family is in crisis.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {
+            "biscuit": "smug"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Let's not rush to conclusions, Dad. Conclusions are terrible for business.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max",
+        "leo",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Welcome to Max Investigations headquarters. Formerly known as the living room.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Why am I the only one in the recliner? Never mind. Perfect.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Leo, congratulations. You are officially my intern detective.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Wow! Do I get a badge?",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "You get cookies. Badges are a liability.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Even better! Badges can't be dunked in milk.",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Dad, here is your first invoice. Sign at the bottom, please.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Is it long? I'm very comfortable and I refuse to move.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Thinking Face, fifteen dollars. Dramatic Pause, eight dollars. Standard stuff.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Sounds fair. Where do I sign? Wherever. There. Done.",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "slide_down",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Max, you charged him for your thinking face?",
+          "emotion": "shocked",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "It's a very good thinking face, Leo.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "It's the same face you always have.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "mom",
+          "text": "Fascinating. A crime scene with a cooling-off period.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Finally, Linda! Somebody takes this tragedy seriously.",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Of course, honey. Max, put my sarcasm on your father's tab.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Wait. What exactly did I just sign?",
+          "emotion": "shocked",
+          "pose": "up",
+          "zoom": true,
+          "sfx": "gasp",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "front_yard",
+      "cast": [
+        "dad",
+        "brad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Time to canvass the neighborhood. Dad, try to look less guilty.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "I'm the victim! I look exactly as guilty as a victim should.",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Gorgeous morning! Isn't this lawn weather just incredible?",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "pop",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Brad. Just talking about my missing ribs. Nothing to do with you.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Oh no, buddy! Terrible! I'm just entering a tiny, humble rack Saturday.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Tiny. Humble. Rack.",
+          "emotion": "angry",
+          "pose": "idle",
+          "react": {
+            "brad": "happy"
+          }
+        },
+        {
+          "who": "brad",
+          "text": "Smoked it fourteen hours! Barely worth mentioning. Anyway, seven miles before breakfast!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "whoosh",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Did you see that? He left the scene of the crime!",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Technically, he went jogging. But I will bill it as fleeing.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Nobody is that happy without a motive, Max. He did it.",
+          "emotion": "angry",
+          "pose": "point",
+          "zoom": true,
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "A grave accusation. Suspect Interview Fee, twenty-five dollars.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Whatever it takes. I want that smiling menace brought down.",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Excellent. A suspect with a gym membership. This case could last all week.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "All week? That's a long time to hate Brad.",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Billable hate, Dad. The best kind.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "supermarket",
+      "cast": [
+        "dad",
+        "leo",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Okay, team. Stakeout snacks first, then replacement ribs to save my honor.",
+          "emotion": "neutral",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Snacks are a legitimate investigative expense. I'll add them to your invoice.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Max, can I have a cookie now? You said cookies are my salary.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Payday comes after the case, Leo. Cookies accrue interest.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {
+            "leo": "sad"
+          }
+        },
+        {
+          "who": "leo",
+          "text": "Oh. How much interest? Because I'm very hungry right now.",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "There! The last rack of ribs in the whole store!",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Wait. Why is Brad grabbing it? And why is he glowing?",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "gasp",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Noted. Suspect Shopping Fee, twenty dollars.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "He's replacing the stolen ribs! It's the oldest criminal trick in the book!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Or he's a man buying ribs for a rib contest. But I'll bill it as suspicious.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Max said the real culprit is much shorter and furrier.",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "gasp",
+          "react": {
+            "max": "shocked",
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Shorter and furrier? What does that mean, Max?",
+          "emotion": "shocked",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "He means a hypothetical raccoon.",
+          "emotion": "smug",
+          "pose": "up",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Brad has a raccoon! I knew it!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Hypothetical raccoon consultation, forty dollars. Leo, write that down.",
+          "emotion": "smug",
+          "pose": "idle",
+          "zoom": true,
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "backyard",
+      "cast": [
+        "max",
+        "dad",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Welcome to the backyard, where we reenact the crime. Places, everyone.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Why do I have to be the thief? I'm the victim.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Casting is about range, Dad. Leo, you're the ribs.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Do I get lines? Or just a marinade?",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "You get to lie very still. Cookies are involved.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "I've never been so ready for anything in my whole life.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "And action. Gary, sneak toward the ribs with criminal intent.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Fine. Sneaking. I'm very sneaky. Nobody sneaks like me.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "I'm hiding behind the barbecue grill now. Can you see me?",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "whoosh",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Dad, you're the size of a refrigerator. And you're whispering at full volume.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "I'm a sneaky bandit. A sneaky, sneaky bandit.",
+          "emotion": "happy",
+          "pose": "point",
+          "action": "jump",
+          "react": {
+            "leo": "happy"
+          }
+        },
+        {
+          "who": "leo",
+          "text": "Gary, you're really good at this. It's kind of scary.",
+          "emotion": "shocked",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Thank you, Leo. I always wanted to be a bandit.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Cut! Beautiful. Acting Lessons, thirty dollars.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "I'm being charged for my own performance? I was a natural!",
+          "emotion": "angry",
+          "pose": "point",
+          "zoom": true,
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Max, I held still for ten minutes. Can I move now?",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "One more minute. Ribs don't ask questions, Leo.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        "leo",
+        "max",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "We're at the park, staking out Brad from this bench. Raise your newspaper.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "I cut two holes in it for my eyes. Very professional.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Leo, a newspaper with eyeholes is the world's least convincing disguise.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "But nobody can see my face. Except my face. And my whole body.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Looking Out Across a Park Mysteriously, twenty dollars.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Fancy meeting you two on this gorgeous, sunny morning!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "whoosh",
+          "react": {
+            "leo": "shocked",
+            "max": "neutral"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Brad. We're just two strangers reading newspapers. With holes in them.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Love that. Recycling and reading. Buddy, I heard about Gary's ribs.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Let me help you find the thief. I jog past everything.",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "That's very nice, Brad. But we already know it's the dog.",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "gasp",
+          "react": {
+            "max": "shocked",
+            "brad": "shocked"
+          }
+        },
+        {
+          "who": "brad",
+          "text": "Biscuit? Buddy, why would you keep investigating, then?",
+          "emotion": "shocked",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Because Max is billing Gary by the day.",
+          "emotion": "happy",
+          "pose": "idle",
+          "zoom": true,
+          "sfx": "crash",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "That statement is technically hearsay.",
+          "emotion": "smug",
+          "pose": "up",
+          "zoom": true,
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, that's not really how hearsay works. But I admire your hustle!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Thank you. Consultation with a jogger, fifteen dollars.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        "pickett",
+        "max",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "pickett",
+          "text": "Show-and-tell, class. Max, you claim to have an entrepreneurship project.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Correct, Ms. Pickett. Max Investigations. Justice, billed hourly. Here is my case file.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "I'm the intern. I'm paid in cookies, but I haven't seen one.",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "Hm. Page one, a suspect list with only one neighbor on it.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "He's very fit. That's always suspicious.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "Page two, the evidence. Barbecue sauce on the whiskers of the dog.",
+          "emotion": "neutral",
+          "pose": "point",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Planted, Ms. Pickett. Whiskers are very easy to plant.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "Planted. By whom, exactly? A hypothetical raccoon?",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "leo",
+          "text": "Ooh, Max, she knows about the raccoon!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "gasp",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Leo, please stop helping.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "Page three, an invoice. Thinking Face, fifteen dollars. Dramatic Pause, eight.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "And Looking Out a Window Mysteriously, twenty. Is that the window?",
+          "emotion": "neutral",
+          "pose": "point",
+          "sfx": "rimshot",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "It's a very mysterious window, Ms. Pickett.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "Well, Max. You've earned a B-minus for creativity.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "I'll take it. What's the other grade?",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "pickett",
+          "text": "An F for ethics. Please bill yourself for the tutoring.",
+          "emotion": "smug",
+          "pose": "up",
+          "zoom": true,
+          "sfx": "crash",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "front_yard",
+      "cast": [
+        "dad",
+        "brad",
+        "max",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Brad! Everyone gather round! I'm publicly accusing you of rib theft!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Is this a new hobby? I love new hobbies!",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Look at that lawn! Nobody grows grass that green without stealing ribs.",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {
+            "brad": "happy"
+          }
+        },
+        {
+          "who": "brad",
+          "text": "Aw, thanks, Buddy! It's just sunshine, water, and a little love.",
+          "emotion": "happy",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Love? That's practically a confession!",
+          "emotion": "shocked",
+          "pose": "up",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Tell you what, Buddy. I'll share my ribs. All of them!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "I don't want your ribs!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Then borrow my lawn mower! It practically mows itself.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "My mower works fine! It just needs a few kicks.",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "And you can have my recipe! The secret ingredient is kindness.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Stop being nice at me! I'm trying to be furious!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Mr. Gary, he offered you everything. That's kind of the opposite of stealing.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Leo, you're off the clock. Gary, here is your final invoice.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "whoosh",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Forty-seven pages?! Where's the part where you find my ribs?",
+          "emotion": "shocked",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Page forty-six. Looking Out a Window Mysteriously, twenty dollars. Seven times.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "I held the window, Mr. Gary. It was very heavy.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "I'll cover it, Buddy! Happy to help a neighbor!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Over my dead lawn! I'll pay it myself!",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "crash",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Wonderful. He chose the expensive option. Cash, check, or pride accepted.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "mom",
+        "dad",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Why is everyone in my kitchen, and why is Gary holding a phone book?",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "It's the invoice, Linda. Max solved the case. Go ahead, son.",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "After exhaustive investigation, the culprit is... Biscuit.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "gasp",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof?",
+          "emotion": "shocked",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Biscuit?! My own dog? My ribs were a masterpiece!",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "I'm shocked too, Gary. Payment is due immediately.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Funny. Leo told the whole park it was the dog on Wednesday.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Hearsay. Also, Leo is an unpaid intern. Mostly cookies.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Gary, before you sign anything else, let's check the drawer labeled Broccoli.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Nobody opens that drawer, Linda. It's basically a vegetable graveyard.",
+          "emotion": "shocked",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Exactly. Nobody in this family has opened it since March.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Here are your ribs, Gary. Wrapped, chilled, and perfectly safe.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "pop",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "You hid my ribs in broccoli jail?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "You were sneaking midnight bites. The cookoff needs ribs, not crumbs.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Then what did Biscuit eat?",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "The practice batch I left out as a decoy.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "So technically, Biscuit only ate evidence. I'd call that cooperation.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Technically, you owe your father a refund.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "He says the decoy needed more salt.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "backyard",
+      "cast": [
+        "brad",
+        "dad",
+        "mom",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "brad",
+          "text": "Welcome to the Saturday cookoff, Buddy! The judges are just past the fence.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Brad, my ribs will make your perfect ribs weep.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Can't wait! Mine are tiny and humble. Like a bonsai, Buddy.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Gary, the judges are looking. Take a bow, honey.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Thank you, thank you. I accept your adoration.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Mom is sprinkling something on the ribs while he bows.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Just a little love, Max. And a lot of paprika.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "The judges are making noises! Good ones! Buddy, I think they're crying!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "First place goes to... Gary! Buddy, you did it!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "I won? I WON! Linda, did you hear that?",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Beaten fair and square! I'm so proud of you, Buddy!",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Stop being proud of me! I'm trying to gloat!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Max, sweetheart, your invoice. Fridge Rental: fifty dollars.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "I'm sorry, what?",
+          "emotion": "shocked",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Broccoli Drawer Storage: seventy-five. Teaching You a Lesson: priceless.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "That last item has no dollar amount. It's legally unenforceable.",
+          "emotion": "neutral",
+          "pose": "up",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Check your allowance. It's been enforced.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof!",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Wait. Who took the last rib bone?",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {
+            "mom": "smug"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Gary, I'm accepting new clients. A Thinking Face is fifteen dollars.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {}
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Bills Dad to Solve the Missing Ribs Case 🍖",
+    "description": "Dad's famous cookout ribs have vanished, and Max opens a detective agency that charges by the hour. The longer the case, the bigger the bill!\nBrad is suspiciously cheerful, Leo can't keep a secret, and Mom is one step ahead as always.\nWho really ate the ribs? Watch to find out!\n#MaxAttacks #FamilySitcom #AnimatedComedy #FunnyCartoon #DadVsBrad",
+    "tags": [
+      "Max Attacks",
+      "family sitcom",
+      "animated comedy",
+      "funny cartoon",
+      "kid genius",
+      "dad vs neighbor",
+      "detective comedy",
+      "missing ribs",
+      "clean comedy",
+      "family cartoon",
+      "Mom wins",
+      "funny dog",
+      "sitcom animation",
+      "prank kid"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "story": 7,
+      "jokes": 8,
+      "ending": 7,
+      "clarity": 9
+    },
+    "total": 39,
+    "ringkasan": "Gary menemukan iga rahasianya hilang dari kulkas dan merekrut Max, anaknya yang berumur sepuluh tahun, untuk mendirikan agensi detektif swasta. Max mulai menyelidiki tetangga mereka yang terlalu ramah, Brad, sambil mengenakan biaya untuk setiap tindakan konyol kepada Gary. Di akhir cerita, terungkap bahwa Iga tersebut sebenarnya disembunyikan oleh istrinya di laci brokoli untuk mencegah Gary memakannya sebelum kompetisi. Episode ditutup dengan kemenangan Gary di kontes memasak dan Max yang terkena batunya karena tagihan ibunya sendiri.",
+    "kenapa_lucu": "Komedi berpusat pada parodi investigasi noir yang dicampur dengan birokrasi penagihan anak kecil yang konyol, seperti 'Thinking Face' seharga 15 dolar. Penonton Barat akan menyukai kontras antara investigasi serius ala detektif hardboiled dengan obrolan tetangga pinggiran kota yang pasif-agresif.",
+    "risiko": "-",
+    "saran": "Perjelas sedikit motivasi ibu menyembunyikan iga di awal agar twist di bagian akhir terasa lebih mengejutkan dan tidak terlalu mendadak.",
+    "lolos": true,
+    "kata": 1589
+  }
+}
