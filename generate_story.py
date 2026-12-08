@@ -24,7 +24,7 @@ HISTORY = os.path.join(HERE, "history.json")
 # Urutan model dicoba satu per satu. Nama model Gemini sering berganti; kalau semuanya
 # gagal, isi GEMINI_MODEL dengan nama model gratis terbaru dari Google AI Studio.
 MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-flash-latest", "gemini-flash-lite-latest",
-                      "gemini-2.5-flash"] if m]
+                      "gemini-3.5-flash-lite"] if m]
 
 SERIES_BIBLE = """
 SERIES: "MAX ATTACKS!" - a family-friendly animated sitcom of 30-50 second episodes for YouTube Shorts.
@@ -145,7 +145,7 @@ def _call_gemini_only(prompt, key, temperature=1.0):
         except urllib.error.HTTPError as e:
             last_err = f"{model}: HTTP {e.code} {e.read()[:300]!r}"
             print("[story] gagal", last_err)
-            if e.code == 429:
+            if e.code in (429, 500, 503):        # sibuk / kuota: tunggu sebentar
                 time.sleep(20)
         except Exception as e:  # noqa
             last_err = f"{model}: {e}"
@@ -170,7 +170,14 @@ def call_gemini(prompt, key=None, temperature=1.0, role="writer"):
             if not gkey:
                 raise
             print(f"[story] Claude gagal ({e}), pindah ke Gemini")
-    return _call_gemini_only(prompt, gkey, temperature)
+        return _call_gemini_only(prompt, gkey, temperature)
+    try:
+        return _call_gemini_only(prompt, gkey, temperature)
+    except Exception as e:  # noqa
+        if not orkey:
+            raise
+        print(f"[story] Gemini gagal ({e}), juri pindah ke Claude")
+        return call_openrouter(prompt, orkey, temperature)
 
 
 def parse_json(raw):

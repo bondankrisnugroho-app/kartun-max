@@ -93,8 +93,15 @@ def one_video(i):
 
 def main():
     n = int(os.environ.get("VIDEO_COUNT", "1"))
+    done = 0
     for i in range(n):
-        story_path, video = one_video(i)
+        try:
+            story_path, video = one_video(i)
+        except Exception:                       # satu video gagal -> video lain tetap diterbitkan
+            traceback.print_exc()
+            print(f"[run] video #{i + 1} gagal, dilewati")
+            continue
+        done += 1
         story = json.load(open(story_path, encoding="utf-8"))
         # salinan cerita di samping video (dipakai vidIQ untuk judul/deskripsi/tag)
         json.dump(story, open(os.path.splitext(video)[0] + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
@@ -121,6 +128,8 @@ def main():
                       f"📝 Terjemahan dialog:\n{rv.get('terjemahan', '-')}")
             telegram("sendMessage", {"text": detail[:4000]})
         print(f"[run] selesai: {video}")
+    if done == 0:
+        raise SystemExit("Tidak ada video yang berhasil dibuat hari ini")
 
 
 if __name__ == "__main__":
