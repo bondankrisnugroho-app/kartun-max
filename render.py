@@ -17,6 +17,7 @@ from PIL import Image, ImageDraw, ImageFont
 import audio
 import backgrounds
 import characters
+import motion
 
 FPS = 30
 W, H = 1080, 1920
@@ -49,8 +50,10 @@ def validate(story):
             ln.setdefault("emotion", "neutral")
             if ln["emotion"] not in characters.EXPRESSIONS:
                 ln["emotion"] = "neutral"
-            if ln.get("pose") not in ("idle", "point", "up", "hips"):
+            if ln.get("pose") not in motion.LINE_POSES:
                 ln["pose"] = "idle"
+            if ln.get("action") not in motion.ACTIONS:
+                ln["action"] = None
             if ln.get("sfx") and ln["sfx"] not in audio.SFX_NAMES:
                 ln["sfx"] = None
             for k, v in list(ln.get("react", {}).items()):
@@ -78,7 +81,7 @@ def build_timeline(story):
             levels = np.digitize(rms, [0.12, 0.35, 0.62])
             events.append({"scene": si, "start": t, "end": t + dur, "wav": wav, "levels": levels, **ln})
             t += dur + GAP
-    total = t + 0.9
+    total = t + 1.9                     # ruang untuk jingle "ta-da" di akhir
     return events, total
 
 
@@ -173,6 +176,12 @@ def render_frames(story, events, total, pipe):
         blinks[k] = s
 
     nframes = int(total * FPS)
+    starts = []
+    for si in range(len(story["scenes"])):
+        first = min((e["start"] for e in events if e["scene"] == si), default=0.0)
+        starts.append(0.0 if si == 0 else max(0.0, first - 0.25))
+    mot = motion.Motion(story["scenes"], events, starts, W, lambda si: SLOTS[len(story["scenes"][si]["cast"])][1],
+                        walk_time=0.55, px=1.0)
     state = {}          # ekspresi/pose bertahan per karakter
     cur_scene = -1
     title = story.get("title", "")
@@ -205,30 +214,34 @@ def render_frames(story, events, total, pipe):
             cx = xs[ci]
             st = state[key]
             pose = st["pose"]
-            if not (ev is not None and ev["who"] == key and t < ev["end"] + 0.4) and pose in ("point", "up"):
+            is_spk = ev is not None and ev["who"] == key
+            if not (is_spk and t < ev["end"] + 0.4) and pose not in ("idle", "hips"):
                 pose = "idle"                   # tangan turun lagi setelah selesai bicara
             if pose == "point" and cx > 540:
                 pose = "point_l"
             mouth = 0
-            dy = 0
-            is_spk = ev is not None and ev["who"] == key
             if is_spk:
                 spk_x = cx
                 if speaking:
                     li = min(int((t - ev["start"]) * FPS), len(ev["levels"]) - 1)
                     mouth = int(ev["levels"][li])
-                    dy = -10 * abs(math.sin(2 * math.pi * 1.6 * (t - ev["start"])))
-                if ev.get("action") == "jump" and t - ev["start"] < 0.6:
-                    dy -= 170 * math.sin(math.pi * (t - ev["start"]) / 0.6)
-            # arah pandang: ke pembicara, pembicara melihat ke tengah
+            # arah pandang: ke pembicara, pembicara melihat ke tengah / lawan bicara
             if is_spk or ev is None:
                 look = 1 if cx < 540 else (-1 if cx > 540 else 0)
+                others = [x for x in xs if x != cx]
+                listener = sum(others) / len(others) if others else None
             else:
-                sx = xs[cast.index(ev["who"])]
-                look = 1 if sx > cx else -1
+                listener = xs[cast.index(ev["who"])]
+                look = 1 if listener > cx else -1
+            m = mot.compute(t, si, key, cx, scale, ev, st["expr"], pose, listener)
+            if m is None:
+                continue
+            if m["look"] is not None:
+                look = m["look"]
             blink = fi in blinks[key]
-            img = characters.render(key, st["expr"], mouth, blink, pose, look, scale)
-            frame.alpha_composite(img, (int(cx - img.width / 2), int(FEET_Y - 880 * scale + dy)))
+            img = characters.render(key, st["expr"], mouth, blink, m["pose"], look, scale, m["fx"])
+            img, ax, ay = motion.apply(img, scale, m)
+            frame.alpha_composite(img, (int(m["x"] - ax), int(FEET_Y - ay + m["dy"])))
 
         # kamera zoom ke pembicara
         if ev is not None and ev.get("zoom") and t < ev["end"] + GAP:
@@ -270,7 +283,20 @@ def mix_audio(events, total):
     env = np.convolve(np.abs(voice), np.ones(2400) / 2400, mode="same")
     duck = np.where(env > 0.02, 0.07, 0.16)
     duck = np.convolve(duck, np.ones(4800) / 4800, mode="same")
-    out = voice + fx * 0.8 + mus * duck
+    # jingle tema: 1 bar pembuka (musik latar masuk setelahnya) + "ta-da!" setelah punchline
+    sting = audio.jingle("sting")
+    end = audio.jingle("end")
+    end_at = int((events[-1]["end"] + 0.15) * audio.SR)
+    ramp = np.ones(n)
+    a = len(sting) - int(0.4 * audio.SR)
+    ramp[:a] = 0
+    ramp[a:a + int(0.4 * audio.SR)] = np.linspace(0, 1, int(0.4 * audio.SR))
+    ramp[max(0, end_at - int(0.3 * audio.SR)):] = 0
+    jing = np.zeros(n, np.float32)
+    jing[:len(sting)] += sting[:n]
+    tada = np.zeros(n, np.float32)
+    tada[end_at:end_at + len(end)] += end[: max(0, n - end_at)]
+    out = voice + fx * 0.8 + mus * duck * ramp + jing * np.clip(duck * 2.2, 0, 0.35) + tada * 0.75
     out = out / max(1.0, np.max(np.abs(out)) / 0.95)
     return out[: int(total * audio.SR)]
 

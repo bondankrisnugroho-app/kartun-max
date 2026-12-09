@@ -19,6 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 import audio
 import backgrounds_wide as bgw
 import characters
+import motion
 
 FPS = 24
 W, H = 1920, 1080
@@ -55,8 +56,10 @@ def validate(ep):
                 raise StoryError(f"scene {si}: '{ln.get('who')}' bicara tapi tidak ada di cast")
             if ln.get("emotion") not in characters.EXPRESSIONS:
                 ln["emotion"] = "neutral"
-            if ln.get("pose") not in ("idle", "point", "up", "hips"):
+            if ln.get("pose") not in motion.LINE_POSES:
                 ln["pose"] = "idle"
+            if ln.get("action") not in motion.ACTIONS:
+                ln["action"] = None
             if ln.get("sfx") and ln["sfx"] not in audio.SFX_NAMES:
                 ln["sfx"] = None
             ln["react"] = {k: v for k, v in (ln.get("react") or {}).items()
@@ -251,6 +254,8 @@ def render_frames(ep, events, scene_starts, total, pipe):
     outro = end_card()
     outro_start = total - OUTRO
     ei = 0
+    mot = motion.Motion(ep["scenes"], events, [s + 0.2 for s in scene_starts], W,
+                        lambda si: SCALES[len(ep["scenes"][si]["cast"])], walk_time=0.9, px=0.8)
     cur_scene, state = -1, {}
     for fi in range(int(total * FPS)):
         t = fi / FPS
@@ -286,28 +291,33 @@ def render_frames(ep, events, scene_starts, total, pipe):
             cx, st = xs[ci], state[key]
             is_spk = ev is not None and ev["who"] == key
             pose = st["pose"]
-            if not (is_spk and t < ev["end"] + 0.4) and pose in ("point", "up"):
+            if not (is_spk and t < ev["end"] + 0.4) and pose not in ("idle", "hips"):
                 pose = "idle"
             if pose == "point" and cx > 960:
                 pose = "point_l"
-            mouth, dy = 0, 0
+            mouth = 0
             if is_spk:
                 spk_x, spk_key = cx, key
                 if speaking:
                     li = min(int((t - ev["start"]) * FPS), len(ev["levels"]) - 1)
                     mouth = int(ev["levels"][li])
-                    dy = -8 * abs(math.sin(2 * math.pi * 1.6 * (t - ev["start"])))
-                if ev.get("action") == "jump" and t - ev["start"] < 0.6:
-                    dy -= 150 * math.sin(math.pi * (t - ev["start"]) / 0.6)
+            others = [x for x in xs if x != cx]
             if ev is None:
-                look = 0
+                look, listener = 0, None
             elif is_spk:
-                others = [x for x in xs if x != cx]
-                look = (1 if sum(others) / len(others) > cx else -1) if others else 0
+                listener = sum(others) / len(others) if others else None
+                look = (1 if listener > cx else -1) if others else 0
             else:
-                look = 1 if xs[cast.index(ev["who"])] > cx else -1
-            img = characters.render(key, st["expr"], mouth, fi in blinks[key], pose, look, scale)
-            frame.alpha_composite(img, (int(cx - img.width / 2), int(FEET_Y - 880 * scale + dy)))
+                listener = xs[cast.index(ev["who"])]
+                look = 1 if listener > cx else -1
+            m = mot.compute(t, si, key, cx, scale, ev, st["expr"], pose, listener)
+            if m is None:
+                continue
+            if m["look"] is not None:
+                look = m["look"]
+            img = characters.render(key, st["expr"], mouth, fi in blinks[key], m["pose"], look, scale, m["fx"])
+            img, ax, ay = motion.apply(img, scale, m)
+            frame.alpha_composite(img, (int(m["x"] - ax), int(FEET_Y - ay + m["dy"])))
         # kamera: zoom pelan sepanjang adegan + zoom cepat ke pembicara
         scene_t = t - scene_starts[si]
         z = 1.0 + 0.03 * min(scene_t / 20.0, 1.0)
@@ -356,9 +366,14 @@ def mix(events, scene_starts, total):
     env = np.convolve(np.abs(voice), np.ones(2400) / 2400, mode="same")
     duck = np.where(env > 0.02, 0.05, 0.13)
     t = np.arange(n) / audio.SR
-    duck[(t < INTRO) | (t > total - OUTRO)] = 0.35                 # musik keras di intro & outro
     duck = np.convolve(duck, np.ones(4800) / 4800, mode="same")
-    out = voice + fx * 0.8 + mus * duck
+    # jingle tema penuh (dengan melodi) di intro & outro; musik latar diam saat jingle main
+    edge = (t < INTRO) | (t > total - OUTRO)
+    duck[edge] = 0.0
+    jing = np.zeros(n, np.float32)
+    put(jing, 0.0, audio.jingle("intro"))
+    put(jing, total - OUTRO, audio.jingle("outro"))
+    out = voice + fx * 0.8 + mus * duck + jing * 0.8
     out = out / max(1.0, np.max(np.abs(out)) / 0.95)
     return out[: int(total * audio.SR)]
 

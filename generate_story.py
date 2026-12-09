@@ -56,10 +56,15 @@ WRITE ONE EPISODE. Rules:
    "who": one of the cast keys,
    "text": the dialogue,
    "emotion": neutral|happy|angry|shocked|sad|smug,
-   "pose": idle|point|up|hips   (up = arms up, hips = hands on hips),
+   "pose": idle|point|up|hips|shrug|wave|facepalm|headgrab
+     (up = arms up, hips = hands on hips, shrug = "who knows?", wave = hello/bye,
+      facepalm = hand over face in disbelief, headgrab = both hands on head in panic),
    optional "sfx": boing|rimshot|crash|whoosh|slide_down|slide_up|pop|ding|gasp|fart,
    optional "zoom": true  (camera punch-in, use 2-3 times, ALWAYS on the punchline),
-   optional "action": jump|shake,
+   optional "action": jump|shake|fall|tremble|enter|exit
+     (jump = hops in surprise/joy, shake = camera shakes, fall = falls flat on the floor from shock,
+      tremble = shakes with fear, enter = walks into the scene on this line, exit = walks out after this line),
+   Use body comedy: vary poses a lot (rarely "idle"), use 2-4 actions per video, e.g. Dad "fall" on a big reveal.
    optional "react": {"<other cast key>": "<emotion>"} (how listeners react).
 7. The last line must have "sfx": "rimshot" and "zoom": true.
 8. "title": short clickable title max 6 words. "topic": one sentence summary.

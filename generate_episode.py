@@ -71,8 +71,14 @@ Rules:
 - Every scene starts with a quick line that tells the viewer where/why we are there.
 - Jokes every 2-3 lines; end each scene on a button joke. {act_rule}
 - Line fields: "who" (a cast key of that scene), "text", "emotion": neutral|happy|angry|shocked|sad|smug,
-  "pose": idle|point|up|hips, optional "sfx": boing|rimshot|crash|whoosh|slide_down|slide_up|pop|ding|gasp|fart|bark,
-  optional "zoom": true (punchlines only), optional "action": jump|shake, optional "react": {{"<cast key>": "<emotion>"}}.
+  "pose": idle|point|up|hips|shrug|wave|facepalm|headgrab (shrug = "who knows?", wave = hello/bye,
+  facepalm = hand over face in disbelief, headgrab = both hands on head in panic),
+  optional "sfx": boing|rimshot|crash|whoosh|slide_down|slide_up|pop|ding|gasp|fart|bark,
+  optional "zoom": true (punchlines only), optional "react": {{"<cast key>": "<emotion>"}},
+  optional "action": jump|shake|fall|tremble|enter|exit (jump = hops, shake = camera shakes, fall = falls flat on
+  the floor from shock, tremble = shakes with fear, enter = walks into the scene on this line, exit = walks out after it).
+- BODY COMEDY keeps viewers watching: vary poses constantly (rarely "idle"), give every scene 1-3 actions, let characters
+  "enter" mid-scene and "exit" on a button joke, and use "fall" for the biggest reveals.
 - "biscuit" lines are ONLY barks ("Woof!", "Woof woof!") with "sfx" omitted.
 Answer ONLY JSON: {{"scenes": [{{"bg": "...", "cast": ["..."], "lines": [ ... ]}}]}}
 """

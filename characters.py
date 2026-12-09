@@ -10,7 +10,8 @@ Parameter yang boleh berubah per frame hanyalah:
   - expr  : neutral | happy | angry | shocked | sad | smug
   - mouth : 0 (tertutup) .. 3 (terbuka lebar)  -> untuk lip-sync
   - blink : True/False
-  - pose  : idle | point | up | hips
+  - pose  : idle | point | up | hips | shrug | wave | facepalm | headgrab
+  - fx    : efek sementara (keringat, marah, air mata) - desain karakter tetap sama
   - look  : -1 (lihat kiri) | 0 | 1 (lihat kanan)
 """
 from functools import lru_cache
@@ -25,7 +26,8 @@ OUT = "#1b1b1b"   # warna garis luar
 SW = 7            # tebal garis luar
 
 EXPRESSIONS = ["neutral", "happy", "angry", "shocked", "sad", "smug"]
-POSES = ["idle", "point", "point_l", "up", "hips"]
+POSES = ["idle", "point", "point_l", "up", "hips", "shrug", "wave", "wave2", "facepalm", "headgrab"]
+FX_NAMES = ["", "angry", "angry2", "sweat", "tears"]
 
 
 # ----------------------------------------------------------------- helpers
@@ -68,10 +70,68 @@ def _arms(cfg, pose):
     elif pose == "hips":      # tangan di pinggang (marah / sok)
         left = _arm((lsx, lsy), (lsx - L * 0.55, lsy + L * 0.45), (lsx + 12, lsy + L * 0.75), sl, sk, th, hr)
         right = _arm((rsx, rsy), (rsx + L * 0.55, rsy + L * 0.45), (rsx - 12, rsy + L * 0.75), sl, sk, th, hr)
+    elif pose == "shrug":     # angkat bahu, telapak ke atas
+        left = _arm((lsx, lsy), (lsx - L * 0.5, lsy + L * 0.35), (lsx - L * 0.85, lsy + L * 0.02), sl, sk, th, hr)
+        right = _arm((rsx, rsy), (rsx + L * 0.5, rsy + L * 0.35), (rsx + L * 0.85, rsy + L * 0.02), sl, sk, th, hr)
+    elif pose in ("wave", "wave2"):   # melambai (wave2 = tangan sedikit bergeser, untuk animasi)
+        left = _arm((lsx, lsy), (lsx - 22, lsy + L * 0.5), (lsx - 18, lsy + L), sl, sk, th, hr)
+        hx = rsx + L * (0.95 if pose == "wave" else 0.7)
+        right = _arm((rsx, rsy), (rsx + L * 0.7, rsy - L * 0.05), (hx, rsy - L * 0.95), sl, sk, th, hr)
+    elif pose == "facepalm":  # tangan kanan digambar di depan wajah (_front)
+        left = _arm((lsx, lsy), (lsx - 22, lsy + L * 0.5), (lsx - 18, lsy + L), sl, sk, th, hr)
+        right = ""
+    elif pose == "headgrab":  # dua tangan memegang kepala (_front)
+        left = right = ""
     else:                     # idle
         left = _arm((lsx, lsy), (lsx - 22, lsy + L * 0.5), (lsx - 18, lsy + L), sl, sk, th, hr)
         right = _arm((rsx, rsy), (rsx + 22, rsy + L * 0.5), (rsx + 18, rsy + L), sl, sk, th, hr)
     return left + right
+
+
+class _FX:
+    """Efek wajah sementara (keringat, marah, air mata) - diatur oleh render(), bukan bagian desain karakter."""
+    v = ""
+
+    def get(self):
+        return self.v
+
+
+FX = _FX()
+
+
+def _front(cfg, f, pose, expr, fx):
+    """Lapisan paling depan: tangan yang menyentuh wajah + efek wajah. Kosong untuk pose/efek biasa."""
+    out = []
+    (exl, eyl), (exr, eyr) = f["eyeL"], f["eyeR"]
+    rx, ry = f["eye_rx"], f["eye_ry"]
+    if cfg and pose in ("facepalm", "headgrab"):
+        (lsx, lsy), (rsx, rsy) = cfg["shoulders"]
+        L, sl, sk, th, hr = cfg["arm_len"], cfg["sleeve"], cfg["skin"], cfg["arm_thick"], cfg["hand_r"]
+        if pose == "facepalm":
+            out.append(_arm((rsx, rsy), (rsx + L * 0.25, rsy - (rsy - eyr) * 0.35), (exr - rx * 0.2, eyr + ry * 0.2),
+                            sl, sk, th, hr * 1.45))
+        else:
+            out.append(_arm((lsx, lsy), (lsx - L * 0.55, lsy - (lsy - eyl) * 0.45), (exl - rx * 1.9, eyl - ry * 0.9),
+                            sl, sk, th, hr * 1.2))
+            out.append(_arm((rsx, rsy), (rsx + L * 0.55, rsy - (rsy - eyr) * 0.45), (exr + rx * 1.9, eyr - ry * 0.9),
+                            sl, sk, th, hr * 1.2))
+    if fx in ("angry", "angry2"):          # pipi merah + uap dari kepala
+        for x in (exl - rx * 0.3, exr + rx * 0.3):
+            out.append(f'<ellipse cx="{x}" cy="{eyl + ry * 1.25}" rx="{rx * 0.75}" ry="{ry * 0.3}" fill="#ff2b2b" opacity="0.45"/>')
+        k = 1 if fx == "angry" else -1
+        for side, x0 in ((-1, exl - rx * 2.3), (1, exr + rx * 2.3)):
+            y0 = eyl - ry * 2.2 - (10 if k * side > 0 else 0)
+            for i, r in enumerate((16, 22, 13)):
+                out.append(_e(x0 + side * i * 10, y0 - i * 26, r, r * 0.85, "#f4f4f4", 4))
+    elif fx == "sweat":                     # tetes keringat
+        x, y = exr + rx * 1.7, eyr - ry * 1.0
+        out.append(f'<path d="M {x},{y-30} Q {x+16},{y} {x},{y+10} Q {x-16},{y} {x},{y-30} Z" fill="#7fd3ff" stroke="{OUT}" stroke-width="4"/>')
+        out.append(f'<path d="M {x+30},{y-36} L {x+44},{y-54} M {x+34},{y-20} L {x+54},{y-26}" stroke="{OUT}" stroke-width="5" stroke-linecap="round"/>')
+    elif fx == "tears":                     # air mata mengalir
+        for x in (exl, exr):
+            out.append(f'<path d="M {x-8},{eyl + ry * 0.7} Q {x-14},{eyl + ry * 2.2} {x-4},{eyl + ry * 3.0} '
+                       f'L {x+8},{eyl + ry * 3.0} Q {x+12},{eyl + ry * 2.2} {x+8},{eyl + ry * 0.7} Z" fill="#7fd3ff" opacity="0.9"/>')
+    return "".join(out)
 
 
 # ------------------------------------------------------------------ face
@@ -213,8 +273,9 @@ def draw_max(expr, mouth, blink, pose, look):
     s.append(_p("M 228,525 L 224,585 M 272,525 L 276,585", "none", 5))             # tali hoodie
     s.append(_e(224, 590, 6, 6, "#ffffff", 4) + _e(276, 590, 6, 6, "#ffffff", 4))
     # lengan
-    s.append(_arms({"shoulders": ((168, 545), (332, 545)), "arm_len": 140, "sleeve": hoodie,
-                    "skin": skin, "arm_thick": 30, "hand_r": 22}, pose))
+    arm = {"shoulders": ((168, 545), (332, 545)), "arm_len": 140, "sleeve": hoodie,
+                    "skin": skin, "arm_thick": 30, "hand_r": 22}
+    s.append(_arms(arm, pose))
     # kepala
     s.append(_e(108, 395, 28, 32, skin) + _e(392, 395, 28, 32, skin))
     s.append(_e(250, 385, 142, 136, skin))
@@ -233,6 +294,7 @@ def draw_max(expr, mouth, blink, pose, look):
     s.append(_eyes(face, expr, blink, look))
     s.append(_p("M 244,420 Q 236,440 254,442", "none", 6))                         # hidung
     s.append(_mouth(face, expr, mouth, "max"))
+    s.append(_front(locals().get("arm"), face, pose, expr, FX.get()))
     return "".join(s)
 
 
@@ -260,8 +322,9 @@ def draw_dad(expr, mouth, blink, pose, look):
         s.append(f'<circle cx="262" cy="{y}" r="6" fill="#ffffff" stroke="{OUT}" stroke-width="4"/>')
     s.append(_p("M 125,655 Q 250,695 375,655 L 372,680 Q 250,718 128,680 Z", "#4b2e17", 5))  # ikat pinggang
     s.append(_p("M 232,682 L 268,682 L 268,706 L 232,706 Z", "#e0b43a", 5))
-    s.append(_arms({"shoulders": ((140, 410), (360, 410)), "arm_len": 210, "sleeve": shirt,
-                    "skin": skin, "arm_thick": 40, "hand_r": 28}, pose))
+    arm = {"shoulders": ((140, 410), (360, 410)), "arm_len": 210, "sleeve": shirt,
+                    "skin": skin, "arm_thick": 40, "hand_r": 28}
+    s.append(_arms(arm, pose))
     # kepala
     s.append(_e(138, 235, 24, 30, skin) + _e(362, 235, 24, 30, skin))
     s.append(_e(250, 225, 118, 128, skin))
@@ -280,6 +343,7 @@ def draw_dad(expr, mouth, blink, pose, look):
     s.append(f'<path d="M 140,210 L 168,206 M 332,206 L 360,210" stroke="{OUT}" stroke-width="7"/>')
     s.append(_p("M 250,248 Q 228,280 252,284 Q 272,282 262,262", skin, 6))          # hidung besar
     s.append(_mouth(face, expr, mouth, "dad"))
+    s.append(_front(locals().get("arm"), face, pose, expr, FX.get()))
     return "".join(s)
 
 
@@ -301,8 +365,9 @@ def draw_mom(expr, mouth, blink, pose, look):
     s.append(_p("M 175,430 Q 180,400 220,396 L 280,396 Q 320,400 325,430 L 330,625 L 170,625 Z", top))
     s.append(_p("M 222,398 Q 250,440 278,398", skin, 5))
     s.append(_p("M 170,598 L 330,598 L 330,625 L 170,625 Z", "#6e2f87", 5))
-    s.append(_arms({"shoulders": ((180, 430), (320, 430)), "arm_len": 175, "sleeve": top,
-                    "skin": skin, "arm_thick": 28, "hand_r": 22}, pose))
+    arm = {"shoulders": ((180, 430), (320, 430)), "arm_len": 175, "sleeve": top,
+                    "skin": skin, "arm_thick": 28, "hand_r": 22}
+    s.append(_arms(arm, pose))
     # kepala
     s.append(_e(144, 280, 22, 28, skin) + _e(356, 280, 22, 28, skin))
     s.append(f'<circle cx="140" cy="322" r="18" fill="none" stroke="#e0b43a" stroke-width="7"/>')
@@ -317,6 +382,7 @@ def draw_mom(expr, mouth, blink, pose, look):
     s.append(_eyes(face, expr, blink, look))
     s.append(_p("M 246,290 Q 236,312 256,314", "none", 6))
     s.append(_mouth(face, expr, mouth, "mom"))
+    s.append(_front(locals().get("arm"), face, pose, expr, FX.get()))
     return "".join(s)
 
 
@@ -341,8 +407,9 @@ def draw_leo(expr, mouth, blink, pose, look):
     s.append(_p("M 165,560 Q 168,525 210,520 L 290,520 Q 332,525 335,560 L 338,690 L 162,690 Z", shirt))
     s.append(_p("M 250,575 L 262,605 L 294,606 L 268,625 L 278,656 L 250,638 L 222,656 L 232,625 L 206,606 L 238,605 Z", "#ffe066", 5))
     s.append(_p("M 188,522 L 178,690", "none", 14) + _p("M 312,522 L 322,690", "none", 14))
-    s.append(_arms({"shoulders": ((172, 548), (328, 548)), "arm_len": 135, "sleeve": shirt,
-                    "skin": skin, "arm_thick": 26, "hand_r": 21}, pose))
+    arm = {"shoulders": ((172, 548), (328, 548)), "arm_len": 135, "sleeve": shirt,
+                    "skin": skin, "arm_thick": 26, "hand_r": 21}
+    s.append(_arms(arm, pose))
     # kepala bulat
     s.append(_e(118, 400, 26, 30, skin) + _e(382, 400, 26, 30, skin))
     s.append(_e(250, 395, 135, 128, skin))
@@ -354,6 +421,7 @@ def draw_leo(expr, mouth, blink, pose, look):
     s.append(_eyes(face, expr, blink, look))
     s.append(_e(250, 440, 16, 11, "#5e3721", 5))                             # hidung bulat
     s.append(_mouth(face, expr, mouth, "leo"))
+    s.append(_front(locals().get("arm"), face, pose, expr, FX.get()))
     return "".join(s)
 
 
@@ -393,6 +461,7 @@ def draw_biscuit(expr, mouth, blink, pose, look):
         s.append(_p("M 240,630 Q 240,668 256,666 Q 266,664 262,630 Z", "#e8737f", 5))
     else:
         s.append(_p("M 228,622 Q 250,636 272,622", "none", 6))
+    s.append(_front(locals().get("arm"), face, pose, expr, FX.get()))
     return "".join(s)
 
 
@@ -412,8 +481,9 @@ def draw_brad(expr, mouth, blink, pose, look):
     s.append(_p("M 140,395 Q 150,360 205,355 L 295,355 Q 350,360 360,395 L 330,650 L 170,650 Z", top))
     s.append(_p("M 205,357 Q 250,400 295,357", skin, 5))
     s.append(_p("M 232,470 L 268,470 M 250,452 L 250,488", "none", 8))               # logo plus di kaos
-    s.append(_arms({"shoulders": ((150, 405), (350, 405)), "arm_len": 205, "sleeve": skin,
-                    "skin": skin, "arm_thick": 36, "hand_r": 26}, pose))
+    arm = {"shoulders": ((150, 405), (350, 405)), "arm_len": 205, "sleeve": skin,
+                    "skin": skin, "arm_thick": 36, "hand_r": 26}
+    s.append(_arms(arm, pose))
     # kepala kotak-ish
     s.append(_e(140, 240, 22, 28, skin) + _e(360, 240, 22, 28, skin))
     s.append(_p("M 145,170 Q 150,110 250,108 Q 350,110 355,170 L 352,290 Q 345,345 250,350 Q 155,345 148,290 Z", skin))
@@ -430,6 +500,7 @@ def draw_brad(expr, mouth, blink, pose, look):
         s.append(_p("M 215,319 L 285,319", "none", 3))
     else:
         s.append(_mouth(face, expr, mouth, "brad"))
+    s.append(_front(locals().get("arm"), face, pose, expr, FX.get()))
     return "".join(s)
 
 
@@ -454,8 +525,9 @@ def draw_pickett(expr, mouth, blink, pose, look):
     for i, x in enumerate(range(222, 282, 10)):
         y = 392 + 40 * (1 - ((x - 250) / 32) ** 2)
         s.append(f'<circle cx="{x}" cy="{y:.0f}" r="5" fill="#ffffff" stroke="{OUT}" stroke-width="2"/>')
-    s.append(_arms({"shoulders": ((182, 415), (318, 415)), "arm_len": 175, "sleeve": cardigan,
-                    "skin": skin, "arm_thick": 26, "hand_r": 21}, pose))
+    arm = {"shoulders": ((182, 415), (318, 415)), "arm_len": 175, "sleeve": cardigan,
+                    "skin": skin, "arm_thick": 26, "hand_r": 21}
+    s.append(_arms(arm, pose))
     # kepala lonjong + sanggul abu-abu
     s.append(_e(250, 92, 52, 46, "#a9a9b3"))
     s.append(_e(158, 260, 20, 26, skin) + _e(342, 260, 20, 26, skin))
@@ -471,14 +543,20 @@ def draw_pickett(expr, mouth, blink, pose, look):
     s.append('<path d="M 178,250 Q 165,330 190,380 M 322,250 Q 335,330 310,380" fill="none" stroke="#e0b43a" stroke-width="3"/>')
     s.append(_p("M 250,270 L 242,302 L 258,302", "none", 5))
     s.append(_mouth(face, expr, mouth, "pickett"))
+    s.append(_front(locals().get("arm"), face, pose, expr, FX.get()))
     return "".join(s)
 
 
 # ============================================================== RENDERING
 @lru_cache(maxsize=400)   # dibatasi supaya memori GitHub tidak penuh
-def render(key, expr="neutral", mouth=0, blink=False, pose="idle", look=0, scale=1.0):
-    """Kembalikan PIL.Image RGBA karakter (ukuran W x 900 * scale). Titik tengah karakter = W/2."""
-    body = CHARACTERS[key]["draw"](expr, mouth, blink, pose, look)
+def render(key, expr="neutral", mouth=0, blink=False, pose="idle", look=0, scale=1.0, fx=""):
+    """Kembalikan PIL.Image RGBA karakter (ukuran W x 900 * scale). Titik tengah karakter = W/2.
+    fx = efek wajah sementara: '' | angry | angry2 | sweat | tears"""
+    FX.v = fx
+    try:
+        body = CHARACTERS[key]["draw"](expr, mouth, blink, pose, look)
+    finally:
+        FX.v = ""
     w, h = int(W * scale), int(900 * scale)
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="{-PAD} 0 {W} 900">{body}</svg>'
     png = cairosvg.svg2png(bytestring=svg.encode())

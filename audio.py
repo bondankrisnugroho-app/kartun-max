@@ -164,9 +164,175 @@ def music_loop():
     return (x / np.max(np.abs(x)) * 0.5).astype(np.float32)
 
 
+# ------------------------------------------------- JINGLE "MAX ATTACKS!"
+# Lagu tema sendiri (bebas hak cipta): gaya kartun jenaka, 126 bpm, swing,
+# bass tuba "oom-pah", petikan pizzicato, drum + tepuk tangan, melodi xylofon + kazoo.
+# Akor: F | D7 | Gm | C7 | F | D7 | Gm C7 | F   (progresi klasik kartun)
+BPM = 126
+BEAT = 60 / BPM
+_CHORDS = [[53, 57, 60], [50, 54, 57, 60], [55, 58, 62], [48, 52, 55, 58],
+           [53, 57, 60], [50, 54, 57, 60], [55, 58, 62], [53, 57, 60]]
+_ROOT = [41, 38, 43, 36, 41, 38, 43, 41]
+_ROOT2 = {6: (2, 36)}                       # bar 7 ketukan 3 pindah ke C
+# melodi: (ketukan, nada MIDI, durasi ketukan) per bar
+_MELODY = [
+    [(0, 72, .5), (.5, 69, .25), (.75, 72, .25), (1, 77, .5), (1.5, 76, .25), (2, 72, .5), (3, 74, .25), (3.5, 76, .5)],
+    [(0, 78, .5), (.5, 74, .25), (1, 72, .5), (1.5, 69, .5), (2, 66, .5), (3, 69, .5), (3.5, 72, .5)],
+    [(0, 74, .5), (.5, 70, .25), (1, 67, .5), (2, 70, .25), (2.5, 74, .25), (3, 79, .75)],
+    [(0, 76, .75), (1, 72, .25), (1.5, 70, .5), (2, 67, .5), (3, 64, .25), (3.5, 67, .25)],
+    [(0, 72, .5), (.5, 69, .25), (.75, 72, .25), (1, 77, .5), (1.5, 76, .25), (2, 72, .5), (3, 74, .25), (3.5, 76, .5)],
+    [(0, 78, .5), (.5, 74, .25), (1, 72, .5), (1.5, 69, .5), (2, 66, .5), (3, 69, .5), (3.5, 72, .5)],
+    [(0, 74, .5), (1, 70, .5), (2, 76, .5), (3, 72, .5)],
+    [(0, 77, 1.0), (2, 72, .25), (2.5, 77, 1.0)],
+]
+
+
+def _hz(m):
+    return 440.0 * 2 ** ((m - 69) / 12)
+
+
+def _swing(b):
+    """Ketukan offbeat (x.5) digeser sedikit -> terasa 'bouncy'."""
+    frac = b % 1
+    return b + (1 / 6 if abs(frac - 0.5) < 1e-6 else 0)
+
+
+def _tone(freq, dur, harm, decay, vib=0.0, att=0.004):
+    t = _t(dur)
+    ph = 2 * np.pi * freq * t
+    if vib:
+        ph += vib * np.sin(2 * np.pi * 5.5 * t) * (t > 0.08)
+    x = sum(a * np.sin(ph * k) for k, a in harm)
+    e = _env(len(t), att, decay)
+    rel = min(len(t), int(SR * 0.03))
+    e[-rel:] *= np.linspace(1, 0, rel)
+    return x * e
+
+
+def _marimba(m, dur):
+    return _tone(_hz(m), max(dur * BEAT, 0.35), [(1, 1.0), (4, 0.35), (10, 0.08)], 0.22)
+
+
+def _kazoo(m, dur):
+    """Kazoo/terompet mainan: gergaji lembut + getar -> suara jenaka."""
+    f = _hz(m)
+    t = _t(dur * BEAT * 0.95)
+    ph = 2 * np.pi * f * t + 0.35 * np.sin(2 * np.pi * 6 * t)
+    x = sum(np.sin(ph * k) / k ** 1.1 for k in range(1, 9))
+    buzz = 1 + 0.15 * np.sign(np.sin(ph * 2))
+    e = _env(len(t), 0.02)
+    rel = min(len(t), int(SR * 0.05))
+    e[-rel:] *= np.linspace(1, 0, rel)
+    return x * buzz * e * 0.5
+
+
+def _tuba(m, dur):
+    return _tone(_hz(m), dur * BEAT, [(1, 1.0), (2, 0.5), (3, 0.25), (4, 0.1)], 0.35, att=0.015)
+
+
+def _pizz(m):
+    return _tone(_hz(m), 0.35, [(1, 1.0), (2, 0.3), (3, 0.12)], 0.08, att=0.002)
+
+
+def _kick():
+    t = _t(0.3)
+    f = 45 + 80 * np.exp(-t * 30)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 12)
+
+
+def _snare(rng):
+    t = _t(0.18)
+    n = rng.standard_normal(len(t))
+    n = n - np.concatenate([[0], n[:-1]]) * 0.6
+    return (n * 0.5 + np.sin(2 * np.pi * 190 * t) * 0.6) * np.exp(-t * 28)
+
+
+def _clap(rng):
+    out = np.zeros(int(SR * 0.2))
+    for d in (0, 0.011, 0.022):
+        s = int(SR * d)
+        n = rng.standard_normal(int(SR * 0.15))
+        n = n - np.concatenate([[0], n[:-1]])
+        out[s:s + len(n)] += n * np.exp(-np.arange(len(n)) / (SR * (0.012 if d < 0.02 else 0.05)))
+    return out * 0.35
+
+
+def _hat(rng):
+    n = rng.standard_normal(int(SR * 0.05))
+    n = n - np.concatenate([[0], n[:-1]])
+    return n * np.exp(-np.arange(len(n)) / (SR * 0.01)) * 0.25
+
+
+@lru_cache(maxsize=4)
+def theme(bars=(0, 8), lead=True):
+    """Render bar tertentu dari lagu tema. lead=False -> versi latar (tanpa melodi) untuk di bawah dialog."""
+    rng = np.random.default_rng(3)
+    b0, b1 = bars
+    nb = b1 - b0
+    bar_s = 4 * BEAT
+    x = np.zeros(int(SR * (bar_s * nb + 2.0)))
+
+    def put(sig, beat_pos, gain):
+        s = int(SR * beat_pos * BEAT)
+        x[s:s + len(sig)] += sig[: max(0, len(x) - s)] * gain
+
+    for i, bi in enumerate(range(b0, b1)):
+        o = i * 4
+        last = bi == 7
+        ch = _CHORDS[bi]
+        # bass "oom-pah"
+        for b in ((0, 2) if not last else (0,)):
+            root = _ROOT[bi]
+            if bi in _ROOT2 and b >= _ROOT2[bi][0]:
+                root = _ROOT2[bi][1]
+            put(_tuba(root, 0.9), o + b, 0.55)
+            put(_tuba(root + 7, 0.5), o + b + 1, 0.3) if not last else None
+        # pizzicato akor di ketukan 2 & 4 (+ offbeat swing)
+        if not last:
+            for b in (1, 3, 3.5):
+                for k, m in enumerate(ch):
+                    mm = m + 12 if bi not in _ROOT2 or b < 2 else [48, 52, 55, 58][k % 4] + 12
+                    put(_pizz(mm), _swing(o + b) + k * 0.015, 0.16)
+        else:                                               # akhir: "ta-da!"
+            for k, m in enumerate(ch + [ch[0] + 12]):
+                put(_tone(_hz(m + 12), 1.6, [(1, 1), (2, .3), (3, .15)], 0.6), o + 2.5, 0.14)
+        # drum
+        if not last:
+            put(_kick(), o + 0, 0.7)
+            put(_kick(), o + 2, 0.6)
+            put(_snare(rng), o + 1, 0.35)
+            put(_clap(rng), o + 3, 0.6)
+            for b in range(8):
+                put(_hat(rng), _swing(o + b / 2), 0.5 if b % 2 else 0.3)
+        else:
+            put(_kick(), o + 0, 0.7)
+            put(_snare(rng), o + 2, 0.4)
+            put(_kick(), o + 2.5, 0.8)
+            put(_clap(rng), o + 2.5, 0.8)
+        # melodi
+        if lead:
+            for b, m, d in _MELODY[bi]:
+                put(_marimba(m, d), _swing(o + b), 0.32)
+                if bi % 4 in (0, 1) or last:                # kazoo ikut di bar "hook"
+                    put(_kazoo(m, d), _swing(o + b), 0.13)
+    x = x[: int(SR * (bar_s * nb + (1.8 if b1 == 8 else 0)))]
+    return (x / (np.max(np.abs(x)) or 1) * 0.6).astype(np.float32)
+
+
+def jingle(kind):
+    """'intro' = hook 2 bar dengan melodi, 'sting' = 1 bar pembuka (Shorts), 'outro' = 4 bar penutup + ta-da."""
+    if kind == "sting":
+        return theme((0, 1), True)
+    if kind == "intro":
+        return theme((0, 2), True)
+    if kind == "end":                       # "ta-DAA!" setelah punchline Shorts
+        return theme((7, 8), True)[int(SR * 2 * BEAT):]
+    return theme((6, 8), True)              # penutup episode panjang
+
+
 def music(duration, n=None):
-    """Musik latar sepanjang n sampel (n diberikan langsung supaya panjangnya selalu pas)."""
-    loop = music_loop()
+    """Musik latar (versi tanpa melodi supaya dialog tetap jelas) sepanjang n sampel."""
+    loop = theme((0, 7), False)[: int(SR * 4 * BEAT * 7)]
     n = int(round(SR * duration)) if n is None else int(n)
     reps = n // len(loop) + 1
     m = np.tile(loop, reps)[:n]
