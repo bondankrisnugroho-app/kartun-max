@@ -1,0 +1,1569 @@
+{
+  "title": "Max Ranks Everyone Number One",
+  "thumbnail_text": "DAD RANKED LAST?!",
+  "topic": "Max launches a family Power Rankings board and sells rank upgrades to Dad and Brad, until Mom buys the one spot Max never thought anyone would want.",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Father, congratulations. You are ranked fifth out of five in this household.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Fifth?! Out of five?! I'm the head of this family!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "The Household Power Rankings are posted on the fridge. Off-screen. Very official.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Fine. Who's fourth? Who's the genius who beat me?",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "The recliner.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I lost to a chair?! I paid for that chair!",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {
+            "biscuit": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "It has excellent posture and never asks for snacks. Third place is Biscuit.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof!",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Even the dog?! He licks the floor and gets third?!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "He licks it thoroughly. That's called consistency.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "That's it! I want a recount! I want a manager! I'm furious!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "sfx": "crash",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Father, please calm down. You are number one in Sitting Down Quickly.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "...Number one? Huh. I do sit down pretty fast.",
+          "emotion": "happy",
+          "pose": "idle",
+          "action": "fall",
+          "sfx": "slide_down",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof!",
+          "emotion": "smug",
+          "pose": "shrug",
+          "zoom": true,
+          "react": {
+            "max": "smug"
+          },
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "front_yard",
+      "cast": [
+        "dad",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Another morning, staring at Brad's perfect lawn and hoping a weed shows up.",
+          "emotion": "sad",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Did you see the rankings? I'm Neighborhood Number One!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Neighborhood? Max only ranked our house. How are you on the fridge?",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "He added a bonus section, buddy! I'm first, and you're fifth!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Yes, Brad. Fifth. Last place. Thanks for rubbing it in.",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Last? Buddy, fifth is practically a top five!",
+          "emotion": "happy",
+          "pose": "shrug",
+          "sfx": "rimshot",
+          "react": {
+            "dad": "angry"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "It's five out of five! It's the whole list!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "And you made the whole list! Not everyone can say that!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "That's it. I'll be number one by sundown. Mark my words.",
+          "emotion": "angry",
+          "pose": "point",
+          "zoom": true,
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, I love that for you! It's great to have goals!",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Don't be supportive at me! I'm trying to be angry!",
+          "emotion": "shocked",
+          "pose": "facepalm",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "And you're so good at it! Number one in my heart!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I'm going inside to plan. Right after a quick nap.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": "exit",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "bedroom",
+      "cast": [
+        "max",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Welcome to my executive suite, Leo. Please ignore the bed. It's decorative.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Wow! It looks like a bedroom! Just like a regular one!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Leo, you are hereby hired as my Chief Ranking Officer.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Chief? Do I get a hat? Or a tiny desk?",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "You get cookies. Payable upon completion of the work.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Deal! I'd work for one cookie. Oops, was that a secret?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "pop",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "We'll discuss your negotiating skills later. Here's the scheme: rank upgrades are for sale.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "So if Dad pays, he climbs the list? Like an escalator?",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Exactly. Fairness is a premium feature. Now, practice your sales pitch.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Hello, sir! The rankings are totally fair, unless you pay!",
+          "emotion": "happy",
+          "pose": "wave",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Brilliant. A brand-new slogan. I've definitely never heard it before.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Oh, you practiced it in the mirror yesterday. Twice. With jazz hands.",
+          "emotion": "happy",
+          "pose": "shrug",
+          "zoom": true,
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Leo, your first cookie is withheld for honesty.",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "That seems fair... unless I pay?",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "smug"
+          },
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "mom",
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Welcome to the Rank Upgrade Office, formerly known as the kitchen.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Here's my lunch money! Make me better than fifth place!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Excellent. Please enjoy our no-refunds policy, effective the moment you let go.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Fine, fine. Just move me up already.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Done. You're now fourth. That's a full twenty percent improvement.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Twenty percent! Linda, I'm basically a champion now!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Congratulations, honey. You finally passed a piece of furniture.",
+          "emotion": "smug",
+          "pose": "idle",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "The recliner cheated. It had a head start.",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Max, sweetheart, what does the price list look like?",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Fourth place, lunch money. Third, lunch money plus dessert. Second, a month of chores.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "First place costs the car keys. And Authority is one dollar. Clearance item.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Nobody wants to be in charge. It's a lot of paperwork.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {
+            "mom": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Fascinating. Very thorough.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "What's she writing down? Is that a complaint?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "A grocery list. You'll need to pack your own lunch tomorrow.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Wait. I just gave my lunch money away! What do I eat today?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "tremble",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Lunch is a premium feature, Dad.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I'll be in the recliner. Ranking beneath it.",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "action": "exit",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "front_yard",
+      "cast": [
+        "dad",
+        "max",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Welcome to the Upgrade Auction, held legally across a fence line.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Max says this is a charity fun-run! I'm paying double!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Correct. Every dollar goes to a deserving child. Me.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Love that for you, buddy! Number one again, right?",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Again?! You're number one every day! Even in my dreams!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {
+            "brad": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Max, I'll pay triple! Put me on top, right now!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Triple accepted. Enjoy it for approximately forty seconds.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Triple plus a free lawn aeration, buddy! Fun-run is heating up!",
+          "emotion": "happy",
+          "pose": "hips",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Triple plus a sandwich! A really good sandwich!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Triple, a sandwich, and I'll jog to the mailbox!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Gentlemen, this is the finest charity I have ever run.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Gary, don't cry. You're Number One in Standing Near a Mailbox.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "That's not even a real category! I'm not even near a mailbox!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically, six feet away. Very elite distance.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, I want one too! Please!",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Brad, you're Number One in Waving at Sprinklers.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Yes! I've always wanted that! Great job, buddy!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "boing",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "He got a better one! I hate this mailbox!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "exit",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        "max",
+        "leo",
+        "pickett"
+      ],
+      "lines": [
+        {
+          "who": "leo",
+          "text": "Welcome to school, where the rankings spread faster than cafeteria rumors!",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Phase two: expansion. Every student gets a rank, and a reason to complain.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Listen! Somebody is crying about Pencil Sharpness!",
+          "emotion": "shocked",
+          "pose": "point",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Competition drives revenue. And sharpener sales. I own the sharpener.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Dylan says his pencil is sharper. Mia says it's just pointy.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Good morning. Why are twenty-six children screaming about graphite?",
+          "emotion": "neutral",
+          "pose": "hips",
+          "action": "enter",
+          "sfx": "gasp",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Healthy academic competition, Ms. Pickett. Very educational.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "I'll take those rankings, Max. All of them. Hand them over.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "They're posted off-screen, in the hallway.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Not anymore. I took them down on my way in.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "She's so fast! Is she Number One in Taking Things?",
+          "emotion": "happy",
+          "pose": "up",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Thank you, Leo. And Max, you are ranked first in Detention Attendance.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically, that is an honor.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Can I attend too? I'll bring cookies. Off-screen cookies.",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Technically, it is Thursday.",
+          "emotion": "smug",
+          "pose": "idle",
+          "zoom": true,
+          "sfx": "rimshot",
+          "action": "exit",
+          "react": {
+            "max": "shocked"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        "dad",
+        "leo",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "leo",
+          "text": "Welcome to the Park Showdown! I'm the referee. I brought a whistle. Off-screen.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Bench presses first, then a friendly jog!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Friendly. Sure. I stretched earlier. Mentally.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Brad lifted three hundred pounds and smiled the whole time!",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Gary lifted the bar, then apologized to it.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Great effort, buddy! That was practically a lift!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Practically! Everyone says practically! Just start the jog!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Done, buddy! I even did your lap. You're welcome!",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I'm winning... in my heart... and my... knees...",
+          "emotion": "sad",
+          "pose": "headgrab",
+          "action": "fall",
+          "sfx": "slide_down",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Brad wins! Not that it matters, since Max sells number one to everybody.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "And you both paid.",
+          "emotion": "happy",
+          "pose": "shrug",
+          "zoom": true,
+          "sfx": "gasp",
+          "react": {
+            "dad": "shocked",
+            "brad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy... was that fun-run not a charity?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "No, Brad. It was a rip-off. With a clipboard.",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, I'll carry you. We're going to have a polite chat.",
+          "emotion": "happy",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Polite is not the word in my head.",
+          "emotion": "angry",
+          "pose": "point",
+          "zoom": true,
+          "sfx": "rimshot",
+          "action": "exit",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Should I blow the whistle?",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "backyard",
+      "cast": [
+        "dad",
+        "max",
+        "brad",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Max! Barbecue grill! Now! We're here about my lunch money!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Gentlemen, welcome to my office. The grill is where I hold quarterly reviews.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Great office! So open-concept, and the fresh air is amazing!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Brad, we're angry. Stop complimenting the crime scene.",
+          "emotion": "angry",
+          "pose": "facepalm",
+          "react": {
+            "brad": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Right, buddy! Sorry! Angry face on. How's this?",
+          "emotion": "happy",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I paid triple for number one. I want every penny back, Max.",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Section nine of the Ranking Services Agreement: all sales are final. Forever.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "What agreement? I never signed anything!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "You slapped down lunch money. Technically, that's a signature made of quarters.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, I thought it was a charity fun-run. I even stretched!",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "And the stretching was lovely. Nonrefundable, but lovely.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Refund us, or I'll fire up this grill. Aggressively!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Refunds are technically not a rank. I sell ranks, not mercy.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, let's all breathe. Group hug? Everybody's a winner here!",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Brad, if you hug me right now, I'll collapse out of pure rage.",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Then it's a hug and a nap! Gary, you love naps!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Ugh. That is annoyingly tempting.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Max. Kitchen. Bring the price list and the clipboard.",
+          "emotion": "smug",
+          "pose": "point",
+          "action": "enter",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Mom? Why do you sound like someone who read my fine print?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {
+            "dad": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Because I did, sweetheart. Two minutes.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically, I'm being escorted, not arrested.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": "exit",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "mom",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Welcome to the kitchen, Max. Sit. This is a formal hearing.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "I object to the tone, the lighting, and the coffee.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Noted. Now read me the cheapest rank on your price list.",
+          "emotion": "neutral",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Number One in Authority. One dollar. Nobody would ever want it.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "I bought it this morning. Your receipt is on the fridge.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "You bought... authority? That's the least fun item on my menu!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Which is why it was such a bargain.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Fine. What does this title actually do?",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Your own wording: 'Number One in Authority outranks all other ranks.'",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "I may have worded that a little loosely.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "You wrote it like a lawyer. I read it like one.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "First order: full refunds to Gary and Brad, today, with a smile.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "A smile wasn't in the agreement!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Second order: early bedtime for the CEO. Seven o'clock.",
+          "emotion": "smug",
+          "pose": "up",
+          "zoom": true,
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Bedtime is not a rank! I strongly object, I...",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Neither were refunds. Funny how that works.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "...Technically, you're correct. I hate that sentence.",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "action": "fall",
+          "sfx": "gasp",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Fine. I'll draft a stronger agreement tomorrow.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Tomorrow you'll be asleep. Bedtime is seven-fifteen, actually.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Seven-fifteen? Why the extra fifteen minutes?",
+          "emotion": "shocked",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "I rounded in your favor. Technically.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": "exit",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "front_yard",
+      "cast": [
+        "dad",
+        "max",
+        "brad",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Welcome to refund day on the front lawn. Max, cough it up.",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Refunds issued under protest, and under Mom. Please enjoy your money.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! I got my money back! Gary, give me a high five!",
+          "emotion": "happy",
+          "pose": "wave",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Fine. We were both robbed. At least we were robbed together.",
+          "emotion": "neutral",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "That's the spirit, buddy! Look, the final board is taped to the mailbox!",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Number one overall... Biscuit? The dog? Why the dog?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "He's the only one who never paid, complained, or cheated. Perfect score.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I complained to him yesterday. About you. For an hour.",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! The dog beat us both! I've never been so proud!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {
+            "dad": "angry"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Brad, I'm going to lie down on your perfect lawn now.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "action": "fall",
+          "sfx": "slide_down",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Great choice, buddy! The grass is very supportive!",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Max, where did you finish? Please say it's last.",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Dead last. Mom edited the board personally.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, you're last! Ouch! Are you okay?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Please. I'm number one from the bottom.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "up",
+          "action": "exit",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Hey! That's my trophy-shaped cookie! He's number one in cookie crime, technically.",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {},
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Starts a Family Ranking Board and Dad Is LAST 😂",
+    "description": "Max ranks the whole family and sells upgrades to the highest bidder. Dad and Brad fight for number one while Mom quietly buys the one rank that matters.\nWho really deserves first place in this house?\nNew episode of MAX ATTACKS!, a clean family sitcom for everyone.\n#MaxAttacks #FamilySitcom #AnimatedComedy #FunnyCartoon #CleanComedy",
+    "tags": [
+      "Max Attacks",
+      "family sitcom",
+      "animated sitcom",
+      "funny cartoon",
+      "clean comedy",
+      "prankster kid",
+      "dad vs neighbor",
+      "funny dog",
+      "sitcom for adults",
+      "kid genius",
+      "family cartoon",
+      "rankings",
+      "number one",
+      "cartoon comedy",
+      "Mom wins"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 9,
+      "story": 8,
+      "jokes": 9,
+      "ending": 8,
+      "clarity": 9
+    },
+    "total": 43,
+    "ringkasan": "Max membuat sistem peringkat rumah tangga di mana sang Ayah berada di posisi terbawah bahkan kalah dari anjing dan kursi malas. Demi meraup keuntungan, Max membuka skema berbayar untuk menaikkan peringkat yang memicu persaingan gengsi antara Ayah dan tetangganya, Brad. Ambisi bisnis Max sempat melebar ke sekolah sebelum akhirnya Ayah dan Brad sadar bahwa mereka telah ditipu mentah-mentah. Ayah dan Brad melabrak Max untuk meminta pengembalian uang, tetapi Max menolak dengan dalih klausul perjanjian sepihak. Mom akhirnya turun tangan dan membungkam Max menggunakan celah aturannya sendiri setelah membeli gelar otoritas tertinggi seharga satu dolar.",
+    "kenapa_lucu": "Humor satir yang memparodikan mikrotransaksi 'pay-to-win' dan bahasa hukum korporat lewat karakter anak kecil sangat mengena bagi penonton Barat. Kontras antara kepribadian Brad yang kelewat optimis dan kekesalan Ayah yang mudah tersulut menciptakan ritme komedi yang konsisten di setiap adegan.",
+    "risiko": "-",
+    "saran": "Adegan di ruang kelas terasa agak terisolasi dari konflik utama; sebaiknya konsekuensi dari penyebaran peringkat di sekolah ikut menambah tekanan bagi Max saat konfrontasi di halaman belakang.",
+    "lolos": true,
+    "kata": 1560
+  }
+}
