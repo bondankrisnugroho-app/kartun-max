@@ -1,0 +1,146 @@
+{
+  "title": "Max's Vegetable Loophole",
+  "topic": "Max signs a contract with himself banning vegetables, but Mom has been hiding them in his favorite foods all week.",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "max",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Dad, I am legally forbidden from eating vegetables.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Forbidden by who?! That is not a law!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "I signed a contract. With myself. It's binding.",
+          "emotion": "neutral",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Linda! He has a contract! It sounds official!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "shake",
+          "react": {
+            "mom": "smug"
+          }
+        },
+        {
+          "who": "mom",
+          "text": "Max, what have you eaten this week?",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Pizza, tacos, and brownies. Best week ever.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "boing",
+          "action": "jump"
+        },
+        {
+          "who": "mom",
+          "text": "Spinach pizza. Cauliflower tacos. Zucchini brownies.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "react": {
+            "dad": "shocked",
+            "max": "neutral"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "WHAT?! I've been eating healthy?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "crash",
+          "action": "fall"
+        },
+        {
+          "who": "dad",
+          "text": "I feel so betrayed. And weirdly energetic.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "sfx": "slide_down",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Mom, my contract only bans visible vegetables. You're technically innocent.",
+          "emotion": "neutral",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "I know. I read it. Tomorrow's menu is blended soup.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Mom, I'm not angry. I'm impressed. Let's discuss a merger.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Banned Vegetables, Mom Had a Plan 🥦 #shorts",
+    "description": "Max found a loophole to avoid vegetables. Mom read the fine print first. 😂\n\n#cartoon #funny #animation #familycomedy #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "mom wins"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 10
+    },
+    "total": 43,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Ayah, aku dilarang secara hukum makan sayuran.\nDad: Dilarang siapa?! Itu bukan hukum!\nMax: Aku tanda tangan kontrak. Dengan diriku sendiri. Itu mengikat.\nDad: Linda! Dia punya kontrak! Kedengarannya resmi!\nMom: Max, apa saja yang kamu makan minggu ini?\nMax: Pizza, taco, dan brownies. Minggu terbaik yang pernah ada.\nMom: Pizza bayam. Taco kembang kol. Brownies zukini.\nDad: APA?! Selama ini aku makan makanan sehat?!\nDad: Aku merasa sangat dikhianati. Dan anehnya berenergi.\nMax: Bu, kontrakku cuma melarang sayuran yang terlihat. Secara teknis Ibu tidak bersalah.\nMom: Ibu tahu. Ibu sudah membacanya. Menu besok adalah sup blender.\nMax: Bu, aku tidak marah. Aku terkesan. Mari kita bicarakan soal merger.",
+    "kenapa_lucu": "Lelucon tentang orang tua yang menyelipkan sayuran ke dalam makanan favorit anak adalah tema universal keluarga di Barat. Dinamika karakternya bekerja sempurna: Ayah yang konyol karena merasa dikhianati sekaligus bugar, serta Max yang sok dewasa memperlakukan urusan rumah tangga layaknya akuisisi korporat.",
+    "risiko": "-",
+    "saran": "Potong sedikit baris Mom sebelum akhir agar tempo menjelang punchline terasa lebih cepat dan tajam untuk format Shorts.",
+    "lolos": true
+  }
+}

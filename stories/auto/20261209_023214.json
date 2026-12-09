@@ -1,0 +1,140 @@
+{
+  "title": "Max Canceled School Forever",
+  "topic": "Max forges Dad's signature to cancel school, but Mom secretly approved it and made Dad Max's full-time teacher.",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Dad, school is canceled. Permanently. Enjoy your day.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Permanently?! Did the school burn down?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "No. I emailed the principal and signed your name.",
+          "emotion": "neutral",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "You forged my signature?! I'm calling the principal right now!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "sfx": "crash",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Your signature is a squiggle. Technically, I just drew.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "sfx": "ding",
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Don't bother, Gary. I read Max's draft last night and hit send.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": "enter",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "dad",
+          "text": "You SENT it?! Why would you do that?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "react": {
+            "max": "neutral"
+          },
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "The principal accepted. You're now Max's full-time teacher.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Me?! I still count on my fingers!",
+          "emotion": "sad",
+          "pose": "headgrab",
+          "action": "fall",
+          "sfx": "slide_down"
+        },
+        {
+          "who": "max",
+          "text": "Then I'm leaving a review. One star. Terrible teacher.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "My Kid Canceled School Forever 😂 #shorts #cartoon",
+    "description": "Max forged Dad's signature to cancel school. Mom had a better plan. 😂\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "school humor",
+      "sitcom"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Ayah, sekolah diliburkan. Permanen. Selamat menikmati harimu.\nDad: Permanen?! Apa sekolahnya kebakaran?!\nMax: Nggak. Aku kirim email ke kepala sekolah dan pakai tanda tangan Ayah.\nDad: Kamu memalsukan tanda tanganku?! Aku telepon kepala sekolah sekarang juga!\nMax: Tanda tangan Ayah cuma coretan cacing. Secara teknis, aku cuma menggambar.\nMom: Nggak usah repot-repot, Gary. Aku baca draf email Max tadi malam dan langsung kirim.\nDad: Kamu KIRIM?! Kenapa kamu lakukan itu?!\nMom: Kepala sekolah setuju. Sekarang kamu jadi guru penuh waktu untuk Max.\nDad: Aku?! Aku saja masih berhitung pakai jari!\nMax: Kalau begitu aku mau kasih ulasan. Bintang satu. Gurunya parah.",
+    "kenapa_lucu": "Dinamika keluarganya sangat pas dengan komedi khas barat: anak manipulatif yang sok pintar, ayah pemalas yang panik, dan ibu yang selalu membalikkan situasi untuk memberi pelajaran pada suaminya. Lelucon penutup tentang memberikan ulasan bintang satu terasa sangat relatable dan modern.",
+    "risiko": "-",
+    "saran": "Tambahkan reaksi fisik di akhir dialog Dad seperti ia panik sambil benar-benar memandangi jarinya untuk memperkuat lelucon kebodohannya sebelum Max menimpali.",
+    "lolos": true
+  }
+}
