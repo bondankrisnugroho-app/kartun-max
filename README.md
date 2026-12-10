@@ -81,6 +81,10 @@ Anda cukup membalas **"ya, posting"** di Claude. vidIQ mewajibkan persetujuan An
 | Model Gemini berganti nama | Settings → Variables → tambah `GEMINI_MODEL` (nama model gratis terbaru dari AI Studio) |
 | Standar kelulusan juri | Variable `MIN_SCORE` (default `33` dari 50). Naikkan agar lebih ketat |
 | Jumlah naskah per video | Variable `CANDIDATES` (default `3`) |
+| Panjang Shorts | Variable `MAX_WORDS` (default `78` kata ≈ 20–28 detik) dan `MAX_LINES` (default `10`) |
+| Seberapa sering karakter tamu (Leo, Biscuit, Brad, Ms. Pickett) muncul | Variable `GUEST_CHANCE` (default `0.8` = 8 dari 10 video) |
+| Seberapa sering tema musiman (Natal, Halloween, dll.) | Variable `SEASON_CHANCE` (default `0.5`) |
+| Jenis cerita & pemenang akhir | `generate_story.py`, daftar `PREMISES` dan `WINNERS` (dipilih bergiliran otomatis supaya tidak monoton) |
 | Cerita cadangan | `stories/bank/` (dipakai kalau Gemini sedang error) |
 
 **Jangan ubah bagian gambar di `characters.py` kalau ingin karakter tetap sama.**

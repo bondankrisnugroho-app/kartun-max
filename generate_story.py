@@ -27,30 +27,39 @@ MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-flash-latest", "ge
                       "gemini-3.5-flash-lite"] if m]
 
 SERIES_BIBLE = """
-SERIES: "MAX ATTACKS!" - a family-friendly animated sitcom of 30-50 second episodes for YouTube Shorts.
+SERIES: "MAX ATTACKS!" - a family-friendly animated sitcom of 20-28 second episodes for YouTube Shorts.
 Audience: adults and teens in the USA and Europe. Humor: sharp, dry, absurd, sitcom-style, like a
 classic prime-time animated family comedy. Clean humor only (no swearing, no sexual jokes, no
 politics, no religion, no real brands, no real celebrities, no references to existing TV shows).
 
-CHARACTERS (personalities NEVER change):
-- "max": MAX, 10-year-old boy. Mischievous genius prankster and tiny businessman. Calm, confident,
-  speaks like a corporate CEO or a lawyer. Always has a "technically correct" excuse.
-  Emotions he uses most: smug, happy, neutral. Rarely scared.
+MAIN CHARACTERS (personalities NEVER change; use the key in quotes):
+- "max": MAX, 10-year-old boy. Mischievous genius prankster. Calm, confident, speaks like a
+  corporate CEO or a lawyer. Always has a "technically correct" excuse. Rarely scared.
 - "dad": GARY, Max's dad. Lazy, overconfident, loves his recliner, barbecue and naps. Easily fooled,
-  overreacts dramatically, then gives up. Talks loud. Emotions: shocked, angry, sad.
-- "mom": LINDA, Max's mom. The smartest person in the house. Sarcastic, calm, always one step ahead
-  of both Max and Gary. Often secretly wins in the end. Emotions: smug, happy, neutral.
+  overreacts dramatically, then gives up. Talks loud. Jealous rival of Brad.
+- "mom": LINDA, Max's mom. The smartest person in the house. Sarcastic, calm, one step ahead.
+
+GUEST CHARACTERS (same look and personality in every video):
+- "leo": LEO, 10, Max's best friend. Sweet, naive, loyal, takes everything literally, the "employee"
+  of every Max plan. Gets paid in cookies. Accidentally says the truth at the worst moment.
+- "biscuit": BISCUIT, the family dog. NEVER speaks words: his lines are only barks, exactly
+  "Woof!", "Woof woof!" or "Woof woof woof!". Secretly the smartest one in the family; the other
+  characters react to his barks as if they understood him perfectly.
+- "brad": BRAD, the next-door neighbor. Super fit, endlessly cheerful, perfect lawn, perfect everything,
+  always one-ups Gary without noticing. Says "Buddy!" a lot.
+- "pickett": MS. PICKETT, Max's teacher. Strict, dry, British-sounding, has seen every trick; Max can
+  never fool her. In these Shorts she only appears at Max's house (home visit, parent-teacher talk).
 
 LOCATIONS (only these): "kitchen", "living_room", "backyard", "bedroom" (Max's room).
 """
 
 RULES = """
 WRITE ONE EPISODE. Rules:
-1. First line = a strong HOOK in the first 2 seconds (a shocking question or statement).
-2. Structure: hook -> escalation -> twist -> final PUNCHLINE as the very last line.
-   The twist often reveals Mom was ahead of everyone, or Max's logic is "technically" right.
-3. Total spoken words: 70 to 115 (the video must be under 50 seconds). 8 to 13 lines.
-4. Each line max 12 words. Simple spoken American English. Short punchy sentences.
+1. HOOK: the very first line (max 8 words) must start IN THE MIDDLE of the conflict, already absurd.
+   No greetings, no set-up, no "Hey Dad". Bad: "Dad, can I ask you something?" Good: "Dad, I sold the house."
+2. Structure: hook -> 1-2 escalation lines -> twist -> final PUNCHLINE as the very last line.
+3. SHORT IS KING: total spoken words 45 to 72, 6 to 9 lines (the video must be 20-28 seconds).
+4. Each line max 10 words. Simple spoken American English. Short punchy sentences.
 5. 1 or 2 scenes. Each scene has a "cast" of 1-3 characters listed LEFT to RIGHT.
 6. Every line fields:
    "who": one of the cast keys,
@@ -59,7 +68,7 @@ WRITE ONE EPISODE. Rules:
    "pose": idle|point|up|hips|shrug|wave|facepalm|headgrab
      (up = arms up, hips = hands on hips, shrug = "who knows?", wave = hello/bye,
       facepalm = hand over face in disbelief, headgrab = both hands on head in panic),
-   optional "sfx": boing|rimshot|crash|whoosh|slide_down|slide_up|pop|ding|gasp|fart,
+   optional "sfx": boing|rimshot|crash|whoosh|slide_down|slide_up|pop|ding|gasp|fart|bark,
    optional "zoom": true  (camera punch-in, use 2-3 times, ALWAYS on the punchline),
    optional "action": jump|shake|fall|tremble|enter|exit
      (jump = hops in surprise/joy, shake = camera shakes, fall = falls flat on the floor from shock,
@@ -68,14 +77,81 @@ WRITE ONE EPISODE. Rules:
    optional "react": {"<other cast key>": "<emotion>"} (how listeners react).
 7. The last line must have "sfx": "rimshot" and "zoom": true.
 8. "title": short clickable title max 6 words. "topic": one sentence summary.
-9. "youtube": {"title": max 70 chars incl. 1 emoji and #shorts, "description": 1-2 lines + 4-6 hashtags,
+9. "youtube": {"title": max 70 chars incl. 1 emoji and #shorts, "description": 1 line + then a short
+   QUESTION to the viewers that invites comments (e.g. "Who was right, Max or Dad? 👇") + 4-6 hashtags,
    "tags": 6-10 tags}.
-10. VISUAL LIMIT (very important): the viewer ONLY sees Max, Dad, Mom and the room background.
+10. VISUAL LIMIT (very important): the viewer ONLY sees the cast characters and the room background.
    No other people, animals, objects or props are ever shown. Never build a joke on SEEING something.
-   Other things may only be talked about as being off-screen ("the dog is in the garage",
-   "I sold it this morning"). The comedy must work through dialogue and the characters' reactions.
+   Other things may only be talked about as being off-screen ("I sold it this morning").
+   The comedy must work through dialogue and the characters' reactions.
+11. Also output "premise" (copy the premise type given below) and "winner" (the cast key who wins the
+   final twist).
 Output ONLY valid JSON, no markdown.
 """
+
+# --- variasi supaya Shorts tidak membosankan -------------------------------------------------
+GUESTS = ["leo", "biscuit", "brad", "pickett"]
+PREMISES = [
+    "a prank that backfires",
+    "a bet or competition (e.g. Dad vs Brad, Max vs Leo)",
+    "a misunderstanding that snowballs",
+    "a ridiculous invention or gadget plan",
+    "a small lie that gets bigger and bigger",
+    "a holiday or seasonal disaster",
+    "school trouble or homework excuse",
+    "Max tries to get out of something (chores, bedtime, vegetables...)",
+    "a money or business scheme",          # dulu dipakai terus -> sekarang hanya sesekali
+]
+WINNERS = ["mom", "max", "dad", "biscuit", "guest"]
+SEASONS = {   # bulan -> tema musiman (sekuler)
+    10: "Halloween season: costumes, candy, pumpkins, spooky decorations",
+    11: "Thanksgiving / autumn season: turkey dinner, falling leaves, family visits",
+    12: "Christmas & winter holiday season: Santa, presents, holiday lights, cookies, snow, the family tree",
+    1: "New Year & winter: resolutions, snow days, cold weather",
+    2: "Valentine's Day & winter: cards, chocolate, snow days",
+}
+SEASON_CHANCE = float(os.environ.get("SEASON_CHANCE", "0.5"))
+GUEST_CHANCE = float(os.environ.get("GUEST_CHANCE", "0.8"))
+
+
+def _least_used(options, used):
+    """Pilih opsi yang paling jarang dipakai di riwayat terbaru (seri -> acak)."""
+    import random
+    counts = {o: used.count(o) for o in options}
+    low = min(counts.values())
+    return random.choice([o for o in options if counts[o] == low])
+
+
+def pick_format():
+    """Tentukan karakter tamu, jenis premis, pemenang, dan tema musiman untuk episode ini."""
+    import random
+    hist = load_history()[-12:]
+    guest = None
+    if random.random() < GUEST_CHANCE:
+        guest = _least_used(GUESTS, [h.get("guest") for h in hist])
+    premise = _least_used(PREMISES, [h.get("premise", PREMISES[-1]) for h in hist])
+    winners = [w for w in WINNERS if w != "guest" or guest]
+    if guest == "biscuit":
+        winners = [w for w in winners if w != "guest"]
+    winner = _least_used(winners, [h.get("winner_role", "mom") for h in hist])
+    season = SEASONS.get(datetime.date.today().month) if random.random() < SEASON_CHANCE else None
+    return {"guest": guest, "premise": premise, "winner": winner, "season": season}
+
+
+def format_text(fmt):
+    import characters
+    t = "\n\nTHIS EPISODE'S FORMAT (follow it):\n"
+    t += f"- Premise type: {fmt['premise']}\n"
+    if fmt["guest"]:
+        t += (f"- Guest character: \"{fmt['guest']}\" ({characters.CHARACTERS[fmt['guest']]['name']}) must appear "
+              "and be important to the joke. Max must appear too. Mom and Dad are optional.\n")
+    w = fmt["winner"]
+    who = "the guest character" if w == "guest" else f"\"{w}\""
+    t += f"- Who wins the final twist: {who}.\n"
+    t += ("- Do NOT end with Mom 'reading the fine print' or a contract/loophole twist; those were used too often.\n")
+    if fmt["season"]:
+        t += f"- Theme: {fmt['season']} (secular holiday fun only, nothing religious).\n"
+    return t
 
 
 def load_history():
@@ -85,19 +161,22 @@ def load_history():
         return []
 
 
-def build_prompt(topic=None):
+def build_prompt(topic=None, fmt=None):
     import bank
     example = bank.STORIES["001_recliner.json"]
     past = [h["topic"] for h in load_history()][-80:]
     p = SERIES_BIBLE + RULES
-    p += "\nEXAMPLE EPISODE (copy the format, NOT the joke):\n" + json.dumps(example, ensure_ascii=False)
+    p += "\nEXAMPLE EPISODE (copy the JSON format only, NOT the joke and NOT its length):\n" + json.dumps(example, ensure_ascii=False)
     if past:
-        p += "\n\nTOPICS ALREADY USED (do something DIFFERENT):\n- " + "\n- ".join(past)
+        p += ("\n\nTOPICS ALREADY USED (do something DIFFERENT; most of them were 'Max charges/sells/monetizes "
+              "something, Mom wins' - avoid that pattern):\n- " + "\n- ".join(past))
+    if fmt:
+        p += format_text(fmt)
     if topic:
         p += f"\n\nTHIS EPISODE'S TOPIC: {topic}"
     else:
-        p += ("\n\nPick a fresh, relatable everyday-family topic (school, chores, money, pets, holidays, "
-              "technology, food, neighbors, family trips, birthdays, the weather...).")
+        p += ("\n\nPick a fresh, relatable everyday-family topic (school, chores, pets, holidays, technology, "
+              "food, neighbors, family trips, birthdays, the weather, sports, sleepovers...).")
     return p
 
 
@@ -197,13 +276,22 @@ def check(story):
     render.validate(story)
     lines = [ln for sc in story["scenes"] for ln in sc["lines"]]
     words = sum(len(ln["text"].split()) for ln in lines)
-    if not 6 <= len(lines) <= 16:
-        raise render.StoryError(f"jumlah dialog {len(lines)} di luar 6-16")
-    if words > 135:
-        raise render.StoryError(f"terlalu panjang ({words} kata)")
+    if not 5 <= len(lines) <= MAX_LINES:
+        raise render.StoryError(f"jumlah dialog {len(lines)} di luar 5-{MAX_LINES}; make it shorter")
+    if words > MAX_WORDS:
+        raise render.StoryError(f"terlalu panjang ({words} kata, maksimal {MAX_WORDS}); cut lines")
+    if len(lines[0]["text"].split()) > 10:
+        raise render.StoryError("the first line (hook) must be max 8 words")
+    for ln in lines:                               # Biscuit hanya menggonggong
+        if ln["who"] == "biscuit" and any(w.strip("!.,?").lower() != "woof" for w in ln["text"].split()):
+            raise render.StoryError("Biscuit can only say 'Woof!' / 'Woof woof!'")
     for k in ("title", "topic", "youtube"):
         if k not in story:
             raise render.StoryError(f"field '{k}' tidak ada")
+
+
+MAX_WORDS = int(os.environ.get("MAX_WORDS", "78"))
+MAX_LINES = int(os.environ.get("MAX_LINES", "10"))
 
 
 JUDGE_PROMPT = """
@@ -215,9 +303,15 @@ Score each 1-10:
 - punchline: is the last line genuinely funny and surprising?
 - twist: is there a clever reversal, not just a predictable joke?
 - clarity: easy to understand for viewers whose English is a second language? No obscure references?
-- characters: Max = calm smug genius, Dad = lazy and easily fooled, Mom = smartest, wins in the end?
-  The video only shows these 3 characters and a room. If the joke needs the viewer to SEE an animal,
-  object or another person, give "clarity" at most 4.
+- characters: are they in character? Max = calm smug genius, Dad = lazy and easily fooled,
+  Mom = smartest, Leo = sweet naive best friend, Biscuit = dog that only barks but is secretly smartest,
+  Brad = cheerful perfect neighbor, Ms. Pickett = strict dry teacher.
+  The video only shows the speaking characters and a room. If the joke needs the viewer to SEE an
+  object or a person who is not in the cast, give "clarity" at most 4.
+- FRESHNESS: if the premise is again "Max charges / sells / monetizes / bills something" or the twist is
+  again "Mom read the fine print / a contract loophole", give "twist" at most 5.
+- LENGTH: this must be a 20-28 second Short. If the first line is slow set-up instead of an instant
+  absurd situation, give "hook" at most 5.
 
 Answer ONLY JSON:
 {
@@ -277,7 +371,9 @@ def generate(topic=None, out_dir=None):
         raise SystemExit("Isi OPENROUTER_API_KEY atau GEMINI_API_KEY.")
     out_dir = out_dir or os.path.join(HERE, "stories", "auto")
     os.makedirs(out_dir, exist_ok=True)
-    prompt = build_prompt(topic)
+    fmt = pick_format()
+    print(f"[story] format: {fmt}")
+    prompt = build_prompt(topic, fmt)
     best = None
     for rnd in range(2):                          # maksimal 2 putaran kalau semua di bawah standar
         for c in range(CANDIDATES):
@@ -302,7 +398,10 @@ def generate(topic=None, out_dir=None):
     path = os.path.join(out_dir, f"{stamp}.json")
     json.dump(story, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     hist = load_history()
-    hist.append({"date": stamp, "title": story["title"], "topic": story["topic"], "score": review["total"]})
+    cast = sorted({c for sc in story["scenes"] for c in sc["cast"]})
+    hist.append({"date": stamp, "title": story["title"], "topic": story["topic"], "score": review["total"],
+                 "cast": cast, "guest": fmt["guest"], "premise": fmt["premise"], "winner_role": fmt["winner"],
+                 "season": bool(fmt["season"])})
     json.dump(hist, open(HISTORY, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"[story] TERPILIH {story['title']} ({review['total']}/50) -> {path}")
     return path

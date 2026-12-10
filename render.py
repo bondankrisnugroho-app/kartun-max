@@ -28,6 +28,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FONT = os.path.join(HERE, "fonts", "LuckiestGuy-Regular.ttf")
 
 SLOTS = {1: ([540], 1.35), 2: ([290, 790], 1.22), 3: ([185, 540, 895], 1.02)}
+# tinggi kepala tiap karakter di gambar 900 px (sama dengan render_long) -> titik zoom kamera
+HEAD_Y = {"max": 385, "dad": 225, "mom": 270, "leo": 395, "biscuit": 545, "brad": 240, "pickett": 250}
 
 
 class StoryError(Exception):
@@ -71,7 +73,11 @@ def build_timeline(story):
             t += 0.25
         for ln in sc["lines"]:
             ch = characters.CHARACTERS[ln["who"]]
-            wav = audio.speak(ln["text"], ch["voice"])
+            if ch["voice"]:
+                wav = audio.speak(ln["text"], ch["voice"])
+            else:                                   # Biscuit: gonggongan sesuai jumlah "woof"
+                n = max(1, min(4, len(ln["text"].split())))
+                wav = (np.concatenate([audio.sfx("bark")] * n) / 0.6 * 0.85).astype(np.float32)
             dur = len(wav) / audio.SR
             # amplitudo per frame -> bukaan mulut
             hop = audio.SR // FPS
@@ -209,7 +215,7 @@ def render_frames(story, events, total, pipe):
                 state[k]["expr"] = v
 
         frame = backgrounds.render(scene["bg"]).copy()
-        spk_x = None
+        spk_x, spk_key = None, None
         for ci, key in enumerate(cast):
             cx = xs[ci]
             st = state[key]
@@ -221,7 +227,7 @@ def render_frames(story, events, total, pipe):
                 pose = "point_l"
             mouth = 0
             if is_spk:
-                spk_x = cx
+                spk_x, spk_key = cx, key
                 if speaking:
                     li = min(int((t - ev["start"]) * FPS), len(ev["levels"]) - 1)
                     mouth = int(ev["levels"][li])
@@ -247,7 +253,7 @@ def render_frames(story, events, total, pipe):
         if ev is not None and ev.get("zoom") and t < ev["end"] + GAP:
             z = 1 + 0.32 * _ease((t - ev["start"]) / 0.25)
             fx = spk_x
-            fy = FEET_Y - 620 * scale
+            fy = FEET_Y - (880 - HEAD_Y.get(spk_key, 260)) * scale   # zoom ke wajah (anjing lebih pendek)
             cw, chh = W / z, H / z
             x0 = min(max(fx - cw / 2, 0), W - cw)
             y0 = min(max(fy - chh * 0.55, 0), H - chh)
