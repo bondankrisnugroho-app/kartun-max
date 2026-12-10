@@ -1,0 +1,163 @@
+{
+  "title": "Max Decodes The Report Card",
+  "topic": "Max argues his F in math is undefined, but Mom uses the same loophole against him.",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Max! Your report card says F in math?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Dad, F is not a failure. It's a forecast.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "A forecast of what?!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Future Funding. Invest in me, Dad.",
+          "emotion": "smug",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "That is NOT what F means!",
+          "emotion": "angry",
+          "pose": "up",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "Check the fine print. The school never defined it in writing.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Linda! Our son found a loophole in the alphabet!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "crash",
+          "action": "fall",
+          "zoom": true
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Relax, Gary. Max is right. F isn't defined anywhere.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh",
+          "action": "enter"
+        },
+        {
+          "who": "dad",
+          "text": "Wait, so he's NOT failing?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Correct. Case closed. I'll accept my trophy now.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "boing",
+          "action": "jump"
+        },
+        {
+          "who": "mom",
+          "text": "Sure. Then F also stands for Fully grounded.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Objection! That's not written anywhere!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "shake"
+        },
+        {
+          "who": "mom",
+          "text": "Check the fine print, sweetie. I wrote it this morning.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "dad": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Found a Loophole in the Alphabet 😂 #shorts #cartoon",
+    "description": "Max says his F in math is just a forecast. Mom has fine print of her own. 😂\n\n#cartoon #funny #animation #familycomedy #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "report card",
+      "sitcom"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Max! Rapor kamu bilang F untuk matematika?!\nMax: Ayah, F itu bukan kegagalan. Itu sebuah ramalan.\nDad: Ramalan tentang apa?!\nMax: Pendanaan Masa Depan. Investasi padaku, Yah.\nDad: Bukan itu arti F!\nMax: Cek ketentuan kecilnya. Sekolah tidak pernah mendefinisikannya secara tertulis.\nDad: Linda! Anak kita menemukan celah hukum dalam alfabet!\nMom: Tenang, Gary. Max benar. F tidak didefinisikan di mana pun.\nDad: Tunggu, jadi dia TIDAK tinggal kelas?!\nMax: Benar. Kasus ditutup. Aku akan terima tropiku sekarang.\nMom: Tentu. Kalau begitu F juga berarti Fully grounded (dihukum total).\nMax: Keberatan! Itu tidak tertulis di mana pun!\nMom: Cek ketentuan kecilnya, sayang. Ibu yang menulisnya pagi ini.",
+    "kenapa_lucu": "Lelucon ini memainkan istilah korporat dan hukum seperti 'loophole' dan 'fine print' yang sangat disukai penonton Barat, terutama dinamika keluarga sitkom klasik. Twist di akhir berhasil karena Ibu membalikkan logika Max menggunakan senjata yang sama.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara ketukan palu hakim kecil saat Max bilang 'Kasus ditutup' untuk memperkuat kom fisik.",
+    "lolos": true
+  }
+}

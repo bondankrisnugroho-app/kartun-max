@@ -1,0 +1,162 @@
+{
+  "title": "Max Invoices The Neighbor",
+  "topic": "Max bills the neighbor for leaves falling into the backyard, but Mom has already settled a counter-bill that sends Dad raking.",
+  "scenes": [
+    {
+      "bg": "backyard",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Max! The whole backyard is buried in leaves!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Correct. But technically, they're not our leaves.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "They're in my yard! That makes them mine!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "They fell from Mr. Wilson's tree. I sent him an invoice.",
+          "emotion": "smug",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "You billed him for leaves?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "react": {
+            "max": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Twenty dollars delivery fee. Rake-it-yourself surcharge included.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Genius! I never have to rake again!",
+          "emotion": "shocked",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Max, Mr. Wilson called. He got your invoice.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": "enter",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "max",
+          "text": "Excellent. Did he pay the twenty dollars?",
+          "emotion": "smug",
+          "pose": "idle",
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "He sent his own. Our oak dumped leaves on him for years.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {
+            "max": "neutral",
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Sixty dollars. So I settled. Gary rakes his yard all weekend.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "ME?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "fall",
+          "sfx": "crash"
+        },
+        {
+          "who": "max",
+          "text": "You're welcome, Dad. Tips are appreciated.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Billed The Neighbor For Leaves 🍂 #shorts #cartoon",
+    "description": "Max invoiced the neighbor for falling leaves. Mom invoiced right back. Poor Dad. 😂\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "kid genius"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 9,
+      "twist": 9,
+      "clarity": 10,
+      "characters": 10
+    },
+    "total": 46,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Max! Seluruh halaman belakang tertutup tumpukan daun!\nMax: Benar. Tapi secara teknis, itu bukan daun kita.\nDad: Daun itu ada di halaman rumahku! Berarti itu milikku!\nDad: Daun itu jatuh dari pohon Pak Wilson. Aku sudah mengiriminya tagihan.\nDad: Kau menagihnya untuk daun-daun itu?!\nMax: Biaya pengiriman dua puluh dolar. Biaya tambahan 'raih sendiri' sudah termasuk.\nDad: Jenius! Aku tidak perlu merapikan daun lagi!\nMom: Max, Pak Wilson menelepon. Dia sudah menerima tagihannya.\nMax: Bagus. Apakah dia membayar dua puluh dolar itu?\nMom: Dia mengirim tagihannya sendiri. Pohon ek kita menumpoki daun ke rumahnya selama bertahun-tahun.\nMom: Enam puluh dolar. Jadi Ibu menyelesaikannya. Gary menyapu halaman rumahnya sepanjang akhir pekan.\nDad: AKU?!\nMax: Sama-sama, Ayah. Tip sangat dihargai.",
+    "kenapa_lucu": "Lelucon ini berhasil karena membalikkan ekspektasi penonton secara cerdas, di mana Max yang semula terlihat menang justru terkena serangan balik dari tetangga dan ibunya sendiri. Penonton Barat menyukai komedi satir tentang sistem penagihan dan dinamika keluarga yang licik namun kekeluargaan.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara kasir atau mesin cetak nota kecil saat Max menyebutkan tagihan untuk memperkuat punchline.",
+    "lolos": true
+  }
+}
