@@ -1,0 +1,1473 @@
+{
+  "title": "Max Hacks Santa's Nice List",
+  "thumbnail_text": "NICE LIST FRAUD!",
+  "topic": "When a notice arrives that Santa audits every house for a Nice score, Max launches Nice-Wash Inc., selling staged good deeds to the neighborhood, while Dad tries to beat Brad's perfect Christmas record.",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "dad",
+        "max",
+        "santa",
+        "leo",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "I am NOT on the Naughty List! I'm just tangled in lights!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "shake",
+          "sfx": "crash",
+          "react": {}
+        },
+        {
+          "who": "santa",
+          "text": "Gary, the receipts say otherwise. I have receipts for your receipts.",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Those cookies were already half eaten when I got there!",
+          "emotion": "shocked",
+          "pose": "shrug",
+          "action": "tremble",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Hi, Santa! Max paid me in cookies to pretend to be nice at people!",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {
+            "santa": "shocked",
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Pretend to be nice AT people? What does that even mean?",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Objection. The paperwork is technically a gift basket. Check the cover page.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Four hundred years of audits, and this is the worst one!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "jump",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Okay... let me explain how we got here.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "xmas_kitchen",
+      "cast": [
+        "mom",
+        "max",
+        "dad"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "A letter from the North Pole just arrived. Very fancy envelope.",
+          "emotion": "neutral",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "'Annual Nice Audit. Scores will be reviewed on Christmas Eve.'",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "An audit?! Last year I got 'Needs Improvement'! Over one plate of cookies!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "You ate Santa's cookies and blamed Biscuit, Gary.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I only had a small one.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Did you hear a sleigh bell?",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "That's the fridge, dear. It's very festive.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Right. The fridge. Jingly fridge. Nothing to see here.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "He also counted the glass of milk, Gary. And the plate.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {
+            "dad": "sad"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Fascinating. Fear is a market, and this neighborhood is wide open.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Max, why are you smiling like that? You're scaring the toaster.",
+          "emotion": "shocked",
+          "pose": "point",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "No reason. I smell opportunity.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": "exit",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "dad",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Time for my daily dose of Brad's glowing, perfect lawn.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Guess my Nice score! A hundred! Santa sent me a thank-you card!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "A thank-you card? I got a warning label.",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Check out my lights, buddy! They spell JOY in perfect cursive!",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Mine spell JO. The Y fell off in a windstorm.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, JO is a lovely name! Very classic!",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {
+            "dad": "angry"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I'm beating your score this year, Brad. It'll be easy.",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "jump",
+          "sfx": "ding",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Was that a sleigh bell, buddy?",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Wind chimes. Also my knees. Mostly my knees.",
+          "emotion": "shocked",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, something is rustling behind your fence!",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Just a squirrel. A small, scheming squirrel.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Aw, I'll bring it a casserole! Good luck, buddy!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "exit",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "bedroom",
+      "cast": [
+        "max",
+        "leo",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Welcome to Nice-Wash Inc., headquartered in my bedroom, zoned commercial since this morning.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "I thought this was where you sleep.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Sleep is just unbilled downtime. Now, our mission statement.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Is it, 'Leo gets cookies'?",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Close. We launder a family's Nice score through professionally staged good deeds.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Like washing socks, but with feelings?",
+          "emotion": "happy",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Exactly. Dirty reputation goes in, shiny halo comes out.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Do I get a title?",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "You're our sole employee, so technically Chief Everything. Wear this.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "pop",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "An elf hat! Does it come with the pointy ears?",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Ears are extra. Your salary is cookies, paid upon completion.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Yay! What's my first job?",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Fieldwork. Find someone in need and help them cross a hazard.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "There's a lonely lamp post by the park. I'll help it cross the street!",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Leo, that lamp post has stood there for forty years.",
+          "emotion": "neutral",
+          "pose": "facepalm",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Then it really needs the help!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "exit",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Biscuit, review the business plan. Be honest.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Noted. Early investors are always nervous.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "dad",
+        "max",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Welcome to the Platinum Consultation. Gary, please sign where it says 'Gary'.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Nice in 24 hours or my cookies back? Sold!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Sir, that's a ten-cookie value. Plus tax, paid in crumbs.",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Fine. What do I do? Rescue a kitten? Lift a car?",
+          "emotion": "happy",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Phase one. Donate this bag of old sweaters to charity.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Easy. They're itchy anyway. Wait, is my lucky sweater in here?",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Now it's a lucky donation. Leo, document the generosity.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Smile, Mr. Gary! You look like you're losing a tooth.",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Phase two. Platinum clients donate something they truly love. Santa checks for tears.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Tears? Fine. Take, um... the recliner cushion.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "No, wait! That's not a cushion, that's my best friend!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "You already signed, Gary. Giving is its own reward.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Give it back! It's still warm! It remembers me!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {
+            "leo": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Max, why are the sweaters going back into your backpack?",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Recycling, Leo. Very nice of me. Gary, the cushion is returned.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Thank you! Wait, is that your standard policy?",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "It's a standard return policy. Perfectly legal.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Was that a sleigh bell?",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "The fridge.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "But we're in the living room.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "It's a very long fridge.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "dad",
+        "leo",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Operation Generous Neighbor. Max says shoveling Brad's driveway is worth fifty Nice points.",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Mr. Gary, I'm here for moral support and ten cookies.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Stay close, kid. I'm about to be disgustingly helpful.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Wait. Where's all the snow on Brad's driveway?",
+          "emotion": "shocked",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "It's so clean I can see my reflection.",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Morning! I shoveled my driveway at five, then yours, then the street!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "You shoveled mine?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "And the mail carrier's route! Great cardio, buddy!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "That's wonderful. I love it. I hate it. I love it.",
+          "emotion": "angry",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Mr. Brad, Mr. Gary paid Max to make him do a good deed.",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Leo!",
+          "emotion": "shocked",
+          "pose": "point",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "The lessons are ten cookies each. He's on lesson four.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Brad, I can explain. It's a cookie-based fitness program.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Was that a sleigh bell, buddy?",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "My knees. Both of them. Very festive knees.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, you could've just asked! I'd have done it for free!",
+          "emotion": "happy",
+          "pose": "wave",
+          "zoom": true,
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "You would?",
+          "emotion": "sad",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Of course! That's what neighbors are for! Want me to be nice for you too?",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Please stop being sincere. It hurts my whole body.",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "action": "fall",
+          "sfx": "slide_down",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Aw, he's overwhelmed with gratitude! I'll bring a casserole!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "exit",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "I think that was a nice one, Mr. Gary.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "xmas_kitchen",
+      "cast": [
+        "mom",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "It's Christmas Eve afternoon, and eleven neighbors on our porch want refunds.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Those are valued customers with unrealistic expectations.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "One says you charged her for helping a lamp post.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "That was Leo's initiative. Billing was lamp-adjacent.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Another says Santa's audit is tonight and her deed looks staged.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Per section nine, refunds are issued as store credit, redeemable in a nonexistent year.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Lovely. And what's in the Terms folder, sweetheart?",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Standard legalese. Nothing a parent needs to personally read.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Funny. You always insist I read the fine print.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Mom, the folder is, um, currently in a secure location.",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "tremble",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Mm-hm. Hand me the vanilla, please.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "If Santa audits tonight, I'm liable for everything, aren't I?",
+          "emotion": "sad",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "I couldn't say. I'm just stirring cookie dough.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Mom, did the fridge just jingle under the table?",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "The fridge is learning new skills. We should be proud.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "I'm the CEO. I don't panic. I... I'm panicking.",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "tremble",
+          "zoom": true,
+          "sfx": "gasp",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "dad",
+        "brad",
+        "max",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "leo",
+          "text": "It's Christmas Eve, and Dad's lights are officially attacking the power grid.",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Brad's lights say JOY in cursive. Mine will say JOY in lasers!",
+          "emotion": "angry",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! I brought a casserole! Seven vegetables, zero regrets!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "enter",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Wonderful. Now my house smells like your perfect life.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Gentlemen, my refund line now stretches into the next zip code.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "I handed out numbers. The lady in ninety-four brought her own folding chair.",
+          "emotion": "happy",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Refunds?! You promised Nice in twenty-four hours, Max!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {
+            "max": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "And it's been twenty-three. I'm early on the disclaimer.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, I'll gladly refund everyone! I don't even know what I'm refunding!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Please stop being helpful in my living room.",
+          "emotion": "angry",
+          "pose": "facepalm",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Hey, the chimney is rumbling. Is that part of the lights?",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "crash",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Ho ho ho? That's not in my schedule.",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Nobody move! If we're quiet, he'll think this house is empty!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "tremble",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, it's Santa! Best day of the year!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Brad, get down! You're standing in the light!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "fall",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Santa's early, and so is the fraud.",
+          "emotion": "happy",
+          "pose": "wave",
+          "sfx": "ding",
+          "zoom": true,
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "santa",
+        "max",
+        "mom",
+        "dad"
+      ],
+      "lines": [
+        {
+          "who": "santa",
+          "text": "Santa here, auditing this house after forty-two refund complaints. Forty-two!",
+          "emotion": "angry",
+          "pose": "hips",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Mr. Claus, welcome. Technically, you're early, which I'll bill as a courtesy.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Ledger, line one: 'Donated sweaters, then collected them.' Explain.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "A lending library. Sweaters were merely on a very short vacation.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Line two: 'Helped a lamp post cross the street.'",
+          "emotion": "neutral",
+          "pose": "facepalm",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically, the lamp post never objected.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {
+            "santa": "angry"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Santa, I swear I never touched last year's cookies. Not even one.",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "santa",
+          "text": "Was that a sleigh bell?",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "My knees. They're very festive this year.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Santa, page nine. The fine print Max keeps calling 'secure'.",
+          "emotion": "smug",
+          "pose": "up",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Mom, that folder was in a secure location!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "It was. Biscuit found it. He's very thorough.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "All cookie profits are contractually routed to a plate for Santa.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "So I'm full, happy, and legally unable to be mad. Ho ho... fine.",
+          "emotion": "happy",
+          "pose": "shrug",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Everyone here gets 'Needs Improvement.' With a smile, because the cookies were good.",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Even me? I tried! I put up lights!",
+          "emotion": "sad",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Brad next door just got 'Perfect, again.' He waved from the roof.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Of course he did.",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "sfx": "slide_down",
+          "action": "fall",
+          "zoom": true,
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "xmas_kitchen",
+      "cast": [
+        "mom",
+        "dad",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Christmas morning, everyone. Time to open our official, final Nice scores.",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Socks again. And a note: 'Try harder, Gary.' Signed, with a tiny heart.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Mine says, 'Needs Improvement, but impressive paperwork.' I'm framing it.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Mine says 'Nice, and suspiciously calm.' I'll take it.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "enter",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Why does the dog have a giant wrapped ham?!",
+          "emotion": "shocked",
+          "pose": "point",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "The card says, 'To our Chief Nice Inspector. Thanks for the reports.'",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Reports? Mom, what reports?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Listen. That jingle all week? It's the new tag on his collar.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Not the fridge? Not my knees? I apologized to the fridge!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "He was the auditor?",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "gasp",
+          "action": "fall",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof.",
+          "emotion": "smug",
+          "pose": "idle",
+          "action": "exit",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Put it in writing: next year, I report to the dog.",
+          "emotion": "smug",
+          "pose": "facepalm",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {},
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Hacks Santa's Nice List 🎄 | MAX ATTACKS!",
+    "description": "Max starts Nice-Wash Inc. to fake the entire neighborhood onto Santa's Nice List, but Santa shows up early for the audit!\nDad tries to beat Brad's perfect Christmas, Leo tells the truth at the worst moment, and Mom reads the fine print.\nWho is the real Chief Nice Inspector? Watch to find out!\n#MaxAttacks #ChristmasSitcom #FamilyCartoon #SantaClaus #AnimatedComedy",
+    "tags": [
+      "Max Attacks",
+      "Christmas cartoon",
+      "family sitcom",
+      "animated comedy",
+      "Santa Claus",
+      "Nice List",
+      "Naughty List",
+      "Christmas episode",
+      "funny cartoon",
+      "holiday comedy",
+      "prankster kid",
+      "dad vs neighbor",
+      "dog cartoon",
+      "clean comedy",
+      "Christmas special"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 9,
+      "story": 9,
+      "jokes": 9,
+      "ending": 9,
+      "clarity": 9
+    },
+    "total": 45,
+    "ringkasan": "Keluarga Gary panik ketika menerima surat peringatan audit kebaikan tahunan dari Kutub Utara, terutama karena Gary terobsesi mengalahkan tetangga sempurnanya, Brad. Max melihat peluang bisnis dan membuka biro 'Nice-Wash Inc.' untuk memanipulasi skor kebaikan ayahnya lewat aksi amal rekayasa bersama Leo. Upaya Gary gagal total karena kebaikan alami Brad selalu mendahuluinya, sementara para tetangga mulai menuntut pengembalian dana atas jasa Max yang palsu. Sinterklas datang mendadak untuk mengaudit kekacauan tersebut, namun kemarahannya berhasil diredam oleh kontrak cerdik Max yang mengalihkan seluruh kue sogokan langsung ke piring Santa. Pada pagi Natal, terungkap bahwa suara gemerincing misterius sepanjang minggu berasal dari kalung Biscuit si anjing, yang diam-diam bekerja sebagai inspektur lapangan resmi Santa.",
+    "kenapa_lucu": "Dinamika persaingan Gary dan Brad sangat mengena bagi penonton Barat melalui parodi ketetanggaan pinggiran kota yang pasif-agresif, terutama kepanikan Gary saat harus mendonasikan bantal kursi kesayangannya. Bahasa korporat dingin yang digunakan Max untuk mengeksploitasi semangat Natal—seperti membayar Leo dengan kue untuk membantu tiang lampu menyeberang jalan—menghasilkan komedi satir yang konsisten dan cerdas.",
+    "risiko": "-",
+    "saran": "Tambahkan satu dialog reaksi singkat dari Santa saat menyadari Max mempekerjakan balita untuk membantu tiang lampu agar pukulan komedi di adegan ruang sidang audit terasa makin menggigit.",
+    "lolos": true,
+    "kata": 1407
+  }
+}
