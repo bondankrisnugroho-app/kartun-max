@@ -1,0 +1,127 @@
+{
+  "title": "Biscuit Unwrapped Christmas",
+  "topic": "Dad blames Biscuit for unwrapped presents, but Biscuit's barks expose Dad as the real culprit, and Max uses it to cover for himself.",
+  "premise": "a holiday or seasonal disaster",
+  "winner": "max",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Biscuit unwrapped every single present overnight!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "shake",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Biscuit, do you have a statement?",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "neutral",
+          "pose": "point",
+          "sfx": "bark",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "He says the suspect wore a bathrobe and slippers.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Lots of people own bathrobes! Hypothetically!",
+          "emotion": "shocked",
+          "pose": "shrug",
+          "action": "tremble"
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "idle",
+          "sfx": "bark",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "He says the suspect shook his present eleven times.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "react": {
+            "dad": "sad"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Fine! I peeked! It was socks!",
+          "emotion": "sad",
+          "pose": "headgrab",
+          "sfx": "crash",
+          "action": "fall"
+        },
+        {
+          "who": "max",
+          "text": "Great. Now you can't tell Mom we peeked too.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "biscuit": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Who Unwrapped the Presents? 🎄 #shorts #cartoon",
+    "description": "Dad swears Biscuit unwrapped every present. Biscuit has other information. 🎄\n\nWho's more guilty, Dad or Max? 👇\n\n#cartoon #funny #christmas #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "christmas cartoon",
+      "christmas funny"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Ayah: Biscuit membuka bungkus semua kado semalaman!\nMax: Biscuit, apa kamu punya pernyataan pembelaan?\nBiscuit: Guk guk guk!\nMax: Dia bilang pelakunya pakai jubah mandi dan sandal rumah.\nAyah: Banyak orang yang punya jubah mandi! Secara hipotetis!\nBiscuit: Guk guk!\nMax: Dia bilang pelakunya mengguncang kadonya sebelas kali.\nAyah: Baiklah! Aku memang mengintip! Isinya cuma kaus kaki!\nMax: Bagus. Sekarang Ayah nggak bisa lapor ke Ibu kalau kami juga mengintip.",
+    "kenapa_lucu": "Lelucon ini membalik dinamika kekuasaan keluarga dengan cerdas, di mana anjing peliharaan bertindak seperti saksi kunci di pengadilan untuk memojokkan Ayah yang kekanak-kanakan. Twist di akhir memperlihatkan kecerdikan khas Max, yang ternyata hanya menginterogasi Ayah demi mendapatkan 'senjata' saling sandera agar rahasia kenakalannya sendiri tidak terbongkar.",
+    "risiko": "-",
+    "saran": "Tambahkan Leo di akhir yang kecewa menyebutkan isi kadonya (misalnya: 'Dan kadoku cuma tempat pensil') untuk mempertegas pengakuan mereka sebelum video berakhir.",
+    "lolos": true
+  }
+}

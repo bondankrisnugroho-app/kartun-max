@@ -82,5 +82,35 @@
     "title": "Max Invoices The Neighbor",
     "topic": "Max bills the neighbor for leaves falling into the backyard, but Mom has already settled a counter-bill that sends Dad raking.",
     "score": 46
+  },
+  {
+    "date": "20261211_071329",
+    "title": "Biscuit Unwrapped Christmas",
+    "topic": "Dad blames Biscuit for unwrapped presents, but Biscuit's barks expose Dad as the real culprit, and Max uses it to cover for himself.",
+    "score": 41,
+    "cast": [
+      "biscuit",
+      "dad",
+      "max"
+    ],
+    "guest": "biscuit",
+    "premise": "a holiday or seasonal disaster",
+    "winner_role": "max",
+    "season": true
+  },
+  {
+    "date": "20261211_071651",
+    "title": "Max Called Himself Dad",
+    "topic": "Max impersonates Dad on the phone to dodge homework, but Ms. Pickett turns it around and assigns the homework to Dad.",
+    "score": 41,
+    "cast": [
+      "dad",
+      "max",
+      "pickett"
+    ],
+    "guest": "pickett",
+    "premise": "a prank that backfires",
+    "winner_role": "guest",
+    "season": false
   }
 ]

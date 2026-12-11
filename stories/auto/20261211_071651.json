@@ -1,0 +1,119 @@
+{
+  "title": "Max Called Himself Dad",
+  "topic": "Max impersonates Dad on the phone to dodge homework, but Ms. Pickett turns it around and assigns the homework to Dad.",
+  "premise": "a prank that backfires",
+  "winner": "pickett",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "pickett",
+        "max",
+        "dad"
+      ],
+      "lines": [
+        {
+          "who": "pickett",
+          "text": "Max, your father called. He sounded ten.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Dad's voice never finished growing. It's medical.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I never called anyone! I was napping!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "enter",
+          "react": {
+            "max": "neutral"
+          }
+        },
+        {
+          "who": "pickett",
+          "text": "The caller excused Max from homework forever.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Forever?! Max, you little con artist!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "Technically, I only said Dad would handle it.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I would handle WHAT?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "crash",
+          "action": "fall"
+        },
+        {
+          "who": "pickett",
+          "text": "Page one, Mr. Gary. Please use your adult voice.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "shocked",
+            "dad": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Pranked His Teacher And Dad Paid 😂 #shorts #cartoon",
+    "description": "Max pretended to be Dad on the phone. Ms. Pickett had a better plan. 😂\n\nWho won this round, Max or Ms. Pickett? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "teacher humor"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Ms. Pickett: Max, ayahmu menelepon. Suaranya terdengar seperti anak sepuluh tahun.\nMax: Suara Ayah memang tidak pernah selesai tumbuh. Itu kondisi medis.\nDad: Aku tidak menelepon siapa-siapa! Tadi aku tidur siang!\nMs. Pickett: Penelepon itu membebaskan Max dari PR selamanya.\nDad: Selamanya?! Max, dasar penipu cilik!\nMax: Secara teknis, aku cuma bilang Ayah yang akan menanganinya.\nDad: Menangani APA?!\nMs. Pickett: Halaman satu, Tuan Gary. Tolong gunakan suara dewasamu.",
+    "kenapa_lucu": "Alih-alih cuma memalsukan izin orang tua untuk bolos tugas, Max memelintir kata-katanya sehingga ayahnya sendiri yang terjebak harus mengerjakan PR tersebut. Sikap Ms. Pickett yang sangat datar dan memperlakukan orang tua murid seperti anak sekolah dasar menghasilkan penutup yang sangat menghibur bagi penonton sitkom Barat.",
+    "risiko": "-",
+    "saran": "Beri jeda satu ketukan ekspresi bingung Dad sebelum dialog terakhir agar punchline Ms. Pickett mendarat lebih telak.",
+    "lolos": true
+  }
+}
