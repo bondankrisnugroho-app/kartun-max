@@ -54,7 +54,11 @@ shown. Anything else must be talked about as off-screen. Comedy works through di
 OUTLINE_PROMPT = BIBLE + """
 Write the OUTLINE of one new episode. Requirements:
 - A-plot: one of Max's schemes that escalates; B-plot: a Dad-vs-Brad rivalry OR a Mom side mission; they collide in act 3.
-- 3 acts. Act 1 = 3 scenes (setup + hook in the first scene), Act 2 = 4 scenes (escalation, things go wrong),
+- COLD OPEN: the FIRST scene of act 1 is a flash-forward to the most chaotic, funniest moment of the episode
+  (the exact situation the YouTube title and thumbnail promise), dropped in mid-fight with no greeting or set-up.
+  It ends with Max turning to the viewer: "Okay... let me explain how we got here." The next scene starts the story
+  from the beginning. The cold open is short (6-10 lines) and loud.
+- 3 acts. Act 1 = 3 scenes (cold open + setup), Act 2 = 4 scenes (escalation, things go wrong),
   Act 3 = 3 scenes (collision, twist, final punchline). Use at least 5 different locations.
 - Each scene: "bg", "cast" (1-4 characters, listed LEFT to RIGHT, "biscuit" may be added as an extra 5th),
   "beat" (2-3 sentences: what happens and the main joke).
@@ -72,7 +76,7 @@ OUTLINE: {outline}
 {previous}
 Rules:
 - About {words} spoken words for this act ({n} scenes). Each line max 14 words, natural spoken American English.
-- Every scene starts with a quick line that tells the viewer where/why we are there.
+- Every scene (except the cold open) starts with a quick line that tells the viewer where/why we are there.
 - Jokes every 2-3 lines; end each scene on a button joke. {act_rule}
 - Line fields: "who" (a cast key of that scene), "text", "emotion": neutral|happy|angry|shocked|sad|smug,
   "pose": idle|point|up|hips|shrug|wave|facepalm|headgrab (shrug = "who knows?", wave = hello/bye,
@@ -90,7 +94,8 @@ Answer ONLY JSON: {{"scenes": [{{"bg": "...", "cast": ["..."], "lines": [ ... ]}
 JUDGE_PROMPT = """
 You are the head writer of a hit American animated sitcom. Judge this 8-10 minute episode script for
 YouTube viewers in the USA and Western Europe. Be strict.
-Score 1-10: "hook" (first 30 seconds), "story" (clear plot, escalation, payoff), "jokes" (density and quality),
+Score 1-10: "hook" (first 30 seconds: give 5 or less if the first line is not a loud conflict/reveal, if it opens
+with greetings or set-up, or if it does not match the episode title), "story" (clear plot, escalation, payoff), "jokes" (density and quality),
 "ending" (twist + final punchline), "clarity" (easy English for non-native speakers; nothing that needs to be SEEN
 beyond the characters and the room).
 Answer ONLY JSON:
@@ -188,7 +193,11 @@ def generate(topic=None, out_dir=None):
     per_act = [500, 700, 550]
     for i, act in enumerate(outline["acts"]):
         n = len(act["scenes"])
-        rule = ("Act 1 must open with a strong hook in the first two lines." if i == 0 else
+        rule = ("Scene 1 is the COLD OPEN from the outline: the very first line is a shout or a shocking reveal "
+                "(emotion angry or shocked, a big action like shake/fall/jump, with sfx), the conflict is clear within "
+                "5 seconds, NO hello/introductions/scene-setting, about 6-10 lines, and its last line is Max to the "
+                "viewer: \"Okay... let me explain how we got here.\" Scene 2 then starts the story from the beginning."
+                if i == 0 else
                 "Act 3 must end with a twist and a final punchline line with \"sfx\": \"rimshot\" and \"zoom\": true."
                 if i == 2 else "Things must get worse and funnier.")
 

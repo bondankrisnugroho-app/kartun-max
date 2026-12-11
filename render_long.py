@@ -27,7 +27,7 @@ FPS = 24
 W, H = 1920, 1080
 FEET_Y = 1035
 GAP = 0.25
-INTRO = 4.0
+INTRO = 0.0     # tanpa kartu judul di awal: video langsung dibuka dengan cold open (retensi 30 detik pertama)
 OUTRO = 6.0
 TRANSITION = 0.7
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -393,7 +393,8 @@ def mix(events, scene_starts, total):
     edge = (t < INTRO) | (t > total - OUTRO)
     duck[edge] = 0.0
     jing = np.zeros(n, np.float32)
-    put(jing, 0.0, audio.jingle("intro"))
+    if INTRO > 0:
+        put(jing, 0.0, audio.jingle("intro"))
     put(jing, total - OUTRO, audio.jingle("outro"))
     out = voice + fx * 0.8 + mus * duck + jing * 0.8
     out = out / max(1.0, np.max(np.abs(out)) / 0.95)
