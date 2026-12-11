@@ -5,6 +5,8 @@ import io
 import cairosvg
 from PIL import Image
 
+import xmas
+
 W, H = 1080, 1920
 O = "#1b1b1b"
 
@@ -140,7 +142,41 @@ def bedroom():
     return "".join(s)
 
 
-BACKGROUNDS = {"kitchen": kitchen, "living_room": living_room, "backyard": backyard, "bedroom": bedroom}
+# ------------------------------------------------------- MUSIM NATAL
+def xmas_living_room():
+    """Ruang keluarga dihias Natal: pohon cemara, kado, kaus kaki, garland, salju di jendela."""
+    s = [living_room()]
+    s.append(xmas.garland(0, W, 130, 4))
+    for i, x in enumerate((230, 400, 570, 740)):               # kaus kaki di dinding
+        s.append(xmas.stocking(x, 610, ["#e63946", "#2ed573", "#1e90ff", "#e63946"][i], 0.8))
+    s.append(xmas.tree(930, 1262, 1.0))
+    s.append(xmas.presents(900, 1300, 0.9))
+    return "".join(s)
+
+
+def xmas_kitchen():
+    """Dapur Natal: jendela bersalju, garland, kue jahe + susu untuk Santa."""
+    s = [kitchen()]
+    s.append(xmas.snowy_window(90, 260, 360, 300))
+    s.append(xmas.garland(0, W, 150, 3))
+    s.append(xmas.cookies(160, 790, 0.9))
+    s.append(xmas.wreath(640, 320, 0.85))                      # karangan menutupi jam dinding
+    return "".join(s)
+
+
+def snowy_yard():
+    """Halaman bersalju: rumah dengan lampu Natal, manusia salju, cemara bersalju (salju turun animasi)."""
+    s = [xmas.winter_sky(W, H)]
+    s.append(xmas.house_with_lights(140, 640, 800, 622))
+    s.append(xmas.snowy_pine(90, 1290, 1.1) + xmas.snowy_pine(1000, 1290, 1.2))
+    s.append(xmas.snow_ground(1260, W, H))
+    s.append(xmas.snowman(860, 1500, 0.85))
+    return "".join(s)
+
+
+BACKGROUNDS = {"kitchen": kitchen, "living_room": living_room, "backyard": backyard, "bedroom": bedroom,
+               "xmas_living_room": xmas_living_room, "xmas_kitchen": xmas_kitchen, "snowy_yard": snowy_yard}
+XMAS_SWAP = {"living_room": "xmas_living_room", "kitchen": "xmas_kitchen", "backyard": "snowy_yard"}
 
 
 @lru_cache(maxsize=16)
@@ -150,7 +186,7 @@ def render(name):
 
 
 if __name__ == "__main__":
-    row = Image.new("RGB", (W * 4, H), "white")
+    row = Image.new("RGB", (W * len(BACKGROUNDS), H), "white")
     for i, n in enumerate(BACKGROUNDS):
         row.paste(render(n).convert("RGB"), (i * W, 0))
-    row.resize((W, H // 4)).save("backgrounds_sheet.png")
+    row.resize((W * len(BACKGROUNDS) // 4, H // 4)).save("backgrounds_sheet.png")

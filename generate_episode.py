@@ -36,12 +36,16 @@ CHARACTERS (personalities NEVER change; use the key in quotes):
 - "brad": BRAD, the next-door neighbor. Super fit, endlessly cheerful, perfect lawn, perfect everything,
   always one-ups Gary without noticing. Says "Buddy!" a lot.
 - "pickett": MS. PICKETT, Max's teacher. Strict, dry, British-sounding, has seen every trick; Max can never fool her.
+- "santa": SANTA CLAUS (ONLY in Christmas episodes). Jolly "Ho ho ho!", kind but tired, has seen every kid's trick.
 
 LOCATIONS (only these keys; what the viewer can SEE there):
 - "kitchen": counters, fridge, window          - "living_room": couch, Dad's brown recliner, lamp, rug
 - "backyard": fence, barbecue grill, tree      - "bedroom": Max's room, bed, rocket poster, gadget shelf
 - "classroom": chalkboard, student desks      - "front_yard": Max's house (left) + Brad's perfect house & greener lawn (right)
 - "supermarket": shelves of colorful products  - "park": bench, trees, lamp post, path
+CHRISTMAS LOCATIONS (use them for Christmas / winter / snow episodes, never otherwise):
+- "xmas_living_room": decorated Christmas tree, presents, stockings, lights   - "xmas_kitchen": snowy window, cookies & milk
+- "snowy_yard": both houses with Christmas lights, snowman, falling snow
 
 VISUAL LIMIT: viewers only see the characters standing in the location. No props, other people or animals are
 shown. Anything else must be talked about as off-screen. Comedy works through dialogue and reactions.
@@ -173,6 +177,10 @@ def generate(topic=None, out_dir=None):
     if past:
         prompt += "\nEPISODES ALREADY MADE (do something DIFFERENT):\n- " + "\n- ".join(past)
     prompt += f"\nTHIS EPISODE'S TOPIC: {topic}" if topic else "\nPick a fresh, relatable everyday-family topic."
+    today = datetime.date.today()
+    if os.environ.get("EPISODE_SEASON", "1") != "0" and today.month == 12 and today.day <= 26:
+        prompt += ("\nSEASON: it is Christmas time. Make this a CHRISTMAS episode (secular holiday fun only, nothing "
+                   "religious): use the Christmas locations for most scenes, and Santa may appear as a guest.")
     outline = _ask(prompt, key, check_outline)
     print(f"[episode] outline: {outline['title']}")
 

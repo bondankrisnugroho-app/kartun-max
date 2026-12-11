@@ -10,6 +10,7 @@ import json
 import math
 import os
 import random
+import re
 import subprocess
 import sys
 
@@ -20,6 +21,7 @@ import audio
 import backgrounds_wide as bgw
 import characters
 import motion
+import xmas
 
 FPS = 24
 W, H = 1920, 1080
@@ -31,7 +33,7 @@ TRANSITION = 0.7
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT = os.path.join(HERE, "fonts", "LuckiestGuy-Regular.ttf")
 SCALES = {1: 1.0, 2: 0.95, 3: 0.88, 4: 0.8, 5: 0.74}
-HEAD_Y = {"max": 385, "dad": 225, "mom": 270, "leo": 395, "biscuit": 545, "brad": 240, "pickett": 250}
+HEAD_Y = {"max": 385, "dad": 225, "mom": 270, "leo": 395, "biscuit": 545, "brad": 240, "pickett": 250, "santa": 238}
 SPEAKING = [k for k, v in characters.CHARACTERS.items() if v["voice"]]
 
 
@@ -40,10 +42,28 @@ class StoryError(Exception):
 
 
 # ----------------------------------------------------------------- validasi
+XMAS_WORDS = re.compile(r"christmas|santa|x-?mas|sleigh|reindeer|snow|north pole|mistletoe|gingerbread|"
+                        r"holiday lights|ornament|stocking|elves|\belf\b|jingle", re.I)
+
+
+def is_christmas(story):
+    """Cerita bertema Natal? (kata kunci di judul/topik/dialog, atau Santa ikut main)."""
+    if os.environ.get("XMAS_MODE") in ("0", "1"):
+        return os.environ["XMAS_MODE"] == "1"
+    if any("santa" in sc.get("cast", []) for sc in story.get("scenes", [])):
+        return True
+    text = " ".join([story.get("title", ""), story.get("topic", "")] +
+                    [ln.get("text", "") for sc in story.get("scenes", []) for ln in sc.get("lines", [])])
+    return len(XMAS_WORDS.findall(text)) >= 2
+
+
 def validate(ep):
     if not ep.get("scenes"):
         raise StoryError("episode tanpa scene")
+    xmas_mode = is_christmas(ep)
     for si, sc in enumerate(ep["scenes"]):
+        if xmas_mode:                       # cerita Natal -> latar dihias Natal / bersalju otomatis
+            sc["bg"] = bgw.XMAS_SWAP.get(sc.get("bg"), sc.get("bg"))
         if sc.get("bg") not in bgw.BACKGROUNDS:
             raise StoryError(f"scene {si}: latar '{sc.get('bg')}' tidak dikenal")
         cast = sc.get("cast", [])
@@ -339,6 +359,8 @@ def render_frames(ep, events, scene_starts, total, pipe):
             x1 = int(W * (prog * 2 - 1) * 1.1)
             d.rectangle((x1 - W, 0, x1, H), fill="#ffd23f")
             d.rectangle((x1 - 30, 0, x1, H), fill="#111111")
+        if scene["bg"] in xmas.SNOWING:
+            xmas.snow(frame, t)
         if speaking:
             frame.alpha_composite(caps.layer(ev, caps.word_index(ev, t)), (0, H - 170))
         pipe.write(frame.convert("RGB").tobytes())

@@ -8,6 +8,7 @@ import json
 import math
 import os
 import random
+import re
 import subprocess
 import sys
 
@@ -18,6 +19,7 @@ import audio
 import backgrounds
 import characters
 import motion
+import xmas
 
 FPS = 30
 W, H = 1080, 1920
@@ -29,7 +31,7 @@ FONT = os.path.join(HERE, "fonts", "LuckiestGuy-Regular.ttf")
 
 SLOTS = {1: ([540], 1.35), 2: ([290, 790], 1.22), 3: ([185, 540, 895], 1.02)}
 # tinggi kepala tiap karakter di gambar 900 px (sama dengan render_long) -> titik zoom kamera
-HEAD_Y = {"max": 385, "dad": 225, "mom": 270, "leo": 395, "biscuit": 545, "brad": 240, "pickett": 250}
+HEAD_Y = {"max": 385, "dad": 225, "mom": 270, "leo": 395, "biscuit": 545, "brad": 240, "pickett": 250, "santa": 238}
 
 
 class StoryError(Exception):
@@ -37,10 +39,28 @@ class StoryError(Exception):
 
 
 # --------------------------------------------------------------- validasi
+XMAS_WORDS = re.compile(r"christmas|santa|x-?mas|sleigh|reindeer|snow|north pole|mistletoe|gingerbread|"
+                        r"holiday lights|ornament|stocking|elves|\belf\b|jingle", re.I)
+
+
+def is_christmas(story):
+    """Cerita bertema Natal? (kata kunci di judul/topik/dialog, atau Santa ikut main)."""
+    if os.environ.get("XMAS_MODE") in ("0", "1"):
+        return os.environ["XMAS_MODE"] == "1"
+    if any("santa" in sc.get("cast", []) for sc in story.get("scenes", [])):
+        return True
+    text = " ".join([story.get("title", ""), story.get("topic", "")] +
+                    [ln.get("text", "") for sc in story.get("scenes", []) for ln in sc.get("lines", [])])
+    return len(XMAS_WORDS.findall(text)) >= 2
+
+
 def validate(story):
     if not story.get("scenes"):
         raise StoryError("cerita tidak punya scene")
+    xmas_mode = is_christmas(story)
     for si, sc in enumerate(story["scenes"]):
+        if xmas_mode:                       # cerita Natal -> latar dihias Natal / bersalju otomatis
+            sc["bg"] = backgrounds.XMAS_SWAP.get(sc.get("bg"), sc.get("bg"))
         if sc.get("bg") not in backgrounds.BACKGROUNDS:
             raise StoryError(f"scene {si}: latar '{sc.get('bg')}' tidak dikenal")
         cast = sc.get("cast", [])
@@ -263,6 +283,8 @@ def render_frames(story, events, total, pipe):
             ox, oy = rng.randint(-22, 22), rng.randint(-22, 22)
             frame = Image.Image.transform(frame, frame.size, Image.AFFINE, (1, 0, ox, 0, 1, oy), fillcolor="#000000")
 
+        if scene["bg"] in xmas.SNOWING:
+            xmas.snow(frame, t)
         # judul (2,5 detik pertama) + subtitle
         if t < 2.5 and title:
             frame.alpha_composite(cap.title(title), (0, 230))

@@ -547,6 +547,53 @@ def draw_pickett(expr, mouth, blink, pose, look):
     return "".join(s)
 
 
+# ---------------------------------------------------------------- SANTA
+@character("santa", "Santa", {"voice": "am_santa", "speed": 0.95, "pitch": 0.95}, "#ff5a5a")
+def draw_santa(expr, mouth, blink, pose, look):
+    """Santa Claus (tamu musim Natal): ramah, gembira, sedikit capek menghadapi rencana Max."""
+    skin = "#f6c7a6"
+    suit = "#d62828"
+    fur = "#f7f7f7"
+    s = []
+    # celana + sepatu bot hitam
+    s.append(_p("M 150,660 L 350,660 L 345,820 L 262,820 L 250,720 L 238,820 L 155,820 Z", suit))
+    s.append(_p("M 118,880 Q 118,812 160,812 L 242,812 L 242,880 Z", "#1f1f1f"))
+    s.append(_p("M 258,812 L 340,812 Q 382,812 382,880 L 258,880 Z", "#1f1f1f"))
+    s.append(_p("M 150,812 L 244,812 L 244,832 L 150,832 Z M 256,812 L 350,812 L 350,832 L 256,832 Z", fur, 5))
+    # jas merah perut besar + bulu putih
+    s.append(_p("M 140,410 Q 150,372 210,366 L 290,366 Q 350,372 360,410 Q 425,540 385,672 Q 250,712 115,672 Q 75,540 140,410 Z", suit))
+    s.append(_p("M 238,370 L 262,370 L 262,690 L 238,690 Z", fur, 5))
+    s.append(_p("M 112,650 Q 250,694 388,650 L 386,690 Q 250,735 114,690 Z", fur, 5))
+    s.append(_p("M 118,560 Q 250,600 382,560 L 384,598 Q 250,640 116,598 Z", "#1f1f1f", 5))       # ikat pinggang
+    s.append(_p("M 222,566 L 278,566 L 278,612 L 222,612 Z", "#ffd23f", 5))
+    s.append(_p("M 236,578 L 264,578 L 264,600 L 236,600 Z", "#1f1f1f", 3))
+    arm = {"shoulders": ((142, 418), (358, 418)), "arm_len": 205, "sleeve": suit,
+           "skin": fur, "arm_thick": 40, "hand_r": 27}
+    s.append(_arms(arm, pose))
+    # kepala
+    s.append(_e(140, 245, 22, 28, skin) + _e(360, 245, 22, 28, skin))
+    s.append(_e(250, 238, 112, 118, skin))
+    # janggut putih besar (mulut digambar di atasnya)
+    s.append(_p("M 132,250 Q 118,330 150,380 Q 170,430 210,428 Q 230,460 250,452 Q 272,462 292,428 "
+                "Q 332,430 350,380 Q 382,330 368,250 Q 345,300 300,296 Q 250,286 200,296 Q 155,300 132,250 Z", fur))
+    for cx in (190, 310):                                                    # pipi merah
+        s.append(f'<ellipse cx="{cx}" cy="262" rx="26" ry="16" fill="#ff8a8a" opacity="0.8"/>')
+    face = {"skin": skin, "eyeL": (208, 222), "eyeR": (292, 222), "eye_rx": 24, "eye_ry": 26,
+            "pupil_r": 10, "brow": "#f7f7f7", "brow_w": 16, "brow_gap": 12,
+            "mouth": (250, 318), "mouth_w": 62}
+    s.append(_eyes(face, expr, blink, look))
+    s.append(_e(250, 268, 22, 18, "#f2a07e", 6))                             # hidung bulat
+    s.append(_mouth(face, expr, mouth, "santa"))
+    s.append(_p("M 250,296 Q 220,278 186,300 Q 200,312 222,306 Q 238,304 250,300 Q 262,304 278,306 "
+                "Q 300,312 314,300 Q 280,278 250,296 Z", fur, 5))            # kumis
+    # topi Santa + pompon
+    s.append(_p("M 140,170 Q 160,60 270,62 Q 380,80 410,190 Q 420,226 440,236 L 410,250 Q 380,170 350,150 L 360,170 Z", suit))
+    s.append(_p("M 128,160 Q 250,128 372,160 L 372,196 Q 250,166 128,196 Z", fur, 6))
+    s.append(_e(440, 250, 28, 28, fur, 6))
+    s.append(_front(locals().get("arm"), face, pose, expr, FX.get()))
+    return "".join(s)
+
+
 # ============================================================== RENDERING
 @lru_cache(maxsize=400)   # dibatasi supaya memori GitHub tidak penuh
 def render(key, expr="neutral", mouth=0, blink=False, pose="idle", look=0, scale=1.0, fx=""):

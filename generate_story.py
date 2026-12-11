@@ -50,7 +50,13 @@ GUEST CHARACTERS (same look and personality in every video):
 - "pickett": MS. PICKETT, Max's teacher. Strict, dry, British-sounding, has seen every trick; Max can
   never fool her. In these Shorts she only appears at Max's house (home visit, parent-teacher talk).
 
+- "santa": SANTA CLAUS (only in Christmas-season stories). Jolly "Ho ho ho!", kind but tired, has seen every
+  kid's trick on his list; Max tries to negotiate or out-smart him and usually loses.
+
 LOCATIONS (only these): "kitchen", "living_room", "backyard", "bedroom" (Max's room).
+CHRISTMAS LOCATIONS (use these instead for any Christmas / winter / snow story, never otherwise):
+"xmas_living_room" (decorated Christmas tree, presents, stockings, lights), "xmas_kitchen" (snowy window,
+cookies and milk for Santa), "snowy_yard" (snow, falling snowflakes, snowman, house with Christmas lights).
 """
 
 RULES = """
@@ -128,13 +134,16 @@ def pick_format():
     hist = load_history()[-12:]
     guest = None
     if random.random() < GUEST_CHANCE:
-        guest = _least_used(GUESTS, [h.get("guest") for h in hist])
+        guests = GUESTS + (["santa"] if datetime.date.today().month == 12 else [])
+        guest = _least_used(guests, [h.get("guest") for h in hist])
     premise = _least_used(PREMISES, [h.get("premise", PREMISES[-1]) for h in hist])
     winners = [w for w in WINNERS if w != "guest" or guest]
     if guest == "biscuit":
         winners = [w for w in winners if w != "guest"]
     winner = _least_used(winners, [h.get("winner_role", "mom") for h in hist])
     season = SEASONS.get(datetime.date.today().month) if random.random() < SEASON_CHANCE else None
+    if guest == "santa":                     # Santa selalu bersama tema Natal
+        season = SEASONS[12]
     return {"guest": guest, "premise": premise, "winner": winner, "season": season}
 
 
@@ -151,6 +160,9 @@ def format_text(fmt):
     t += ("- Do NOT end with Mom 'reading the fine print' or a contract/loophole twist; those were used too often.\n")
     if fmt["season"]:
         t += f"- Theme: {fmt['season']} (secular holiday fun only, nothing religious).\n"
+        if "Christmas" in fmt["season"] or "snow" in fmt["season"]:
+            t += ("- EVERY scene must use a Christmas location: \"xmas_living_room\", \"xmas_kitchen\" or \"snowy_yard\" "
+                  "(or \"bedroom\"). Make the Christmas mood obvious in the dialogue too.\n")
     return t
 
 
@@ -305,7 +317,7 @@ Score each 1-10:
 - clarity: easy to understand for viewers whose English is a second language? No obscure references?
 - characters: are they in character? Max = calm smug genius, Dad = lazy and easily fooled,
   Mom = smartest, Leo = sweet naive best friend, Biscuit = dog that only barks but is secretly smartest,
-  Brad = cheerful perfect neighbor, Ms. Pickett = strict dry teacher.
+  Brad = cheerful perfect neighbor, Ms. Pickett = strict dry teacher, Santa = jolly but tired.
   The video only shows the speaking characters and a room. If the joke needs the viewer to SEE an
   object or a person who is not in the cast, give "clarity" at most 4.
 - FRESHNESS: if the premise is again "Max charges / sells / monetizes / bills something" or the twist is
