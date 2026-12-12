@@ -1,0 +1,123 @@
+{
+  "title": "Brad Is Replacing Dad",
+  "topic": "Leo garbles Max's message so Dad thinks Brad is replacing him, and Dad uses it to dodge a race Max signed him up for.",
+  "premise": "a misunderstanding that snowballs",
+  "winner": "dad",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "leo",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "leo",
+          "text": "Mr. Gary, Max says Brad is replacing you!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Replacing me?! Max, what did you do?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Leo, I said Brad is Dad's backup runner.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {
+            "leo": "sad"
+          },
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Right! For Saturday's race. In case you collapse.",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {
+            "dad": "angry"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Race?! You signed me up for a race?!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "fall",
+          "sfx": "crash"
+        },
+        {
+          "who": "max",
+          "text": "Technically, yes. Brad runs only if you quit.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Quit? Brad replaces me? Max, I accept!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "boing",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Technically, I'm replaced. Leo, you're my witness. Goodnight!",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "leo": "happy",
+            "max": "shocked"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Dad Gets Replaced By Brad?! 😂 #shorts #cartoon",
+    "description": "Leo passed on a message. Dad heard something very different. 😂\n\nWho won this one, Dad or Max? 👇\n\n#cartoon #funny #animation #familycomedy #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "animated sitcom",
+      "dad jokes"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Leo: Pak Gary, kata Max si Brad bakal gantiin posisi Om!\nDad: Gantiin aku?! Max, apa yang kamu perbuat?!\nMax: Leo, maksudku Brad itu pelari cadangan Ayah.\nLeo: Nah bener! Buat lomba lari hari Sabtu. Jaga-jaga kalau Om pingsan.\nDad: Lomba lari?! Kamu daftarin Ayah lomba lari?!\nMax: Secara teknis, iya. Brad cuma lari kalau Ayah nyerah.\nDad: Nyerah? Brad gantiin Ayah? Max, Ayah terima tawaran itu!\nDad: Secara teknis, Ayah udah digantiin. Leo, kamu saksinya ya. Selamat tidur!",
+    "kenapa_lucu": "Lelucon ini sukses memainkan trope 'kemalasan tingkat dewa' dari sosok Ayah. Max berniat memancing ego Ayah agar mau berolahraga dengan melibatkan tetangga sempurnanya, tapi Ayah justru tanpa rasa malu langsung menyerah saat itu juga agar bisa kembali tidur santai.",
+    "risiko": "-",
+    "saran": "Tambahkan satu gerutuan atau desahan kesal singkat dari Max di paling akhir setelah Dad bilang 'Goodnight', untuk mempertegas bahwa kepintaran Max kalah oleh kemalasan murni Ayahnya.",
+    "lolos": true
+  }
+}

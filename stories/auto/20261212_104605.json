@@ -1,0 +1,128 @@
+{
+  "title": "Reindeer Ate My Homework",
+  "topic": "Max blames a reindeer for his missing homework, but Biscuit tells Santa the truth and cashes in.",
+  "premise": "school trouble or homework excuse",
+  "winner": "biscuit",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "max",
+        "biscuit",
+        "santa"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Santa, a reindeer ate my homework.",
+          "emotion": "neutral",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Ho ho ho. Reindeer eat moss, not fractions.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically, moss and paper are both plants.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "bark",
+          "action": "jump",
+          "zoom": true
+        },
+        {
+          "who": "santa",
+          "text": "Biscuit says it's under your bed. Perfect score.",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "action": "shake",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Perfect scores mean harder homework. I'm protecting myself.",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Biscuit wants your cookies. Or he calls Ms. Pickett.",
+          "emotion": "happy",
+          "pose": "point",
+          "action": "jump"
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "bark",
+          "react": {
+            "max": "sad"
+          },
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "He says she's on speed dial. Cookies, Max.",
+          "emotion": "happy",
+          "pose": "shrug",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "biscuit": "smug"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Blames a Reindeer for Homework 🎅 #shorts #cartoon",
+    "description": "Max tried to fool Santa. Biscuit had other plans. 🎄\n\nWho won, Max or Biscuit? 👇\n\n#cartoon #funny #christmas #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "christmas cartoon",
+      "santa",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 7,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Sinterklas, rusa kutub memakan PR-ku.\nSanta: Ho ho ho. Rusa kutub makan lumut, bukan pecahan matematika.\nMax: Secara teknis, lumut dan kertas sama-sama tumbuhan.\nBiscuit: Guk guk guk!\nSanta: Biscuit bilang PR-nya ada di bawah kasurmu. Nilainya sempurna.\nMax: Nilai sempurna cuma bikin PR makin susah. Aku melindungi diriku sendiri.\nSanta: Biscuit minta biskuitmu. Kalau tidak, dia telepon Bu Pickett.\nBiscuit: Guk guk!\nSanta: Dia bilang nomornya sudah ada di panggilan cepat. Serahkan biskuitnya, Max.",
+    "kenapa_lucu": "Lelucon klasik 'anjing memakan PR-ku' diputarbalikkan menjadi rusa kutub, lalu dibongkar oleh anjing peliharaan yang ternyata jauh lebih licik. Penonton menyukai dinamika Max yang terlalu pintar untuk kebaikannya sendiri, tapi akhirnya tetap kalah diperas oleh Biscuit yang memanfaatkan Santa sebagai penerjemah.",
+    "risiko": "-",
+    "saran": "Beri Santa reaksi lelah yang lebih khas, misalnya mengeluh bahwa dia terbang keliling dunia hanya untuk jadi juru bicara anjing pemeras.",
+    "lolos": true
+  }
+}

@@ -112,5 +112,35 @@
     "premise": "a prank that backfires",
     "winner_role": "guest",
     "season": false
+  },
+  {
+    "date": "20261212_104605",
+    "title": "Reindeer Ate My Homework",
+    "topic": "Max blames a reindeer for his missing homework, but Biscuit tells Santa the truth and cashes in.",
+    "score": 41,
+    "cast": [
+      "biscuit",
+      "max",
+      "santa"
+    ],
+    "guest": "santa",
+    "premise": "school trouble or homework excuse",
+    "winner_role": "biscuit",
+    "season": true
+  },
+  {
+    "date": "20261212_104944",
+    "title": "Brad Is Replacing Dad",
+    "topic": "Leo garbles Max's message so Dad thinks Brad is replacing him, and Dad uses it to dodge a race Max signed him up for.",
+    "score": 42,
+    "cast": [
+      "dad",
+      "leo",
+      "max"
+    ],
+    "guest": "leo",
+    "premise": "a misunderstanding that snowballs",
+    "winner_role": "dad",
+    "season": false
   }
 ]
