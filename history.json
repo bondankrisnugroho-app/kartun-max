@@ -142,5 +142,36 @@
     "premise": "a misunderstanding that snowballs",
     "winner_role": "dad",
     "season": false
+  },
+  {
+    "date": "20261213_094747",
+    "title": "Biscuit Runs The Lawn",
+    "topic": "Max's robot lawnmower defects to Brad's yard, and Biscuit turns out to be the one controlling it.",
+    "score": 41,
+    "cast": [
+      "biscuit",
+      "brad",
+      "dad",
+      "max"
+    ],
+    "guest": "brad",
+    "premise": "a ridiculous invention or gadget plan",
+    "winner_role": "biscuit",
+    "season": false
+  },
+  {
+    "date": "20261213_095118",
+    "title": "Max Moves The Recliner",
+    "topic": "Max bets Leo ten cookies that he can make Dad leave his recliner, and wins with a well-timed fake compliment from Brad.",
+    "score": 37,
+    "cast": [
+      "dad",
+      "leo",
+      "max"
+    ],
+    "guest": null,
+    "premise": "a bet or competition (e.g. Dad vs Brad, Max vs Leo)",
+    "winner_role": "max",
+    "season": false
   }
 ]

@@ -1,0 +1,141 @@
+{
+  "title": "Biscuit Runs The Lawn",
+  "premise": "a ridiculous invention or gadget plan",
+  "winner": "biscuit",
+  "topic": "Max's robot lawnmower defects to Brad's yard, and Biscuit turns out to be the one controlling it.",
+  "scenes": [
+    {
+      "bg": "backyard",
+      "cast": [
+        "dad",
+        "max",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Dad, my robot lawnmower defected to Brad.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Defected?! Robots don't defect! They mow!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Your robot gave my lawn stripes!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {
+            "dad": "angry"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Max, make it mow MY lawn!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "It only mows lawns worth the effort.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I put in effort! Once!",
+          "emotion": "sad",
+          "pose": "up",
+          "action": "fall",
+          "sfx": "slide_down"
+        }
+      ]
+    },
+    {
+      "bg": "backyard",
+      "cast": [
+        "max",
+        "brad",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "bark",
+          "action": "enter",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Biscuit controls the robot? With a squeaky toy?",
+          "emotion": "shocked",
+          "pose": "facepalm",
+          "react": {
+            "biscuit": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Biscuit hired me as his groundskeeper. Best day ever!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "biscuit": "smug"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max's Robot Mower Betrayed Him 🤖 #shorts #cartoon",
+    "description": "Max built the perfect lawn robot. Biscuit had other plans. 🐶\n\nWho is the real genius here, Max or Biscuit? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "dog humor",
+      "robot lawnmower"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 8,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Ayah, robot pemotong rumputku membelot ke Brad.\nDad: Membelot?! Robot nggak membelot! Mereka motong rumput!\nBrad: Sobat! Robotmu bikin pola garis-garis keren di halaman rumputku!\nDad: Max, suruh dia potong rumput di halamanku!\nMax: Dia cuma mau motong halaman yang sepadan dengan usahanya.\nDad: Ayah pernah berusaha! Sekali!\nBiscuit: Guk guk guk!\nMax: Biscuit yang ngendaliin robotnya? Pakai mainan bunyi cit-cit?\nBrad: Sobat! Biscuit mempekerjakanku jadi tukang kebunnya. Hari terbaik dalam hidupku!",
+    "kenapa_lucu": "Humor ini bekerja dengan sangat baik berkat eskalasi absurd khas sitkom Amerika: dari robot yang 'membelot', persaingan rumput antar-tetangga, hingga ternyata anjing keluarga yang mengendalikan teknologi canggih tersebut. Tingkah Brad yang luar biasa ceria dan justru bangga dijadikan babu oleh seekor anjing memberikan tawa penutup yang solid.",
+    "risiko": "-",
+    "saran": "Tambahkan detail kecil pada reaksi Max saat Biscuit menggonggong, misalnya Max mengartikan suara mainan cit-cit sebagai kode binary agar sisi genius Biscuit makin kontras dan lucu.",
+    "lolos": true
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "title": "Max Moves The Recliner",
+  "topic": "Max bets Leo ten cookies that he can make Dad leave his recliner, and wins with a well-timed fake compliment from Brad.",
+  "premise": "a bet or competition (e.g. Dad vs Brad, Max vs Leo)",
+  "winner": "max",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "leo",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Leo, ten cookies says Dad stands up.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Impossible! He hasn't stood since Tuesday.",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {
+            "dad": "neutral"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Nothing on Earth can move me, boys!",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Dad, Brad says your grill looks cute.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "CUTE?! I'll show that man cute!",
+          "emotion": "angry",
+          "pose": "up",
+          "sfx": "whoosh",
+          "action": "exit",
+          "zoom": true
+        },
+        {
+          "who": "leo",
+          "text": "He's gone! But Brad never said that.",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {
+            "max": "smug"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Correct. I predicted a future compliment.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Dad forfeited. Winner takes the recliner. Cookies, please.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "leo": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Bets Dad Can't Leave His Recliner 😂 #shorts",
+    "description": "Max made a bet. Dad took the bait. Leo told the truth. 😂\n\nWho was the real winner, Max or the recliner? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "dad jokes"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 7,
+      "twist": 7,
+      "clarity": 8,
+      "characters": 8
+    },
+    "total": 37,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Leo, taruhan sepuluh biskuit Ayah bakal berdiri.\nLeo: Mustahil! Dia belum berdiri sejak hari Selasa.\nDad: Tidak ada apa pun di dunia ini yang bisa membuatku beranjak, bocah-bocah!\nMax: Yah, Brad bilang alat pemanggangmu kelihatan imut.\nDad: IMUT?! Bakal kutunjukkan apa itu imut ke orang itu!\nLeo: Dia kabur! Tapi Brad kan nggak pernah ngomong begitu.\nMax: Tepat. Aku cuma memprediksi pujian di masa depan.\nMax: Ayah menyerah. Pemenang berhak atas kursi malasnya. Biskuitnya, dong.",
+    "kenapa_lucu": "Lelucon ini memanfaatkan obsesi maskulin khas bapak-bapak pinggiran kota Barat terhadap alat pemanggang (BBQ grill), di mana kata 'imut' dianggap sebagai penghinaan harga diri terbesar. Twist ganda di akhir menunjukkan kecerdikan Max yang motif aslinya bukan cuma biskuit, melainkan merebut kursi malas terbaik milik Ayah.",
+    "risiko": "-",
+    "saran": "Beri reaksi fisik vokal dari Leo saat Max langsung menduduki kursi malas tersebut agar penutupan terasa lebih dinamis dan visual.",
+    "lolos": true
+  }
+}
