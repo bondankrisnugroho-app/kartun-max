@@ -173,5 +173,49 @@
     "premise": "a bet or competition (e.g. Dad vs Brad, Max vs Leo)",
     "winner_role": "max",
     "season": false
+  },
+  {
+    "date": "20261213_120547",
+    "title": "Max Tells Santa He's an Elf",
+    "topic": "Max lies to Santa that he's an elf, then the lie grows until Santa puts him to work.",
+    "score": 41,
+    "cast": [
+      "max",
+      "santa"
+    ],
+    "guest": "santa",
+    "premise": "a small lie that gets bigger and bigger",
+    "winner_role": "guest",
+    "season": true
+  },
+  {
+    "date": "20261213_120928",
+    "title": "Max Is Allergic To Water",
+    "topic": "Max claims a water allergy to skip bath time, but Dad turns the allergy against him.",
+    "score": 39,
+    "cast": [
+      "biscuit",
+      "dad",
+      "max"
+    ],
+    "guest": null,
+    "premise": "Max tries to get out of something (chores, bedtime, vegetables...)",
+    "winner_role": "dad",
+    "season": false
+  },
+  {
+    "date": "20261213_121344",
+    "title": "Max Hacked Santa's Route",
+    "topic": "Max installs a GPS on Santa's sleigh so the family gets visited first, and Santa loves it.",
+    "score": 41,
+    "cast": [
+      "dad",
+      "max",
+      "santa"
+    ],
+    "guest": null,
+    "premise": "a ridiculous invention or gadget plan",
+    "winner_role": "max",
+    "season": true
   }
 ]

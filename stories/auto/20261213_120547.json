@@ -1,0 +1,129 @@
+{
+  "title": "Max Tells Santa He's an Elf",
+  "topic": "Max lies to Santa that he's an elf, then the lie grows until Santa puts him to work.",
+  "premise": "a small lie that gets bigger and bigger",
+  "winner": "santa",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "max",
+        "santa"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Santa, I'm not Max. I'm an elf.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "sfx": "pop",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Ho ho ho! You look exactly like Max.",
+          "emotion": "happy",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "It runs in elf families. Max is my cousin.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Funny. Your cousin is on my naughty list.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {
+            "max": "neutral"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Which is why I'm head of elf security.",
+          "emotion": "smug",
+          "pose": "point",
+          "action": "jump",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "max",
+        "santa"
+      ],
+      "lines": [
+        {
+          "who": "santa",
+          "text": "Perfect! You're hired to load my sleigh tonight.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "whoosh",
+          "zoom": true,
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Fine! I'm Max! Cancel the job!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "tremble",
+          "sfx": "gasp"
+        },
+        {
+          "who": "santa",
+          "text": "Ho ho ho! Naughty kids get coal. Naughty elves load it.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Lies to Santa and It Goes Wrong 🎅 #shorts #cartoon",
+    "description": "Max told Santa one tiny lie. Santa had a very big job for him. 🎄\n\nWould you have confessed sooner? 👇\n\n#cartoon #funny #christmas #santa #animation #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "christmas cartoon",
+      "santa claus",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 8
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Santa, aku bukan Max. Aku seorang peri.\nSanta: Ho ho ho! Wajahmu persis sekali seperti Max.\nMax: Itu sudah keturunan keluarga peri. Max itu sepupuku.\nSanta: Lucu juga. Sepupumu ada di daftar anak nakal.\nMax: Karena itulah aku menjabat sebagai kepala keamanan peri.\nSanta: Sempurna! Kamu kurekrut untuk memuat kereta luncurnya malam ini.\nMax: Ya sudah! Aku Max! Batalkan pekerjaannya!\nSanta: Ho ho ho! Anak nakal dapat batu bara. Peri nakal yang mengangkutnya.",
+    "kenapa_lucu": "Max mencoba bersikap sok pintar dengan mengarang identitas palsu agar lolos dari daftar anak nakal, tetapi Santa membalikkan keadaan dengan memanfaatkan kebohongan tersebut untuk menjadikannya kuli angkut. Lelucon ini sangat khas komedi Barat karena memadukan mitos Sinterklas dengan lelucon pragmatisme tenaga kerja yang ironis.",
+    "risiko": "-",
+    "saran": "Beri Santa nada bicara yang terdengar lelah saat baris terakhir untuk mempertegas karakter Santa yang capek dan butuh buruh angkut.",
+    "lolos": true
+  }
+}

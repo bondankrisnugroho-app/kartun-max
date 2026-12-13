@@ -1,0 +1,125 @@
+{
+  "title": "Max Is Allergic To Water",
+  "topic": "Max claims a water allergy to skip bath time, but Dad turns the allergy against him.",
+  "premise": "Max tries to get out of something (chores, bedtime, vegetables...)",
+  "winner": "dad",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "max",
+        "biscuit",
+        "dad"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "I'm allergic to water. Bath cancelled.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Allergic to water? That sounds serious.",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Extremely. My lawyer confirmed it. I'm the lawyer.",
+          "emotion": "neutral",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Then no pool, no juice, no soup. Doctor's orders.",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Let's not be hasty. Soup is basically a hug.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "And ice cream melts. Into water. Deadly!",
+          "emotion": "shocked",
+          "pose": "up",
+          "action": "shake",
+          "zoom": true
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "smug",
+          "pose": "idle",
+          "sfx": "bark",
+          "react": {
+            "max": "angry",
+            "dad": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Traitor. Fine, I'm cured. A medical miracle.",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "sfx": "slide_down",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Miracle! Now bathe Biscuit too. Gary: one. Genius: zero.",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Is 'Allergic' To Bath Time 😂 #shorts #cartoon",
+    "description": "Max found the perfect excuse to skip his bath. Dad found a better one. 😂\n\nWho won this round, Max or Dad? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "bath time"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 7,
+      "twist": 7,
+      "clarity": 9,
+      "characters": 8
+    },
+    "total": 39,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Aku alergi air. Mandi dibatalkan.\nDad: Alergi air? Kedengarannya serius.\nMax: Sangat serius. Pengacaraku sudah mengonfirmasinya. Pengacaranya adalah aku.\nDad: Kalau begitu tidak ada kolam renang, tidak ada jus, tidak ada sup. Perintah dokter.\nMax: Jangan gegabah dulu. Sup itu pada dasarnya pelukan hangat.\nDad: Dan es krim meleleh. Jadi air. Mematikan!\nBiscuit: Guk guk guk!\nMax: Pengkhianat. Baiklah, aku sembuh. Keajaiban medis.\nDad: Mukjizat! Sekarang mandikan Biscuit juga. Gary: satu. Genius: nol.",
+    "kenapa_lucu": "Dinamika anak sok pintar yang diskakmat oleh ayahnya sendiri terasa sangat relatable bagi penonton Barat. Ayah membalikkan logika konyol Max untuk melarang semua makanan kesukaannya, memaksa Max menyerah seketika dan akhirnya malah disuruh memandikan anjing.",
+    "risiko": "-",
+    "saran": "Perjelas apa maksud gonggongan Biscuit, misalnya dengan Max menuduh Biscuit membocorkan rahasia tentang es krim agar keterlibatan anjing lebih terasa berdampak.",
+    "lolos": true
+  }
+}

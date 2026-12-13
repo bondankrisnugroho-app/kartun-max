@@ -1,0 +1,133 @@
+{
+  "title": "Max Hacked Santa's Route",
+  "topic": "Max installs a GPS on Santa's sleigh so the family gets visited first, and Santa loves it.",
+  "premise": "a ridiculous invention or gadget plan",
+  "winner": "max",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Dad, I put a GPS on Santa.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "You tracked Santa?! We're doomed!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "fall"
+        },
+        {
+          "who": "max",
+          "text": "Relax. I fixed his route. We're stop number one.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Number one?! Brad's been first for years!",
+          "emotion": "shocked",
+          "pose": "point",
+          "action": "jump"
+        },
+        {
+          "who": "max",
+          "text": "Not anymore. Brad is now stop number nine thousand.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "ding",
+          "react": {
+            "dad": "happy"
+          },
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "dad",
+        "max",
+        "santa"
+      ],
+      "lines": [
+        {
+          "who": "santa",
+          "text": "Ho ho ho! Best route ever! Done by midnight!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "whoosh",
+          "action": "enter"
+        },
+        {
+          "who": "dad",
+          "text": "Santa, he tracked you like a package!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "zoom": true
+        },
+        {
+          "who": "santa",
+          "text": "Gary, I've never been this on time. I'm emotional.",
+          "emotion": "happy",
+          "pose": "shrug",
+          "react": {
+            "dad": "sad"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Santa loves it. Next year: the Tooth Fairy.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Put a GPS on Santa 🎅 #shorts #cartoon",
+    "description": "Max fixed Santa's route. Dad is panicking. Santa is thrilled. 🎄\n\nWho won this one, Max or Dad? 👇\n\n#cartoon #funny #christmas #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "christmas cartoon",
+      "santa",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 7,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Yah, aku pasang GPS di Sinterklas.\nDad: Kamu ngelacak Sinterklas?! Tamat riwayat kita!\nMax: Tenang. Rutenya udah kuberesin. Rumah kita jadi perhentian nomor satu.\nDad: Nomor satu?! Brad selalu nomor satu selama bertahun-tahun!\nMax: Nggak lagi. Brad sekarang jadi perhentian nomor sembilan ribu.\nSanta: Ho ho ho! Rute terbaik yang pernah ada! Jam dua belas malam sudah beres!\nDad: Sinterklas, dia ngelacak kamu kayak kurir paket logistik!\nSanta: Gary, seumur hidup aku belum pernah setepat waktu ini. Aku sampai terharu.\nMax: Tuh kan, dia suka. Target tahun depan: Peri Gigi.",
+    "kenapa_lucu": "Lelucon ini membalikkan trope klasik Natal secara brilian. Alih-alih Sinterklas marah karena dilacak layaknya kurir ekspedisi, ia justru menangis bahagia karena beban kerjanya yang luar biasa berat akhirnya diselesaikan oleh optimasi logistik Max.",
+    "risiko": "-",
+    "saran": "Punchline terakhir bisa diperkuat dengan reaksi spesifik Santa sebelum Max bicara, atau Max meminta komisi saham dari pabrik mainan Kutub Utara agar arogansi geniusnya makin tajam.",
+    "lolos": true
+  }
+}
