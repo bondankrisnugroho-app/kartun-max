@@ -217,5 +217,35 @@
     "premise": "a ridiculous invention or gadget plan",
     "winner_role": "max",
     "season": true
+  },
+  {
+    "date": "20261214_100908",
+    "title": "Biscuit Walked Himself",
+    "topic": "Max claims Biscuit walked himself to skip dog-walking duty, but Dad 'translates' Biscuit's barks and sends Max out.",
+    "score": 35,
+    "cast": [
+      "biscuit",
+      "dad",
+      "max"
+    ],
+    "guest": "biscuit",
+    "premise": "Max tries to get out of something (chores, bedtime, vegetables...)",
+    "winner_role": "dad",
+    "season": false
+  },
+  {
+    "date": "20261214_101507",
+    "title": "Gary the Marathon Legend",
+    "topic": "Gary lies to Brad about being a marathon runner, the lie snowballs, and Linda signs him up for real.",
+    "score": 44,
+    "cast": [
+      "brad",
+      "dad",
+      "mom"
+    ],
+    "guest": null,
+    "premise": "a small lie that gets bigger and bigger",
+    "winner_role": "mom",
+    "season": false
   }
 ]

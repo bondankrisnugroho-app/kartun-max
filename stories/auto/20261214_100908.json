@@ -1,0 +1,123 @@
+{
+  "title": "Biscuit Walked Himself",
+  "premise": "Max tries to get out of something (chores, bedtime, vegetables...)",
+  "winner": "dad",
+  "topic": "Max claims Biscuit walked himself to skip dog-walking duty, but Dad 'translates' Biscuit's barks and sends Max out.",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        "max",
+        "biscuit",
+        "dad"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Biscuit already walked himself. Very independent dog.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Himself?! He can't even open doors!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "shake",
+          "react": {
+            "max": "neutral"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Technically, he walked laps around the couch. Cardio.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "angry",
+          "pose": "up",
+          "sfx": "bark",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Biscuit says couch laps don't count!",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "gasp",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Dad, you don't speak dog. Nobody does.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "bark",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Biscuit says you walk, I supervise. Recliner. Fluent!",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": "jump",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "biscuit": "happy"
+          }
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max vs. The Dog Walk: Dad Speaks 'Dog' 🐶 #shorts",
+    "description": "Max swears Biscuit walked himself. Dad suddenly speaks fluent dog. 😂\n\nWho really understood Biscuit, Dad or Max? 👇\n\n#cartoon #funny #animation #family #dog #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "dog humor",
+      "funny dog",
+      "shorts",
+      "funny shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 6,
+      "punchline": 6,
+      "twist": 6,
+      "clarity": 9,
+      "characters": 8
+    },
+    "total": 35,
+    "verdict": "TIDAK LAYAK",
+    "terjemahan": "Max: Biscuit sudah jalan-jalan sendiri. Anjing yang sangat mandiri.\nDad: Sendiri?! Buka pintu saja dia tidak bisa!\nMax: Secara teknis, dia lari keliling sofa. Kardio.\nBiscuit: Guk guk guk!\nDad: Kata Biscuit keliling sofa itu tidak dihitung!\nMax: Yah, Ayah tidak bisa bahasa anjing. Nggak ada yang bisa.\nBiscuit: Guk guk!\nDad: Kata Biscuit kamu yang jalan, Ayah yang awasi. Dari kursi malas. Tuh, lancar kan bahasanya!",
+    "kenapa_lucu": "Lelucon ini berakar pada dinamika klasik anak dan ayah yang sama-sama malas mengerjakan tugas rumah tangga. Humor bekerja saat Ayah berpura-pura menjadi penerjemah anjing semata-mata demi membuat Max yang harus lelah mengajak anjing jalan-jalan sementara ia bersantai di kursi.",
+    "risiko": "-",
+    "saran": "Buat punchline terakhir lebih tajam dan singkat, misalnya Biscuit menyerahkan tali kekang langsung ke Max setelah menggonggong agar visualnya menegaskan kekalahan Max.",
+    "lolos": true
+  }
+}

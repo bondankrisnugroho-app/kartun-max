@@ -1,0 +1,125 @@
+{
+  "title": "Gary the Marathon Legend",
+  "topic": "Gary lies to Brad about being a marathon runner, the lie snowballs, and Linda signs him up for real.",
+  "premise": "a small lie that gets bigger and bigger",
+  "winner": "mom",
+  "scenes": [
+    {
+      "bg": "backyard",
+      "cast": [
+        "dad",
+        "brad",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Of course I run marathons, Brad. Daily.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Run the city marathon with me Saturday!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "pop"
+        },
+        {
+          "who": "dad",
+          "text": "Can't. Already ran it. Twice. Backwards.",
+          "emotion": "smug",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, backwards?! Show me a lap right now!",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I'd love to, but my knee is famous.",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "tremble",
+          "zoom": true
+        },
+        {
+          "who": "mom",
+          "text": "Brad, Gary will run Saturday. He's thrilled.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": "enter",
+          "sfx": "whoosh",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Linda! I can't run twenty-six miles!",
+          "emotion": "shocked",
+          "pose": "up",
+          "action": "fall",
+          "sfx": "crash",
+          "react": {
+            "brad": "happy"
+          }
+        },
+        {
+          "who": "mom",
+          "text": "Oh, you'll be fine. Backwards, you can't see the distance.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "dad": "sad",
+            "brad": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Dad's Marathon Lie Goes Too Far 🏃 #shorts #cartoon",
+    "description": "Gary told Brad one tiny lie. Now he has to run 26 miles. Backwards. 😂\n\nShould Gary confess, or start stretching? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "dad jokes",
+      "neighbor"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 9,
+      "twist": 8,
+      "clarity": 10,
+      "characters": 9
+    },
+    "total": 44,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Tentu saja aku lari maraton, Brad. Setiap hari.\nBrad: Kawan! Ikuti maraton kota bersamaku hari Sabtu!\nDad: Nggak bisa. Aku sudah lari. Dua kali. Mundur.\nBrad: Kawan, mundur?! Tunjukkan satu putaran sekarang!\nDad: Aku sebenarnya mau, tapi lututku sudah terkenal.\nMom: Brad, Gary akan lari hari Sabtu. Dia sangat antusias.\nDad: Linda! Aku tidak bisa lari 26 mil!\nMom: Oh, kamu akan baik-baik saja. Kalau mundur, kamu tidak bisa melihat jaraknya.",
+    "kenapa_lucu": "Lelucon ini sangat disukai penonton Barat karena mengekspos sifat suami yang suka bohong besar demi gengsi, lalu diskakmat secara cerdas oleh istrinya. Pembalikan logika Mom di akhir bahwa 'lari mundur membuat tidak kelihatan jaraknya' adalah plesetan konyol yang sangat pas untuk sitkom keluarga.",
+    "risiko": "-",
+    "saran": "Tambahkan sedikit gerakan fisik saat Dad mulai panik agar transisinya lebih terlihat hidup secara visual.",
+    "lolos": true
+  }
+}
