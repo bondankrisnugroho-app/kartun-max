@@ -1,0 +1,129 @@
+{
+  "title": "Brad Invited the Whole Street",
+  "premise": "a misunderstanding that snowballs",
+  "winner": "brad",
+  "topic": "Max's offhand remark about Dad loving company makes Brad invite forty neighbors to Gary's backyard, and Brad ends up running the party while Gary gets stuck with the dishes.",
+  "scenes": [
+    {
+      "bg": "backyard",
+      "cast": [
+        "dad",
+        "max",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "brad",
+          "text": "Buddy! Thanks for inviting the whole street!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "enter",
+          "zoom": true
+        },
+        {
+          "who": "dad",
+          "text": "I invited WHO?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "I said you enjoy company. Brad heard 'party.'",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Forty neighbors! I'm bringing ribs, salmon, and three pies!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "ding",
+          "action": "jump"
+        },
+        {
+          "who": "dad",
+          "text": "I only have four hot dogs, Max!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "react": {
+            "max": "smug"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Then call it an exclusive event. Very classy.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "No worries, buddy! I brought my grill. You're on dishes!",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "pop",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Dishes?! In MY backyard?!",
+          "emotion": "shocked",
+          "pose": "facepalm",
+          "sfx": "slide_down",
+          "action": "fall",
+          "zoom": true
+        },
+        {
+          "who": "brad",
+          "text": "Don't worry, buddy! Forty guests means forty plates!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "dad": "sad",
+            "max": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Brad Invited the WHOLE Street 😂 #shorts #cartoon",
+    "description": "One little comment from Max, and Brad turns Gary's backyard into a forty-person party. 😂 Who really won this one, Brad or Max? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "neighbor humor"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 7,
+      "twist": 6,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 39,
+    "verdict": "LAYAK",
+    "terjemahan": "Brad: Sobat! Terima kasih sudah mengundang seluruh tetangga!\nDad: Aku mengundang SIAPA?!\nMax: Kataku Ayah suka ditemani. Brad mendengarnya 'pesta'.\nBrad: Empat puluh tetangga! Aku bawa iga, salmon, dan tiga pai!\nDad: Aku cuma punya empat hot dog, Max!\nMax: Kalau begitu sebut saja acara eksklusif. Sangat berkelas.\nBrad: Tenang, sobat! Aku bawa pemanggangku. Kamu bagian cuci piring!\nDad: Cuci piring?! Di halaman belakangku?!\nBrad: Tenang, sobat! Empat puluh tamu berarti empat puluh piring!",
+    "kenapa_lucu": "Premis komedi ini berpusat pada kepanikan sang ayah yang terjebak dalam kesalahpahaman konyol akibat ulah anaknya, dipadu dengan tetangga yang terlalu ramah dan merepotkan. Penonton Barat menyukai humor suburban yang relatable tentang interaksi tetangga yang canggung.",
+    "risiko": "-",
+    "saran": "Tambahkan reaksi ekspresif dari anjing Biscuit di akhir untuk memperkuat visual komedi.",
+    "lolos": true
+  }
+}

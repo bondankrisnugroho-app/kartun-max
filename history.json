@@ -247,5 +247,35 @@
     "premise": "a small lie that gets bigger and bigger",
     "winner_role": "mom",
     "season": false
+  },
+  {
+    "date": "20261215_100744",
+    "title": "Brad Invited the Whole Street",
+    "topic": "Max's offhand remark about Dad loving company makes Brad invite forty neighbors to Gary's backyard, and Brad ends up running the party while Gary gets stuck with the dishes.",
+    "score": 39,
+    "cast": [
+      "brad",
+      "dad",
+      "max"
+    ],
+    "guest": "brad",
+    "premise": "a misunderstanding that snowballs",
+    "winner_role": "guest",
+    "season": false
+  },
+  {
+    "date": "20261215_101303",
+    "title": "Max Sells Naughty List Removal",
+    "topic": "Max sells 'naughty list removal' to his classmates, but Ms. Pickett and Mom turn his scheme into a snow-shoveling job.",
+    "score": 41,
+    "cast": [
+      "max",
+      "mom",
+      "pickett"
+    ],
+    "guest": "pickett",
+    "premise": "a money or business scheme",
+    "winner_role": "mom",
+    "season": true
   }
 ]

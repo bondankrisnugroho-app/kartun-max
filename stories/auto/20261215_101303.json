@@ -1,0 +1,138 @@
+{
+  "title": "Max Sells Naughty List Removal",
+  "topic": "Max sells 'naughty list removal' to his classmates, but Ms. Pickett and Mom turn his scheme into a snow-shoveling job.",
+  "premise": "a money or business scheme",
+  "winner": "mom",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "max",
+        "pickett"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Ms. Pickett, you're off the naughty list.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "I was never on it, Maxwell.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Not anymore. Ten dollars. Thirty classmates already paid.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Thirty children think you control Santa's list?",
+          "emotion": "shocked",
+          "pose": "facepalm",
+          "react": {
+            "max": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "I prefer 'holiday logistics consultant.'",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "pop",
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "max",
+        "mom",
+        "pickett"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Ms. Pickett called me. I refunded everyone from your savings.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh",
+          "action": "enter",
+          "zoom": true,
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Mom, that's my entire savings!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "fall",
+          "sfx": "gasp"
+        },
+        {
+          "who": "pickett",
+          "text": "The shovels are by the door, Maxwell.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {
+            "max": "sad"
+          },
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Thirty driveways. It's snowing. Business is booming.",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Sold Naughty List Removal 🎅 #shorts #cartoon",
+    "description": "Max found a loophole in Santa's list. Mom and Ms. Pickett found a shovel. 🎄\n\nWho won this one, Max or Mom? 👇\n\n#cartoon #funny #christmas #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "christmas cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "santa",
+      "naughty list"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 7,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Ms. Pickett, you're off the naughty list.\nMs. Pickett: I was never on it, Maxwell.\nMax: Not anymore. Ten dollars. Thirty classmates already paid.\nMs. Pickett: Thirty children think you control Santa's list?\nMax: I prefer 'holiday logistics consultant.'\nMom: Ms. Pickett called me. I refunded everyone from your savings.\nMax: Mom, that's my entire savings!\nMs. Pickett: The shovels are by the door, Maxwell.\nMom: Thirty driveways. It's snowing. Business is booming.",
+    "kenapa_lucu": "Lelucon ini lucu karena Max yang biasanya licik dan manipulatif akhirnya kena batunya oleh kerja sama antara guru dan ibunya yang cerdas. Penonton Barat menyukai trope karma instan di mana anak pengusaha cilik harus kerja fisik untuk mengganti uangnya.",
+    "risiko": "-",
+    "saran": "Tambahkan ekspresi kaget yang lebih dramatis dari Max saat mendengar kata 'sekop' untuk memperkuat komedi visual.",
+    "lolos": true
+  }
+}
