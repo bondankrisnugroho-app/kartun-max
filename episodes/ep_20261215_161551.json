@@ -1,0 +1,1373 @@
+{
+  "title": "Max's Christmas Card Catastrophe",
+  "thumbnail_text": "CARD WAR!",
+  "topic": "The family tries to take one perfect Christmas card photo while Max turns it into a pay-per-retake photo studio and Dad tries to beat Brad's flawless neighborhood card.",
+  "scenes": [
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "dad",
+        "max",
+        "leo",
+        "brad",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "You shoved me into the snowman, Brad! That center spot is MINE!",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "crash",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! The center is where the best jawline goes!",
+          "emotion": "happy",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "I blinked eleven times on purpose! Is that too many?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Every blink costs extra, Leo! That's eleven separate fees!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Your elbow is in my face, Brad! Take it back!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {
+            "brad": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Hold that smile!",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "ding",
+          "zoom": true,
+          "react": {
+            "dad": "happy",
+            "brad": "happy",
+            "leo": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I will bury you in this snowman, Brad.",
+          "emotion": "angry",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Love the energy, buddy. Great teamwork.",
+          "emotion": "happy",
+          "pose": "idle",
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "zoom": true,
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Okay... let me explain how we got here.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "mom",
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "One week earlier. Brad's Christmas card just arrived. Gary, listen to this.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "\"Merry Christmas from Brad's family! This year, we formed a synchronized human pyramid.\"",
+          "emotion": "neutral",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "A pyramid. In matching outfits. On a Tuesday.",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "action": "fall",
+          "sfx": "slide_down",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "His grandmother is at the very top. She's waving.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "She's seventy-eight, Linda! That's not fair! She's practically a circus!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Gary, I just want one normal photo. Everyone looks at the camera.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Normal? Linda, I'm making a card so epic, Brad will weep into his perfect hedges!",
+          "emotion": "angry",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "boing",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Wonderful. Start by getting out of the recliner.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Let's not rush into things.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Max Portraits LLC is now open for business.",
+          "emotion": "smug",
+          "pose": "up",
+          "action": "enter",
+          "zoom": true,
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "I heard that, Max.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically, I said it to the hallway.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Whatever that is, I'm already nervous.",
+          "emotion": "neutral",
+          "pose": "facepalm",
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "bedroom",
+      "cast": [
+        "max",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Welcome to headquarters, Leo. Today we review the Max Portraits business plan.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Is this the part with cookies?",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Soon. The first photo is free. Blinks, sneezes, and emotional expressions cost extra.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "What's an emotional expression?",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Any face that isn't a smile.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "So... my face?",
+          "emotion": "sad",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Mostly, yes. Now, Leo, you're hired as Head of Lighting.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Wow! I'm holding the lamp. Should I do anything else?",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Stay perfectly still. Payment is in cookies.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "I'm so still, I forgot to breathe.",
+          "emotion": "shocked",
+          "pose": "idle",
+          "action": "tremble",
+          "sfx": "gasp",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Please sign this contract. Fourteen pages. Initial each corner.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "whoosh",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "I signed with my whole name, even the middle part!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "pop",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Excellent. You've agreed to work for cookies until the year 2060.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Is that before lunch?",
+          "emotion": "happy",
+          "pose": "shrug",
+          "sfx": "rimshot",
+          "action": "exit",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "dad",
+        "max",
+        "leo",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Session one, in the front of the snowman. Dad wants a heroic pose. The meter is running.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I want to look like a general conquering a snowman. Foot on its chest.",
+          "emotion": "happy",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "The snowman is a prop. Prop fee: two cookies.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "It's snow! It fell from the sky! Nobody owns it!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "It fell on my property. Technically, I'm the sky's landlord.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Max, a bird just landed on my head. Is that extra lighting?",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Birds are uninsured. Leo, don't move. Dad, strike your pose.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Behold! Gary the Conqueror! Fear my mighty... snow-stomping boots!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "pop",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically, you blinked. Retake fee, three cookies.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I squinted heroically! Generals squint! It's in the job description!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Squinting is an emotional expression. Four cookies. Hold that smile!",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {
+            "dad": "happy",
+            "leo": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I was in the middle of a complaint, you tiny bandit.",
+          "emotion": "happy",
+          "pose": "idle",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "leo",
+          "text": "Max, my face is stuck smiling. Does that cost extra?",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Only if you enjoy it. Wonderful grins, everyone. Very authentic.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof!",
+          "emotion": "neutral",
+          "pose": "idle",
+          "action": "exit",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Biscuit just left the frame. Unauthorized dog movement. Fifty cookies.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Fifty?! He's a dog! He's burying something!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Probably your car keys, Mr. Gary. He buried them yesterday.",
+          "emotion": "happy",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "That explains yesterday!",
+          "emotion": "shocked",
+          "pose": "facepalm",
+          "zoom": true,
+          "sfx": "rimshot",
+          "action": "fall",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "supermarket",
+      "cast": [
+        "dad",
+        "brad",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Supermarket. I'm buying every Christmas prop on earth to crush Brad's card.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Leo, hold the antlers. Twelve pairs. One for me, eleven for... emphasis.",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "I'm wearing four pairs. I feel very fast now.",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Great antlers! I've got matching custom sweaters for my whole family!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "enter",
+          "sfx": "whoosh",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Brad. What a coincidence. I'm also, uh, buying sweaters. Eventually.",
+          "emotion": "angry",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! We're doing a live pyramid AND a sunrise.",
+          "emotion": "happy",
+          "pose": "up",
+          "zoom": true,
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "A sunrise? You can't schedule the sun, Brad!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "I booked it for seven fifteen. It said yes.",
+          "emotion": "happy",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Of course it did. The sun probably loves you.",
+          "emotion": "angry",
+          "pose": "facepalm",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Mr. Brad, Max sold you the Platinum Package too. Same as Mr. Gary's.",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Yours just has a lower sparkle. I wasn't supposed to say that.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "sfx": "gasp",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Max is double-booking the whole neighborhood! That little weasel!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Oh, he gave me a discount! Because I'm so photogenic.",
+          "emotion": "happy",
+          "pose": "wave",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I'm going to lie down in the freezer aisle now.",
+          "emotion": "sad",
+          "pose": "idle",
+          "action": "fall",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "xmas_kitchen",
+      "cast": [
+        "mom",
+        "max",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Kitchen. Max just handed me an invoice for our \"complimentary\" family photo.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Itemized, ma'am. Blink fees, snowman usage, and unauthorized dog movement.",
+          "emotion": "smug",
+          "pose": "up",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "Eight hundred and twelve cookies. That's quite a lot for a free photo.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "The first photo was free. Technically, we have not taken it yet.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Mmm. I'll read the contract. Every line. Slowly.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "It's fourteen pages, Mrs. Linda. I signed it with my middle name.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Page nine says photos remain stored on Max's private camera. Interesting.",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Standard storage procedure. Nothing to see there.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {
+            "leo": "sad"
+          },
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Oh, he deletes all the good photos so people pay for retakes!",
+          "emotion": "happy",
+          "pose": "wave",
+          "sfx": "gasp",
+          "zoom": true,
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Leo. We talked about the employee handbook.",
+          "emotion": "angry",
+          "pose": "facepalm",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "I haven't read it. It's got too many corners.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Max, is that true? You delete the good ones?",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically, that is called quality control.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Wonderful. Please, continue with the unlimited retakes. I'm paying for all of them.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "sfx": "rimshot",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "She's agreeing. Why is she agreeing? That's never good.",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "tremble",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "dad",
+        "brad",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Session two. Both families, same time slot. It saves me on lighting.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Brad is standing in my spot. The center spot. My spot.",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! I'm just warming it up for you!",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Stop being so nice! I can't hit someone who's nice!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Hold that smile!",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "ding",
+          "react": {
+            "dad": "happy",
+            "brad": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Your teeth are too white. It's distracting everybody.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Thanks, buddy! Your forehead is very shiny. It helps with lighting!",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "I'm moving that smile to the center. With my elbow.",
+          "emotion": "happy",
+          "pose": "idle",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Marvelous. Frozen grins and whispered insults. That's the family spirit.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Enough! Brad, get away from my snowman!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "jump",
+          "sfx": "whoosh",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, careful! It's very fragile!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Aaaaah!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "crash",
+          "action": "fall",
+          "zoom": true,
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy... I can't feel my sunrise.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "The camera timer's still clicking. Technically, this is the best take.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "rimshot",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "idle",
+          "zoom": true,
+          "react": {},
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "mom",
+        "dad",
+        "brad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Gary and Brad are in my living room demanding refunds. Merry Christmas to me.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Max! My photos look like a general getting buried alive!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, mine all look like a snow avalanche! It's a bold look!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "Stop smiling, Brad! We're supposed to be furious at the same time!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Sorry, Buddy! I'm just so grateful for the learning experience!",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Gentlemen, section nine. No refunds for blinking, fighting, or collapsing snowmen.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Collapsing snowmen? Who plans for a collapsing snowman?",
+          "emotion": "shocked",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "A responsible company. Subsection C also covers screaming. Your scream was extremely loud.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "That was a manly scream!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {
+            "brad": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Manly screaming is billed at double.",
+          "emotion": "smug",
+          "pose": "idle",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Interesting. Page four says whoever pays for retakes owns every single photo.",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Page four? Nobody reads page four!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "I read all fourteen. And I paid for every retake, sweetheart.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically... I'd like a moment to reread my own contract.",
+          "emotion": "shocked",
+          "pose": "shrug",
+          "action": "fall",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "So Linda owns every photo of me? Even the snow avalanche ones?",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Especially those, Gary.",
+          "emotion": "smug",
+          "pose": "wave",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {},
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "santa",
+        "mom",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Santa's here to pick the card for his wall of favorites. Look sharp.",
+          "emotion": "happy",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Ho ho ho! Thousands of cards every year, and they all look identical!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "max",
+          "text": "Sir, my premium package includes custom lighting, and a very reasonable...",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Let me guess. A fee for blinking? An elf invoiced me once.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Allow me. I legally own every retake, and this one is my favorite.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Ho ho... is that the whole neighborhood lying behind a flattened snowman?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "That's a rejected take. The lighting is a disaster.",
+          "emotion": "shocked",
+          "pose": "facepalm",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "And the dog in the middle, staring perfectly into the lens!",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {
+            "biscuit": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof!",
+          "emotion": "smug",
+          "pose": "up",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Ho ho ho! It's the first honest card in forty years!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "boing",
+          "react": {}
+        },
+        {
+          "who": "santa",
+          "text": "Biscuit is easily the best-behaved one in this picture.",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically, I'm the photographer. Do I at least get a credit?",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Max, you're on my list. I'm still deciding which one. Ho ho ho!",
+          "emotion": "smug",
+          "pose": "wave",
+          "action": "exit",
+          "sfx": "rimshot",
+          "react": {}
+        }
+      ]
+    },
+    {
+      "bg": "xmas_kitchen",
+      "cast": [
+        "mom",
+        "max",
+        "dad",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Back in the kitchen, where I finally present an invoice of my own.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Studio rental of my living room. Retroactive, with interest, payable in cookies.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "ding",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "That's... Technically... Give me a second. I have no comeback. This is new.",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "tremble",
+          "react": {}
+        },
+        {
+          "who": "dad",
+          "text": "I lost to a dog, Linda. A dog!",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "action": "enter",
+          "react": {}
+        },
+        {
+          "who": "mom",
+          "text": "He didn't blink once, Gary. Not once.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "One last item. I'm taking a final photo. Everyone, hold that smile!",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "pop",
+          "react": {
+            "mom": "happy",
+            "dad": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Why am I smiling? I'm still angry!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Because Max said so, dear. Please relax your face.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Nobody relax. This final take is free of charge.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Max, do you hear crunching? It sounds like a whole cookie plate.",
+          "emotion": "shocked",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Linda, I can't turn my head. I'm too committed to this smile.",
+          "emotion": "shocked",
+          "pose": "idle",
+          "action": "shake",
+          "react": {}
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof.",
+          "emotion": "smug",
+          "pose": "idle",
+          "react": {},
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically... the dog just collected the biggest payment in company history.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {},
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Ruins the Family Christmas Card Photo 📸 | MAX ATTACKS!",
+    "description": "Max opens a pay-per-retake photo studio just in time for the family Christmas card, and Dad and Brad turn it into a full-on card war!\nThe snowman never stood a chance, and Biscuit stays suspiciously calm in every shot.\nSanta judges the cards and Mom reads the fine print.\n#MaxAttacks #Christmas #FamilySitcom #AnimatedComedy #ChristmasCard",
+    "tags": [
+      "Max Attacks",
+      "Christmas cartoon",
+      "family sitcom",
+      "animated sitcom",
+      "Christmas card",
+      "family photo",
+      "funny Christmas",
+      "Santa Claus",
+      "holiday comedy",
+      "cartoon for teens",
+      "clean comedy",
+      "dad vs neighbor",
+      "funny dog",
+      "Christmas episode",
+      "animated comedy"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 3,
+      "story": 8,
+      "jokes": 8,
+      "ending": 8,
+      "clarity": 9
+    },
+    "total": 36,
+    "ringkasan": "Cerita dimulai dengan konflik rebutan tempat di depan manusia salju antara Gary dan Brad sebelum Max menjelaskan situasi bisnis fotografinya. Max mendirikan perusahaan potret palsu untuk memeras tetangga dengan berbagai denda aneh termasuk kedipan mata dan gerakan anjing. Persaingan kartu Natal Gary dan Brad semakin memanas ketika Max mencoba menipu kedua keluarga sekaligus di supermarket. Menjelang akhir, Linda membaca kontrak dengan teliti dan memegang kendali penuh atas semua foto kekacauan tersebut. Akhirnya, Suster Santa memilih foto kekacauan anjing mereka sebagai yang terbaik, sementara Max harus menelan pil pahit karena kecurangan bisnisnya sendiri.",
+    "kenapa_lucu": "Penonton Barat pasti tertawa karena sindiran tajam terhadap budaya bisnis mikro yang berlebihan dan tipuan kontrak bertuliskan huruf kecil yang sering terjadi di kehidupan nyata. Interaksi hiper-sopan antara Gary dan saingannya Brad dengan panggilan 'Buddy!' yang sarkastis sangat menghibur dan khas sitkom animasi modern.",
+    "risiko": "-",
+    "saran": "Perbaiki bagian awal (hook) agar langsung dimulai dengan dialog yang memicu konflik besar secara verbal tanpa terlalu banyak karakter yang berbicara sekaligus di detik-detik pertama.",
+    "lolos": true,
+    "kata": 1308
+  }
+}
