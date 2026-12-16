@@ -277,5 +277,35 @@
     "premise": "a money or business scheme",
     "winner_role": "mom",
     "season": true
+  },
+  {
+    "date": "20261216_095816",
+    "title": "Max Blacked Out Christmas",
+    "topic": "Leo plugs in every Christmas light on Max's orders and blacks out the street, but Max turns Dad's jealousy of Brad into his escape.",
+    "score": 41,
+    "cast": [
+      "dad",
+      "leo",
+      "max"
+    ],
+    "guest": "leo",
+    "premise": "a holiday or seasonal disaster",
+    "winner_role": "max",
+    "season": true
+  },
+  {
+    "date": "20261216_100549",
+    "title": "Max's Cookie Prank Crunches Back",
+    "topic": "Max swaps Santa's cookies for dog biscuits to prank Dad, but Biscuit tips off Mom and Max has to eat them.",
+    "score": 42,
+    "cast": [
+      "biscuit",
+      "max",
+      "mom"
+    ],
+    "guest": "biscuit",
+    "premise": "a prank that backfires",
+    "winner_role": "mom",
+    "season": true
   }
 ]

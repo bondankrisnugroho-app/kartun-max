@@ -1,0 +1,125 @@
+{
+  "title": "Max's Cookie Prank Crunches Back",
+  "topic": "Max swaps Santa's cookies for dog biscuits to prank Dad, but Biscuit tips off Mom and Max has to eat them.",
+  "premise": "a prank that backfires",
+  "winner": "mom",
+  "scenes": [
+    {
+      "bg": "xmas_kitchen",
+      "cast": [
+        "max",
+        "biscuit",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Biscuit, Dad will eat these dog biscuits tonight.",
+          "emotion": "smug",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "bark",
+          "action": "tremble"
+        },
+        {
+          "who": "max",
+          "text": "Relax. I frosted them. Dad never checks anything.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "He'll crunch, gag, and learn honesty.",
+          "emotion": "happy",
+          "pose": "up",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Sweetheart, I found your cookie plate. Gary's on a diet.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh",
+          "action": "enter",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "mom",
+          "text": "Santa's busy tonight. They're your bedtime snack.",
+          "emotion": "happy",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Mom, those are dog biscuits!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "jump"
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "bark",
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Biscuit told me. Technically, they're cookies. Eat up.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "biscuit": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max's Christmas Cookie Prank Backfires 🍪 #shorts",
+    "description": "Max swapped Santa's cookies for dog biscuits. Biscuit talked. Mom listened. 🎄\n\nWho wins this Christmas, Max or Mom? 👇\n\n#cartoon #funny #christmas #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "christmas cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "santa cookies"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Biscuit, Ayah akan makan biskuit anjing ini malam ini.\nBiscuit: Guk guk guk!\nMax: Tenang. Aku sudah melapisinya dengan gula. Ayah tidak pernah mengecek apa pun.\nMax: Dia akan mengunyah, tersedak, dan belajar arti kejujuran.\nMom: Sayang, Ibu menemukan piring kue milikmu. Gary sedang diet.\nMom: Suster sibuk malam ini. Itu camilan tidurmu.\nMax: Ibu, itu biskuit anjing!\nBiscuit: Guk guk!\nMom: Biscuit memberitahuku. Secara teknis, itu kue. Habiskan.",
+    "kenapa_lucu": "Episode ini lucu karena menggunakan trope klasik animasi keluarga di mana karakter yang cerdas (Max) dikalahkan oleh karakter yang lebih superior (Mom), sementara anjing keluarga terbukti menjadi dalang yang sebenarnya. Penonton Barat menyukai humor subversif dan dinamika keluarga yang sarkastik.",
+    "risiko": "Menyajikan makanan hewan peliharaan kepada manusia, meskipun dalam konteks kartun, mungkin memicu kekhawatiran terkait standar konten anak-anak, tetapi umumnya aman untuk animasi komedi.",
+    "saran": "Tambahkan ekspresi wajah Biscuit yang menyeringai licik di akhir untuk memperjelas bahwa dia adalah dalang sebenarnya.",
+    "lolos": true
+  }
+}

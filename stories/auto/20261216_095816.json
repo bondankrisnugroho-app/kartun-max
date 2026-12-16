@@ -1,0 +1,128 @@
+{
+  "title": "Max Blacked Out Christmas",
+  "premise": "a holiday or seasonal disaster",
+  "winner": "max",
+  "topic": "Leo plugs in every Christmas light on Max's orders and blacks out the street, but Max turns Dad's jealousy of Brad into his escape.",
+  "scenes": [
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "dad",
+        "leo",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Why is the whole street dark?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "shake",
+          "zoom": true
+        },
+        {
+          "who": "leo",
+          "text": "I plugged in everything, like Max said!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump"
+        },
+        {
+          "who": "max",
+          "text": "Dad, I upgraded your lights. Santa needs a runway.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "You blew out the entire neighborhood!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "tremble",
+          "react": {
+            "max": "neutral"
+          }
+        },
+        {
+          "who": "leo",
+          "text": "Max said Brad's house would go dark too!",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {
+            "max": "shocked",
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Wait. Brad's lights are out too?",
+          "emotion": "shocked",
+          "pose": "idle",
+          "sfx": "ding",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Ours run on batteries. Santa sees only us.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {
+            "dad": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Brad is sitting in the dark! Best Christmas ever!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "boing"
+        },
+        {
+          "who": "max",
+          "text": "Merry Christmas, Dad. Tell Mom this was your idea.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Blacked Out the Whole Street 🎄 #shorts #cartoon",
+    "description": "Leo plugged in every light. Brad is in the dark. Dad is thrilled. 🎄\n\nWho really won Christmas, Max or Dad? 👇\n\n#cartoon #funny #christmas #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "christmas cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "christmas lights"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 7,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Why is the whole street dark?!\nLeo: I plugged in everything, like Max said!\nMax: Dad, I upgraded your lights. Santa needs a runway.\nDad: You blew out the entire neighborhood!\nLeo: Max said Brad's house would go dark too!\nDad: Wait. Brad's house is out too?\nMax: Ours run on batteries. Santa sees only us.\nDad: Brad is sitting in the dark! Best Christmas ever!\nMax: Merry Christmas, Dad. Tell Mom this was your idea.",
+    "kenapa_lucu": "Episode ini memanfaatkan dinamika permusuhan suburban yang klasik dan kekanak-kanakan di mana seorang ayah sangat senang ketika tetangganya yang sempurna menderita kesusahan kecil. Twist bahwa Max memanipulasi situasi agar ayahnya yang disalahkan di akhir sangat pas dengan karakternya yang manipulatif.",
+    "risiko": "-",
+    "saran": "Tambahkan visual singkat tetangga sebelah (Brad) yang kebingungan di kegelapan untuk memperkuat punchline.",
+    "lolos": true
+  }
+}
