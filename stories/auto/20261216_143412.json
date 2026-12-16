@@ -1,0 +1,130 @@
+{
+  "title": "Biscuit Did Max's Homework",
+  "topic": "Max asks Santa to sign a fake excuse note for his homework, but Biscuit has already turned in the homework and used Max's own 'technically' logic.",
+  "premise": "school trouble or homework excuse",
+  "winner": "biscuit",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "max",
+        "santa",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Santa, I need you to sign my alibi.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "This says you helped wrap presents. You didn't.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {
+            "max": "neutral"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically, I helped. I didn't touch one present.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Ha! Technically correct. Hand me the pen.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "bark",
+          "action": "jump",
+          "react": {
+            "santa": "shocked",
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "santa",
+          "text": "Biscuit says Ms. Pickett already has your homework.",
+          "emotion": "shocked",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Impossible! I never even wrote it!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "fall"
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "bark",
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Technically, he helped. Ms. Pickett gave him an A.",
+          "emotion": "happy",
+          "pose": "shrug",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "biscuit": "smug"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max's Dog Did His Homework 😂 #shorts #cartoon",
+    "description": "Max asked Santa for a fake excuse note. Biscuit had a better plan. 😂\n\nWho won this one, Max or Biscuit? 👇\n\n#cartoon #funny #animation #christmas #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "christmas cartoon",
+      "santa"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 7,
+      "twist": 7,
+      "clarity": 7,
+      "characters": 8
+    },
+    "total": 37,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Sinterklas, aku butuh kamu menandatangani alibiku.\nSanta: Ini tertulis kamu membantu membungkus kado. Padahal tidak.\nMax: Secara teknis, aku membantu. Aku sama sekali tidak menyentuh kado-kado itu.\nSanta: Ha! Secara teknis benar. Berikan penanya.\nBiscuit: Guk guk guk!\nSanta: Kata Biscuit, Bu Pickett sudah menerima PR-mu.\nMax: Mustahil! Aku bahkan belum menulisnya!\nBiscuit: Guk guk!\nSanta: Secara teknis, dia yang bantu. Bu Pickett memberinya nilai A.",
+    "kenapa_lucu": "Lelucon ini berhasil karena logika licik 'secara teknis' milik Max justru senjata makan tuan berkat Biscuit. Penonton Barat menyukai trope anjing peliharaan yang diam-diam jenius akademik, ditambah keabsurdan Santa yang bertindak santai sebagai penerjemah anjing.",
+    "risiko": "-",
+    "saran": "Jelaskan sedikit di kalimat pembuka bahwa alibi tersebut ditujukan untuk Bu Pickett agar peralihan topik dari kado Natal ke PR sekolah terasa lebih mulus.",
+    "lolos": true
+  }
+}

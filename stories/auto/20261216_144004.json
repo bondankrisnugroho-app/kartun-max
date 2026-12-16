@@ -1,0 +1,133 @@
+{
+  "title": "Santa Canceled Dad's Christmas",
+  "topic": "Leo tells the whole street that Dad is off Santa's nice list, and the neighbors' pity gifts make Dad the winner.",
+  "premise": "a misunderstanding that snowballs",
+  "winner": "dad",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "leo",
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "leo",
+          "text": "Mr. Gary, Santa canceled your Christmas!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "WHAT?! Max, what did you do?!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "react": {
+            "max": "smug"
+          }
+        },
+        {
+          "who": "max",
+          "text": "I said your nice list is under review.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Right! So I told the whole street.",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {
+            "max": "neutral"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "The WHOLE street?! I'm ruined!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "crash",
+          "action": "fall"
+        }
+      ]
+    },
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "leo",
+        "dad",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "leo",
+          "text": "Mr. Gary! Neighbors left pies, casseroles, and a sled!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "ding",
+          "action": "jump"
+        },
+        {
+          "who": "max",
+          "text": "They pity you, Dad. That's not a victory.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {
+            "dad": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Ten minutes canceled, eleven pies. Cancel me yearly, Santa!",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "leo": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Santa Canceled Dad's Christmas 🎄😂 #shorts #cartoon",
+    "description": "Leo spread the news. The neighbors brought pies. Dad has never been happier. 🥧\n\nWho really won here, Dad or Max? 👇\n\n#cartoon #funny #animation #christmas #familycomedy #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "christmas cartoon",
+      "santa",
+      "funny shorts",
+      "shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 5,
+      "punchline": 8,
+      "twist": 7,
+      "clarity": 8,
+      "characters": 7
+    },
+    "total": 35,
+    "verdict": "TIDAK LAYAK",
+    "terjemahan": "Leo: Pak Gary, Sinterklas membatalkan Natal Anda!\nDad: APA?! Max, apa yang kamu lakukan?!\nMax: Aku bilang daftar anak baiknya sedang ditinjau ulang.\nLeo: Benar! Jadi aku beri tahu seluruh jalan.\nDad: Seluruh JALAN?! Aku hancur!\nLeo: Pak Gary! Para tetangga meninggalkan pai, kaserol, dan kereta luncur!\nMax: Mereka mengasihanimu, Dad. Itu bukan sebuah kemenangan.\nDad: Sepuluh menit batal, sebelas pai. Batalkan aku tiap tahun, Sinterklas!",
+    "kenapa_lucu": "Premisnya lucu karena Dad langsung menganggap kepanikan Natal sebagai kesempatan untuk mendapatkan makanan gratis dari tetangga yang simpatik. Penonton Barat menyukai humor sinis tentang manipulasi sosial demi kemalasan.",
+    "risiko": "-",
+    "saran": "Percepat dialog pertama agar langsung to the point di detik kedua demi menaikkan skor hook.",
+    "lolos": true
+  }
+}

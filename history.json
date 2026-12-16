@@ -307,5 +307,35 @@
     "premise": "a prank that backfires",
     "winner_role": "mom",
     "season": true
+  },
+  {
+    "date": "20261216_143412",
+    "title": "Biscuit Did Max's Homework",
+    "topic": "Max asks Santa to sign a fake excuse note for his homework, but Biscuit has already turned in the homework and used Max's own 'technically' logic.",
+    "score": 37,
+    "cast": [
+      "biscuit",
+      "max",
+      "santa"
+    ],
+    "guest": "santa",
+    "premise": "school trouble or homework excuse",
+    "winner_role": "biscuit",
+    "season": true
+  },
+  {
+    "date": "20261216_144004",
+    "title": "Santa Canceled Dad's Christmas",
+    "topic": "Leo tells the whole street that Dad is off Santa's nice list, and the neighbors' pity gifts make Dad the winner.",
+    "score": 35,
+    "cast": [
+      "dad",
+      "leo",
+      "max"
+    ],
+    "guest": "leo",
+    "premise": "a misunderstanding that snowballs",
+    "winner_role": "dad",
+    "season": true
   }
 ]
