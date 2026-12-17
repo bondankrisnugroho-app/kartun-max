@@ -337,5 +337,36 @@
     "premise": "a misunderstanding that snowballs",
     "winner_role": "dad",
     "season": true
+  },
+  {
+    "date": "20261217_023803",
+    "title": "Max's Homework Machine",
+    "topic": "Max claims a homework machine wrote his essay, but Ms. Pickett discovers Biscuit is the 'machine' and has formed a union.",
+    "score": 41,
+    "cast": [
+      "biscuit",
+      "max",
+      "pickett"
+    ],
+    "guest": "pickett",
+    "premise": "a ridiculous invention or gadget plan",
+    "winner_role": "biscuit",
+    "season": true
+  },
+  {
+    "date": "20261217_024422",
+    "title": "Snowman Showdown: Dog Judge",
+    "topic": "Dad and Brad compete in a snowman contest, and Max picks Biscuit as the judge. Biscuit rakes in bribes from both and declares himself the winner.",
+    "score": 41,
+    "cast": [
+      "biscuit",
+      "brad",
+      "dad",
+      "max"
+    ],
+    "guest": "brad",
+    "premise": "a bet or competition (e.g. Dad vs Brad, Max vs Leo)",
+    "winner_role": "biscuit",
+    "season": true
   }
 ]

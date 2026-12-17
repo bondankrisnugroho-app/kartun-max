@@ -1,0 +1,141 @@
+{
+  "title": "Snowman Showdown: Dog Judge",
+  "topic": "Dad and Brad compete in a snowman contest, and Max picks Biscuit as the judge. Biscuit rakes in bribes from both and declares himself the winner.",
+  "premise": "a bet or competition",
+  "winner": "biscuit",
+  "scenes": [
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "dad",
+        "max",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Brad, my snowman is clearly taller!",
+          "emotion": "angry",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Mine has a scarf AND abs.",
+          "emotion": "happy",
+          "pose": "hips",
+          "react": {
+            "dad": "angry"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Gentlemen, Biscuit will judge. He's totally impartial.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Biscuit loves me! I'll get the bacon!",
+          "emotion": "shocked",
+          "pose": "up",
+          "action": "exit",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, I'll grab the salmon.",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "exit"
+        }
+      ]
+    },
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "brad",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "bark",
+          "action": "jump"
+        },
+        {
+          "who": "max",
+          "text": "He says both snowmen are average.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Average?! I used a level!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "shake",
+          "sfx": "gasp"
+        },
+        {
+          "who": "max",
+          "text": "The winner is Biscuit. Bacon, salmon, zero snow work.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {
+            "brad": "sad"
+          },
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Dad vs Brad: The Dog Judges Snowmen 🐶⛄ #shorts",
+    "description": "Gary and Brad fight over the best snowman. Biscuit takes the bribes. 😂\n\nWho deserves the win, Biscuit or the snowmen? 👇\n\n#cartoon #funny #animation #christmas #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "christmas",
+      "snowman",
+      "shorts",
+      "funny shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 7,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Brad, my snowman is clearly taller!\nBrad: Buddy! Mine has a scarf AND abs.\nMax: Gentlemen, Biscuit will judge. He's totally impartial.\nDad: Biscuit loves me! I'll get the bacon!\nBrad: Buddy, I'll grab the salmon.\nBiscuit: Woof woof!\nMax: He says both snowmen are average.\nBrad: Buddy! Average?! I used a level!\nMax: The winner is Biscuit. Bacon, salmon, zero snow work.\nBiscuit: Woof woof woof!",
+    "kenapa_lucu": "Lelucon ini lucu karena memanfaatkan trope klasik tetangga yang kompetitif dalam membuat manusia salju, lalu dibajak oleh Max dan anjingnya yang pemalas tapi cerdik. Penonton barat menyukai dinamika di mana hewan peliharaan berhasil memanipulasi manusia untuk mendapatkan makanan gratis tanpa usaha.",
+    "risiko": "-",
+    "saran": "Tambahkan visual singkat reaksi Biscuit mengecap lidahnya saat mendiskusikan bacon dan salmon agar punchline-nya lebih nendang.",
+    "lolos": true
+  }
+}

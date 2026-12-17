@@ -1,0 +1,126 @@
+{
+  "title": "Max's Homework Machine",
+  "topic": "Max claims a homework machine wrote his essay, but Ms. Pickett discovers Biscuit is the 'machine' and has formed a union.",
+  "premise": "a ridiculous invention or gadget plan",
+  "winner": "biscuit",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "max",
+        "pickett",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "My homework machine wrote this. Not me.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Remarkable. Where is this machine, Max?",
+          "emotion": "neutral",
+          "pose": "hips",
+          "action": "enter"
+        },
+        {
+          "who": "max",
+          "text": "Offsite. Delicate. Powered by Christmas spirit.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Biscuit, did you write this essay?",
+          "emotion": "neutral",
+          "pose": "point",
+          "react": {
+            "biscuit": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "bark",
+          "action": "jump",
+          "zoom": true
+        },
+        {
+          "who": "pickett",
+          "text": "He says he's the machine. Paid in cookies.",
+          "emotion": "neutral",
+          "pose": "facepalm",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Objection! Biscuit is technically a very advanced appliance.",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "shake"
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "bark",
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Biscuit has formed a union. No cookies, no essays, Max.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max's Homework Machine Has a Secret 🎄 #shorts #cartoon",
+    "description": "Max swears a machine did his homework. Ms. Pickett knows better. 🎄\n\nWho deserves the cookies, Max or Biscuit? 👇\n\n#cartoon #funny #animation #christmas #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "christmas cartoon",
+      "smart dog"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Mesin PR-ku yang menulis ini. Bukan aku.\nMs. Pickett: Luar biasa. Di mana mesin ini, Max?\nMax: Di luar lokasi. Sensitif. Ditenagai oleh semangat Natal.\nMs. Pickett: Biscuit, apakah kamu yang menulis esai ini?\nBiscuit: Guk guk!\nMs. Pickett: Katanya dia mesinnya. Dibayar dengan kue.\nMax: Keberatan! Biscuit secara teknis adalah alat yang sangat canggih.\nBiscuit: Guk guk guk!\nMs. Pickett: Biscuit telah membentuk serikat pekerja. Tidak ada kue, tidak ada esai, Max.",
+    "kenapa_lucu": "Premis aneh tentang anjing yang dianggap sebagai mesin canggih langsung menarik perhatian penonton di detik pertama. Lelucon tentang anjing membentuk serikat pekerja (labor union) sangat disukai penonton barat karena memadukan absurditas hewan peliharaan dengan birokrasi dunia kerja modern yang kaku.",
+    "risiko": "-",
+    "saran": "Tambahkan visual singkat saat Max menunjuk ke arah Biscuit seolah-olah sedang memamerkan produk teknologi mahal untuk memperkuat kesan satir.",
+    "lolos": true
+  }
+}
