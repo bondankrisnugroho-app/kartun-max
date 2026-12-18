@@ -1,0 +1,128 @@
+{
+  "title": "Max Protects The Crickets",
+  "topic": "Max claims crickets live in the lawn to skip mowing, but Dad uses the excuse to make Max guard them overnight.",
+  "premise": "Max tries to get out of something (chores, bedtime, vegetables...)",
+  "winner": "dad",
+  "scenes": [
+    {
+      "bg": "backyard",
+      "cast": [
+        "max",
+        "dad",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "I can't mow. Crickets live here now.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Crickets?! That's your worst excuse yet!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "They have squatter's rights. Technically, it's their lawn.",
+          "emotion": "smug",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Is that a wild meadow? So brave!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "enter",
+          "sfx": "whoosh",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Uh... yes! Brad, it's a nature thing.",
+          "emotion": "shocked",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "See? Dad agrees. No mowing.",
+          "emotion": "smug",
+          "pose": "idle",
+          "action": "jump",
+          "sfx": "ding"
+        },
+        {
+          "who": "dad",
+          "text": "Absolutely. Someone must guard them overnight. Sleeping bag's ready.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Dad, mowing sounds really nice now.",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "action": "tremble",
+          "sfx": "slide_down"
+        },
+        {
+          "who": "dad",
+          "text": "Sorry, son. Crickets don't allow mowers OR quitters.",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": "jump",
+          "react": {
+            "brad": "happy",
+            "max": "sad"
+          }
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Tries Crickets To Skip Chores 🦗 #shorts #cartoon",
+    "description": "Max found the perfect excuse to skip mowing. Dad found a better one. 😂 Who won this round, Max or Dad? 👇\n\n#cartoon #funny #animation #familycomedy #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "kids pranks"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: I can't mow. Crickets live here now.\nDad: Crickets?! That's your worst excuse yet!\nMax: They have squatter's rights. Technically, it's their lawn.\nBrad: Buddy! Is that a wild meadow? So brave!\nDad: Uh... yes! Brad, it's a nature thing.\nMax: See? Dad agrees. No mowing.\nDad: Absolutely. Someone must guard them overnight. Sleeping bag's ready.\nMax: Dad, mowing sounds really nice now.\nDad: Sorry, son. Crickets don't allow mowers OR quitters.",
+    "kenapa_lucu": "Episode ini memanfaatkan kemalasan klasik anak-anak yang diakali secara cerdas menggunakan istilah hukum 'squatter's rights' untuk menghindari pekerjaan rumah. Penonton Barat akan terhibur dengan bagaimana sang Ayah membalikkan keadaan dan menggunakan logika absurd Max untuk memaksa Max tidur di luar.",
+    "risiko": "-",
+    "saran": "Tambahkan visual Max memegang buku hukum mini saat menyebutkan hak gadai tanah untuk memperkuat karakternya yang jenius.",
+    "lolos": true
+  }
+}

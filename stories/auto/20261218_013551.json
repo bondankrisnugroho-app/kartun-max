@@ -1,0 +1,120 @@
+{
+  "title": "Max Spices Up Santa",
+  "topic": "Max pranks Santa with hot sauce cookies, but Santa switches the plates and leaves him with the fire.",
+  "premise": "a prank that backfires",
+  "winner": "santa",
+  "scenes": [
+    {
+      "bg": "xmas_kitchen",
+      "cast": [
+        "max",
+        "santa"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Santa, those cookies are full of hot sauce.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Ho ho ho! Delicious. I adore spicy.",
+          "emotion": "happy",
+          "pose": "hips",
+          "sfx": "pop",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "You're not sweating? That's scientifically impossible!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "jump"
+        },
+        {
+          "who": "santa",
+          "text": "Kid, I've survived two hundred years of booby-trapped cookies.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Fine. Then I'll just enjoy my own cookies.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Those are the spicy ones. I switched the plates.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "whoosh",
+          "zoom": true,
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "My tongue is on fire! Water! Anything!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "action": "tremble"
+        },
+        {
+          "who": "santa",
+          "text": "Sorry, kid. I drank all the milk. Ho ho ho!",
+          "emotion": "happy",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Pranks Santa and Regrets It 🔥 #shorts",
+    "description": "Max spiced up Santa's cookies. Santa had a plan of his own. 🎅\n\nWho won this round, Max or Santa? 👇\n\n#cartoon #funny #christmas #santa #animation #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "christmas cartoon",
+      "santa claus",
+      "funny shorts",
+      "shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 8
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Santa, kue-kue itu isinya saus pedas semua.\nSanta: Ho ho ho! Enak sekali. Aku sangat suka pedas.\nMax: Kakek nggak keringatan? Secara ilmiah itu mustahil!\nSanta: Nak, kakek sudah bertahan dari kue jebakan selama dua ratus tahun.\nMax: Baiklah. Kalau begitu aku makan kue milikku saja.\nSanta: Itu justru yang pedas. Piringnya sudah kutukar.\nMax: Lidahku kebakar! Air! Apa saja tolong!\nSanta: Maaf ya, Nak. Susunya sudah kuhabiskan semua. Ho ho ho!",
+    "kenapa_lucu": "Dinamika klasik di mana anak jenius yang sok pintar mencoba menjahili Santa, tetapi malah diakali balik oleh Santa yang jauh lebih berpengalaman. Lelucon puncaknya sangat memuaskan penonton Barat karena memadukan fakta umum bahwa susu meredakan pedas dengan tradisi kue dan susu untuk Santa.",
+    "risiko": "-",
+    "saran": "Buat Santa terdengar sedikit lebih lelah dan sarkastik saat mengatakan dia sudah menelan kue jebakan selama ratusan tahun agar kontras dengan tawanya.",
+    "lolos": true
+  }
+}

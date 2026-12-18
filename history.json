@@ -368,5 +368,34 @@
     "premise": "a bet or competition (e.g. Dad vs Brad, Max vs Leo)",
     "winner_role": "biscuit",
     "season": true
+  },
+  {
+    "date": "20261218_013551",
+    "title": "Max Spices Up Santa",
+    "topic": "Max pranks Santa with hot sauce cookies, but Santa switches the plates and leaves him with the fire.",
+    "score": 41,
+    "cast": [
+      "max",
+      "santa"
+    ],
+    "guest": "santa",
+    "premise": "a prank that backfires",
+    "winner_role": "guest",
+    "season": true
+  },
+  {
+    "date": "20261218_014342",
+    "title": "Max Protects The Crickets",
+    "topic": "Max claims crickets live in the lawn to skip mowing, but Dad uses the excuse to make Max guard them overnight.",
+    "score": 41,
+    "cast": [
+      "brad",
+      "dad",
+      "max"
+    ],
+    "guest": null,
+    "premise": "Max tries to get out of something (chores, bedtime, vegetables...)",
+    "winner_role": "dad",
+    "season": false
   }
 ]
