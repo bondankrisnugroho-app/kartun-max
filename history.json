@@ -397,5 +397,35 @@
     "premise": "Max tries to get out of something (chores, bedtime, vegetables...)",
     "winner_role": "dad",
     "season": false
+  },
+  {
+    "date": "20261219_013000",
+    "title": "Max Stares Down Santa",
+    "topic": "Max challenges a worn-out Santa to a staring contest for double presents, and Santa falls asleep mid-match.",
+    "score": 42,
+    "cast": [
+      "dad",
+      "max",
+      "santa"
+    ],
+    "guest": "santa",
+    "premise": "a bet or competition (e.g. Dad vs Brad, Max vs Leo)",
+    "winner_role": "max",
+    "season": true
+  },
+  {
+    "date": "20261219_013243",
+    "title": "The Raccoon Did It",
+    "topic": "Max blames Biscuit and an invented raccoon for a missing cake, but Dad ate it and uses Max's lie as his alibi.",
+    "score": 41,
+    "cast": [
+      "biscuit",
+      "dad",
+      "max"
+    ],
+    "guest": "biscuit",
+    "premise": "a small lie that gets bigger and bigger",
+    "winner_role": "dad",
+    "season": false
   }
 ]

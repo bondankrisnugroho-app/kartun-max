@@ -1,0 +1,127 @@
+{
+  "title": "Max Stares Down Santa",
+  "premise": "a bet or competition (e.g. Dad vs Brad, Max vs Leo)",
+  "winner": "max",
+  "topic": "Max challenges a worn-out Santa to a staring contest for double presents, and Santa falls asleep mid-match.",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "dad",
+        "santa",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Santa, you blinked. Double presents, please.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Ho ho... I was just resting my eyes.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {
+            "max": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Resting is just blinking with commitment.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Max! Santa's exhausted! Leave the poor man alone!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "enter",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "santa",
+          "text": "Fine. Rematch. Blink first, and you get coal.",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Deal. I haven't blinked since breakfast.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Ho ho... easy... zzzzz.",
+          "emotion": "neutral",
+          "pose": "idle",
+          "action": "fall",
+          "sfx": "slide_down"
+        },
+        {
+          "who": "dad",
+          "text": "Max, he's snoring. Is that a win?",
+          "emotion": "shocked",
+          "pose": "shrug",
+          "action": "shake",
+          "react": {
+            "max": "smug"
+          }
+        },
+        {
+          "who": "max",
+          "text": "He's been blinking for eight hours. Pay up.",
+          "emotion": "smug",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "rimshot",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max vs Santa: The Staring Contest 😂 #shorts #cartoon",
+    "description": "Max challenged Santa to a staring contest. Santa was very, very tired. 😴\n\nWho really won, Max or Santa? 👇\n\n#cartoon #funny #animation #christmas #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "christmas cartoon",
+      "santa",
+      "shorts",
+      "funny shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Santa, kau berkedip. Dobel hadiahnya, ya.\nSanta: Ho ho... Kakek cuma mengistirahatkan mata.\nMax: Istirahat itu cuma berkedip dengan komitmen.\nDad: Max! Santa kelelahan! Jangan ganggu pria malang itu!\nSanta: Baiklah. Tanding ulang. Berkedip duluan, kau dapat batu bara.\nMax: Sepakat. Aku belum berkedip sejak sarapan.\nSanta: Ho ho... gampang... zzzzz.\nDad: Max, dia mendengkur. Apakah itu menang?\nMax: Dia sudah berkedip selama delapan jam. Bayar sekarang.",
+    "kenapa_lucu": "Kelucuan berasal dari logika Max yang menganggap tidur lelapnya Santa sebagai 'berkedip selama 8 jam' demi memenangkan lomba tatap mata. Lelucon lompatan waktu di akhir menonjolkan tekad dingin dan absurd Max yang benar-benar berdiri menunggui Santa semalaman.",
+    "risiko": "-",
+    "saran": "Gunakan efek transisi jam berputar cepat dan suara kokok ayam sebelum dialog terakhir untuk mempertegas lompatan waktu 8 jam secara visual.",
+    "lolos": true
+  }
+}

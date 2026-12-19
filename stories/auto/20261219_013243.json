@@ -1,0 +1,132 @@
+{
+  "title": "The Raccoon Did It",
+  "topic": "Max blames Biscuit and an invented raccoon for a missing cake, but Dad ate it and uses Max's lie as his alibi.",
+  "premise": "a small lie that gets bigger and bigger",
+  "winner": "dad",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "biscuit",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Biscuit ate the whole birthday cake, Dad.",
+          "emotion": "neutral",
+          "pose": "point",
+          "zoom": true,
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Biscuit weighs twelve pounds! The cake weighed ten!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "He's determined. Also, a raccoon helped him.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "bark",
+          "zoom": true,
+          "react": {
+            "max": "neutral"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Biscuit says there was no raccoon.",
+          "emotion": "angry",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Biscuit hired the raccoon. Very professional. Very discreet.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "A raccoon? That's exactly what I told Linda!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "boing",
+          "action": "jump"
+        },
+        {
+          "who": "max",
+          "text": "Wait. You ate the cake?",
+          "emotion": "shocked",
+          "pose": "facepalm",
+          "sfx": "slide_down",
+          "react": {
+            "dad": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Yes. Now two witnesses say raccoon. Case closed, buddy.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "biscuit": "neutral",
+            "max": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max's Lie Gets a Raccoon 😂 #shorts #cartoon",
+    "description": "Max blamed the dog. Then a raccoon. Dad had a secret of his own. 😂\n\nWho won this one, Max or Dad? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "dog humor"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 8
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Biscuit memakan habis seluruh kue ulang tahunnya, Ayah.\nDad: Berat Biscuit cuma lima kilo! Berat kuenya hampir lima kilo juga!\nMax: Dia punya tekad yang kuat. Lagipula, ada rakun yang membantunya.\nBiscuit: Guk guk guk!\nDad: Biscuit bilang tidak ada rakun.\nMax: Biscuit menyewa rakun itu. Sangat profesional. Sangat rahasia.\nDad: Rakun? Itu persis yang kukatakan pada Linda!\nMax: Tunggu. Ayah yang makan kuenya?\nDad: Ya. Sekarang dua saksi bilang ada rakun. Kasus ditutup, sobat.",
+    "kenapa_lucu": "Dinamika pembalikannya sangat solid dan khas sitkom keluarga Amerika. Max mencoba mengarang kebohongan konyol untuk bercanda, tetapi Ayah justru ternyata pelaku aslinya yang tanpa malu memanfaatkan kebohongan konyol tersebut sebagai alibi untuk menghindari amukan Mom (Linda).",
+    "risiko": "-",
+    "saran": "Beri jeda ketukan satu detik sebelum baris terakhir Dad agar penonton sempat memproses kebodohan pengakuannya sebelum ia menutup kasus dengan percaya diri.",
+    "lolos": true
+  }
+}
