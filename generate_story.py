@@ -92,6 +92,11 @@ WRITE ONE EPISODE. Rules:
    The comedy must work through dialogue and the characters' reactions.
 11. Also output "premise" (copy the premise type given below) and "winner" (the cast key who wins the
    final twist).
+12. "hook_text": 2-5 words shown HUGE on screen in the first 2 seconds, in CAPS, no emoji. It must make a
+   scrolling viewer stop: the absurd situation or a shocking stake, NOT the title. Good: "DAD GOT FIRED... BY MAX",
+   "SANTA IS SUING US". Bad: "MAX AND DAD".
+13. "comment_question": max 7 words, no emoji, shown on screen at the end. A question with two clear sides
+   that everyone can answer, e.g. "WHO WON: MAX OR DAD?", "WOULD YOU PAY MAX?".
 Output ONLY valid JSON, no markdown.
 """
 

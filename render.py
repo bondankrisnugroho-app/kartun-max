@@ -169,6 +169,47 @@ class Captioner:
         self.cache[key] = img
         return img
 
+    def _block(self, text, size, max_w, fill, stroke=12, spacing=12):
+        """Teks besar rata tengah, dipecah otomatis jadi beberapa baris."""
+        font = ImageFont.truetype(FONT, size)
+        d0 = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+        lines, cur = [], ""
+        for w in text.split():
+            test = (cur + " " + w).strip()
+            if cur and d0.textlength(test, font=font) > max_w:
+                lines.append(cur)
+                cur = w
+            else:
+                cur = test
+        if cur:
+            lines.append(cur)
+        lh = size + spacing
+        img = Image.new("RGBA", (W, lh * len(lines) + 2 * stroke + 10), (0, 0, 0, 0))
+        d = ImageDraw.Draw(img)
+        for i, ln in enumerate(lines):
+            d.text((W / 2, stroke + 5 + i * lh + size / 2), ln, font=font, fill=fill, stroke_width=stroke,
+                   stroke_fill="#111111", anchor="mm")
+        return img
+
+    def hook(self, text):
+        if "hook" not in self.cache:
+            self.cache["hook"] = self._block(text, 112, W - 90, "#ffd23f", 14)
+        return self.cache["hook"]
+
+    def question(self, text):
+        if "question" not in self.cache:
+            q = self._block(text, 96, W - 200, "#111111", 0, 14)
+            c = self._block("COMMENT BELOW!", 70, W - 200, "#e63946", 0)
+            pad = 40
+            h = q.height + c.height + 2 * pad
+            img = Image.new("RGBA", (W, h + 20), (0, 0, 0, 0))
+            d = ImageDraw.Draw(img)
+            d.rounded_rectangle((60, 10, W - 60, 10 + h), 46, fill="#ffffff", outline="#111111", width=10)
+            img.alpha_composite(q, (0, 10 + pad))
+            img.alpha_composite(c, (0, 10 + pad + q.height))
+            self.cache["question"] = img
+        return self.cache["question"]
+
     def title(self, text):
         if "title" in self.cache:
             return self.cache["title"]
@@ -180,6 +221,33 @@ class Captioner:
         d.text((W / 2, 102), text.upper(), font=self.title_font, fill="#111111", anchor="mm")
         self.cache["title"] = img
         return img
+
+
+# --------------------------------------------------------------- hook & pertanyaan
+def _ascii(text):
+    """Font tidak punya emoji -> buang emoji, hashtag, dan spasi ganda."""
+    text = re.sub(r"#\w+", "", text)
+    text = "".join(ch for ch in text if ord(ch) < 128)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def hook_text(story):
+    """Teks besar 2 detik pertama: 'hook_text' dari AI, kalau tidak ada pakai judul YouTube."""
+    t = story.get("hook_text") or story.get("youtube", {}).get("title") or story.get("title", "")
+    t = _ascii(t).upper().strip(" .")
+    return t if 0 < len(t) <= 60 else t[:60]
+
+
+def comment_question(story):
+    """Pertanyaan untuk kartu akhir: 'comment_question' dari AI, kalau tidak ada dari deskripsi."""
+    q = story.get("comment_question")
+    if not q:
+        for line in story.get("youtube", {}).get("description", "").splitlines():
+            if "?" in line:
+                q = line
+                break
+    q = _ascii(q or "WHO WON THIS ROUND?").upper()
+    return q if len(q) <= 70 else "WHO WON THIS ROUND?"
 
 
 # --------------------------------------------------------------- frames
@@ -205,12 +273,14 @@ def render_frames(story, events, total, pipe):
     starts = []
     for si in range(len(story["scenes"])):
         first = min((e["start"] for e in events if e["scene"] == si), default=0.0)
-        starts.append(0.0 if si == 0 else max(0.0, first - 0.25))
+        starts.append(-5.0 if si == 0 else max(0.0, first - 0.25))   # adegan 1: karakter sudah berdiri di frame pertama
     mot = motion.Motion(story["scenes"], events, starts, W, lambda si: SLOTS[len(story["scenes"][si]["cast"])][1],
                         walk_time=0.55, px=1.0)
     state = {}          # ekspresi/pose bertahan per karakter
     cur_scene = -1
-    title = story.get("title", "")
+    hook = hook_text(story)
+    question = comment_question(story)
+    q_start = events[-1]["end"] + 0.15
     for fi in range(nframes):
         t = fi / FPS
         # event aktif = event terakhir yang sudah mulai
@@ -223,7 +293,11 @@ def render_frames(story, events, total, pipe):
         si = ev["scene"] if ev else 0
         if si != cur_scene:
             cur_scene = si
-            state = {c: {"expr": "neutral", "pose": "idle"} for c in story["scenes"][si]["cast"]}
+            state = {}
+            for c in story["scenes"][si]["cast"]:     # langsung pakai ekspresi baris pertama tiap karakter
+                first = next((e for e in events if e["scene"] == si and e["who"] == c), None)
+                state[c] = {"expr": first["emotion"] if first else "neutral",
+                            "pose": first["pose"] if first and first["pose"] in ("hips", "idle") else "idle"}
         scene = story["scenes"][si]
         cast = scene["cast"]
         xs, scale = SLOTS[len(cast)]
@@ -285,11 +359,21 @@ def render_frames(story, events, total, pipe):
 
         if scene["bg"] in xmas.SNOWING:
             xmas.snow(frame, t)
-        # judul (2,5 detik pertama) + subtitle
-        if t < 2.5 and title:
-            frame.alpha_composite(cap.title(title), (0, 230))
+        # teks HOOK besar di 2,2 detik pertama (pengganti banner judul)
+        if t < 2.2 and hook:
+            img = cap.hook(hook)
+            k = min(1.0, t / 0.18)
+            sc_ = 0.88 + 0.12 * _ease(k) + 0.06 * math.sin(math.pi * min(1.0, t / 0.35))   # frame 1 sudah terbaca jelas
+            im2 = img.resize((int(img.width * sc_), int(img.height * sc_)), Image.BILINEAR)
+            frame.alpha_composite(im2, (int((W - im2.width) / 2), int(200 + (img.height - im2.height) / 2)))
         if speaking:
             frame.alpha_composite(cap.layer(ev, cap.word_index(ev, t)), (0, 430))
+        # kartu pertanyaan di akhir (memancing komentar)
+        if question and t >= q_start:
+            img = cap.question(question)
+            k = _ease((t - q_start) / 0.2)
+            im2 = img.resize((max(1, int(img.width * (0.5 + 0.5 * k))), max(1, int(img.height * (0.5 + 0.5 * k)))), Image.BILINEAR)
+            frame.alpha_composite(im2, (int((W - im2.width) / 2), int(470 + (img.height - im2.height) / 2)))
         pipe.write(frame.convert("RGB").tobytes())
 
 
