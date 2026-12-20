@@ -1,0 +1,131 @@
+{
+  "title": "Max Sold Dad's Secret",
+  "topic": "Max sells Brad Dad's secret barbecue recipe, and Brad uses it to hire Mom.",
+  "premise": "a money or business scheme",
+  "winner": "brad",
+  "hook_text": "MAX SOLD DAD'S SECRET",
+  "comment_question": "WHO WON: BRAD OR GARY?",
+  "scenes": [
+    {
+      "bg": "backyard",
+      "cast": [
+        "max",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Fifty bucks, Brad. Dad's barbecue secret. Final offer.",
+          "emotion": "smug",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy! Take my money! Gary's ribs are legendary!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "ding"
+        },
+        {
+          "who": "max",
+          "text": "Pleasure doing business. The secret is: Mom cooks them.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "react": {
+            "brad": "shocked"
+          },
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "backyard",
+      "cast": [
+        "dad",
+        "max",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Max! That secret was classified! Top secret!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "enter",
+          "sfx": "gasp"
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, genius! I'll just hire Linda!",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "You can't hire my wife!",
+          "emotion": "angry",
+          "pose": "up",
+          "action": "fall",
+          "sfx": "crash"
+        },
+        {
+          "who": "max",
+          "text": "Dad, I sold the secret. Not the chef.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Already did, buddy! She starts Monday. Better pay than you!",
+          "emotion": "happy",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "dad": "sad",
+            "max": "shocked"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Sold Dad's Secret Recipe 😂 #shorts #cartoon",
+    "description": "Max found a way to make fifty bucks. Brad found a way to make it way better. 😂\n\nWho won, Brad or Gary? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "barbecue"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 6,
+      "twist": 5,
+      "clarity": 8,
+      "characters": 8
+    },
+    "total": 34,
+    "verdict": "TIDAK LAYAK",
+    "terjemahan": "Max: Lima puluh dolar, Brad. Rahasia barbeku Ayah. Tawaran terakhir.\nBrad: Sobat! Ambil uangku! Iga panggang Gary memang legendaris!\nMax: Senang berbisnis denganmu. Rahasianya adalah: Ibu yang memasaknya.\nDad: Max! Rahasia itu rahasia negara! Sangat rahasia!\nBrad: Sobat, jenius sekali! Aku sewa saja Linda!\nDad: Kamu tidak bisa mempekerjakan istriku!\nMax: Yah, aku cuma jual rahasianya. Bukan kokinya.\nBrad: Sudah kurekrut, sobat! Dia mulai Senin. Gajinya lebih baik daripada kamu!",
+    "kenapa_lucu": "Lelucon ini memanfaatkan stereotip bapak-bapak pinggiran kota yang sok bangga dengan kemampuan memanggangnya, padahal diam-diam istrinya yang melakukan semua pekerjaan. Kejutan tambahannya adalah Brad yang terlalu polos dan langsung membajak istri tetangganya sebagai juru masak profesional.",
+    "risiko": "-",
+    "saran": "Ganti premis awal agar Max tidak selalu digambarkan menjual atau memonetisasi sesuatu demi uang receh, karena formula ini sudah terlalu repetitif.",
+    "lolos": true
+  }
+}

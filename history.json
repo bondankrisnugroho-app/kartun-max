@@ -427,5 +427,35 @@
     "premise": "a small lie that gets bigger and bigger",
     "winner_role": "dad",
     "season": false
+  },
+  {
+    "date": "20261220_011014",
+    "title": "Max Gave Away the Tree",
+    "topic": "Max secretly gives the family Christmas tree to Brad, sends jealous Dad to retrieve it in the snow, and opens presents with Biscuit.",
+    "score": 41,
+    "cast": [
+      "biscuit",
+      "dad",
+      "max"
+    ],
+    "guest": "biscuit",
+    "premise": "a holiday or seasonal disaster",
+    "winner_role": "max",
+    "season": true
+  },
+  {
+    "date": "20261220_011703",
+    "title": "Max Sold Dad's Secret",
+    "topic": "Max sells Brad Dad's secret barbecue recipe, and Brad uses it to hire Mom.",
+    "score": 34,
+    "cast": [
+      "brad",
+      "dad",
+      "max"
+    ],
+    "guest": "brad",
+    "premise": "a money or business scheme",
+    "winner_role": "guest",
+    "season": false
   }
 ]

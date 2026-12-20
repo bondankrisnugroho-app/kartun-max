@@ -1,0 +1,127 @@
+{
+  "title": "Max Gave Away the Tree",
+  "topic": "Max secretly gives the family Christmas tree to Brad, sends jealous Dad to retrieve it in the snow, and opens presents with Biscuit.",
+  "premise": "a holiday or seasonal disaster",
+  "winner": "max",
+  "hook_text": "MAX GAVE AWAY CHRISTMAS",
+  "comment_question": "WHO WON: MAX OR DAD?",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "dad",
+        "biscuit",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Max! Where is our Christmas tree?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Relocated. Brad's tree died this morning.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "neutral",
+          "pose": "point",
+          "sfx": "bark",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Biscuit says you gave Brad OUR tree?!",
+          "emotion": "shocked",
+          "pose": "point",
+          "action": "fall"
+        },
+        {
+          "who": "max",
+          "text": "Brad cried. He said it looks better in his yard.",
+          "emotion": "happy",
+          "pose": "shrug",
+          "react": {
+            "dad": "angry"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Better?! I'm getting it back right now!",
+          "emotion": "angry",
+          "pose": "up",
+          "sfx": "whoosh",
+          "action": "exit",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "It's snowing. That should take him an hour.",
+          "emotion": "smug",
+          "pose": "idle",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "bark",
+          "action": "jump"
+        },
+        {
+          "who": "max",
+          "text": "Agreed, Biscuit. Start unwrapping. Dad did say 'right now.'",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Gave Away Our Christmas Tree 🎄 #shorts #cartoon",
+    "description": "Dad's tree is gone, Brad is happy, and Max has a plan. 🎄\n\nWho won, Max or Dad? 👇\n\n#cartoon #funny #christmas #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "christmas cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "christmas tree"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 8,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Max! Di mana pohon Natal kita?!\nMax: Direlokasi. Pohon milik Brad mati tadi pagi.\nBiscuit: Guk guk!\nDad: Kata Biscuit kamu kasih pohon KITA ke Brad?!\nMax: Brad nangis. Dia bilang pohon itu kelihatan lebih bagus di halaman rumahnya.\nDad: Lebih bagus?! Aku bakal ambil balik sekarang juga!\nMax: Di luar lagi salju lebat. Itu bakal makan waktu satu jam.\nBiscuit: Guk guk guk!\nMax: Setuju, Biscuit. Mulai buka kado-kadonya. Ayah kan bilang 'sekarang juga.'",
+    "kenapa_lucu": "Lelucon ini berhasil karena penonton baru menyadari motif tersembunyi Max di detik terakhir: dia sengaja memancing ayahnya keluar ke tengah salju demi punya waktu membuka kado Natal lebih awal tanpa pengawasan. Dinamika Max yang manipulatif dan anjingnya yang ternyata sekongkol memberikan punchline liburan yang sangat memuaskan bagi penonton Barat.",
+    "risiko": "-",
+    "saran": "Perjelas sedikit secara visual bahwa tumpukan kado masih tertinggal di lantai ruang tamu agar penonton tidak sempat bingung apakah kadonya ikut terangkut ke rumah Brad atau tidak.",
+    "lolos": true
+  }
+}
