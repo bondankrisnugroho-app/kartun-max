@@ -1,0 +1,125 @@
+{
+  "title": "Dad Gets Detention",
+  "topic": "Ms. Pickett grades the homework Max secretly handed to Dad, and Dad ends up in detention instead of Max.",
+  "premise": "school trouble or homework excuse",
+  "winner": "max",
+  "hook_text": "DAD FAILED MAX'S HOMEWORK",
+  "comment_question": "WHO WON: MAX OR DAD?",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "pickett",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "pickett",
+          "text": "Mr. Gary, your homework earned a C-minus.",
+          "emotion": "neutral",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "My homework?! I'm a straight-A dad!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "react": {
+            "max": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "You wrote that the moon is made of cheese.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "It's a theory! Nobody has tasted it!",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": "jump"
+        },
+        {
+          "who": "pickett",
+          "text": "Max, why did your father do your homework?",
+          "emotion": "angry",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "I delegated. It's called management, Ms. Pickett.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {
+            "pickett": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Then your father will serve detention. Friday, four o'clock.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Detention?! I'm forty-three years old!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "crash",
+          "action": "fall"
+        },
+        {
+          "who": "max",
+          "text": "Relax, Dad. Sitting still is your best subject.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Dad Got Detention For Max's Homework 😂 #shorts",
+    "description": "Max delegated his homework. Ms. Pickett graded the wrong person. 😂\n\nWho won, Max or Dad? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "homework humor",
+      "sitcom"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Ms. Pickett: Pak Gary, PR Anda dapat nilai C-minus.\nDad: PR saya?! Saya ini ayah yang selalu dapat nilai A!\nMs. Pickett: Anda menulis bahwa bulan terbuat dari keju.\nDad: Itu sebuah teori! Belum ada yang pernah mencicipinya!\nMs. Pickett: Max, kenapa ayahmu yang mengerjakan PR-mu?\nMax: Saya mendelegasikannya. Itu namanya manajemen, Bu Pickett.\nMs. Pickett: Kalau begitu ayahmu yang akan dihukum detensi. Hari Jumat, jam empat sore.\nDad: Detensi?! Umur saya sudah empat puluh tiga tahun!\nMax: Santai, Yah. Duduk diam adalah keahlian terbaik Ayah.",
+    "kenapa_lucu": "Premisnya membalik dinamika sekolah klasik di mana orang tua yang justru dihukum detensi karena ketahuan mengerjakan PR anaknya yang malas dan bodoh. Lelucon ini terasa sangat relate dan menggelitik bagi penonton Barat karena menyindir sindrom orang tua yang terlalu ikut campur tugas sekolah anak, ditutup dengan roasting Max yang tepat sasaran mengenai kemalasan ayahnya.",
+    "risiko": "-",
+    "saran": "Ms. Pickett bisa menambahkan ancaman spesifik sebelum hukuman, misalnya 'Tidak ada ponsel dan tidak boleh tidur siang', agar penderitaan Dad terasa lebih nyata bagi pria dewasa yang malas.",
+    "lolos": true
+  }
+}

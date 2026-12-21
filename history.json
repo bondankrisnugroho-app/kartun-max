@@ -457,5 +457,35 @@
     "premise": "a money or business scheme",
     "winner_role": "guest",
     "season": false
+  },
+  {
+    "date": "20261221_012349",
+    "title": "Max Bribes Ms. Pickett",
+    "topic": "Max tries to bribe his teacher during a home visit, but Mom turns the envelope into his own tutoring fee.",
+    "score": 42,
+    "cast": [
+      "max",
+      "mom",
+      "pickett"
+    ],
+    "guest": "pickett",
+    "premise": "a money or business scheme",
+    "winner_role": "mom",
+    "season": false
+  },
+  {
+    "date": "20261221_012638",
+    "title": "Dad Gets Detention",
+    "topic": "Ms. Pickett grades the homework Max secretly handed to Dad, and Dad ends up in detention instead of Max.",
+    "score": 42,
+    "cast": [
+      "dad",
+      "max",
+      "pickett"
+    ],
+    "guest": null,
+    "premise": "school trouble or homework excuse",
+    "winner_role": "max",
+    "season": false
   }
 ]

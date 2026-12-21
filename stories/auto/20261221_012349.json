@@ -1,0 +1,129 @@
+{
+  "title": "Max Bribes Ms. Pickett",
+  "topic": "Max tries to bribe his teacher during a home visit, but Mom turns the envelope into his own tutoring fee.",
+  "premise": "a money or business scheme",
+  "winner": "mom",
+  "hook_text": "MAX BRIBED HIS TEACHER",
+  "comment_question": "WHO WON: MAX OR MOM?",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "max",
+        "pickett",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Ms. Pickett, this envelope is not a bribe.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Two hundred dollars and a note saying 'Wink.'",
+          "emotion": "neutral",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Technically, it's an early thank-you for my grade.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "That is a bribe. I'm calling the principal.",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "gasp",
+          "react": {
+            "max": "neutral"
+          },
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Wait, Ms. Pickett. It's not a bribe. It's tuition.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "whoosh",
+          "action": "enter",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "pickett",
+          "text": "Tuition? Splendid. Fractions, every day, starting now.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Mom, that was my entire savings!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "shake",
+          "sfx": "crash"
+        },
+        {
+          "who": "mom",
+          "text": "Think of it as an investment, sweetie.",
+          "emotion": "smug",
+          "pose": "hips",
+          "react": {
+            "pickett": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "I just bribed myself into extra homework.",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": "fall"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Tried to Bribe His Teacher 😂 #shorts #cartoon",
+    "description": "Max had a very 'technical' thank-you for Ms. Pickett. Mom had a better idea. 😂\n\nWho won, Max or Mom? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "teacher humor",
+      "sitcom"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Bu Pickett, amplop ini bukan uang suap.\nMs. Pickett: Dua ratus dolar dan secarik catatan bertuliskan 'Kedip'.\nMax: Secara teknis, ini ucapan terima kasih lebih awal untuk nilai saya.\nMs. Pickett: Itu namanya suap. Saya akan telepon kepala sekolah.\nMom: Tunggu, Bu Pickett. Itu bukan suap. Itu uang les privat.\nMs. Pickett: Les privat? Bagus sekali. Belajar pecahan, setiap hari, mulai sekarang.\nMax: Bu, itu semua tabungan yang aku punya!\nMom: Anggap saja ini investasi, sayang.\nMax: Aku baru saja menyuap diriku sendiri untuk dapat PR tambahan.",
+    "kenapa_lucu": "Komedinya bekerja sangat baik karena Max yang sok pintar terkena senjata makan tuan berkat ibunya yang jauh lebih cerdik. Penonton Barat menyukai dinamika orang tua yang tidak sekadar marah pada anak nakal, tetapi justru membalikkan trik anak itu untuk memberinya hukuman edukatif yang ironis.",
+    "risiko": "-",
+    "saran": "Di baris terakhir, buat reaksi Max lebih datar dan pasrah khas karakter genius yang kalah telak, misalnya tambahkan desahan napas sebelum kalimat penutup.",
+    "lolos": true
+  }
+}
