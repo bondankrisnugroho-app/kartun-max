@@ -1,0 +1,126 @@
+{
+  "title": "Alarm Resolusi Ayah",
+  "topic": "Max memasang alarm olahraga di kasur Ayah, tapi Ayah memindahkannya ke kamar Om Brad.",
+  "premise": "penemuan atau rencana gadget yang konyol",
+  "winner": "dad",
+  "hook_text": "ALARM OLAHRAGA DI KASUR AYAH",
+  "comment_question": "TIM MAX ATAU TIM AYAH?",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Yah, kasur Ayah udah aku pasangin alarm olahraga.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Hah?! Alarm apa lagi, Max?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "shake",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Biar resolusi Ayah jadi. Bunyi jam lima pagi!",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Jam lima?! Itu kan masih tengah malam!",
+          "emotion": "angry",
+          "pose": "up",
+          "react": {
+            "max": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Guk guk guk!",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "bark",
+          "react": {
+            "dad": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Alarmnya udah Ayah pindahin ke kamar Om Brad.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "boing",
+          "action": "jump",
+          "zoom": true,
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Terus siapa yang lari tadi pagi?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "tremble"
+        },
+        {
+          "who": "dad",
+          "text": "Om Brad yang lari, Ayah yang tidur. Resolusi tercapai!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "biscuit": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Alarm Olahraga Max Salah Sasaran 😂 #shorts",
+    "description": "Max pasang alarm biar Ayah rajin olahraga di tahun baru, tapi Ayah punya rencana lain. Kamu tim Max atau tim Ayah? 👇\n\n#kartunlucu #kartun #lucu #keluarga #tahunbaru #shorts",
+    "tags": [
+      "kartun lucu",
+      "kartun keluarga",
+      "komedi keluarga",
+      "resolusi tahun baru",
+      "libur akhir tahun",
+      "video lucu",
+      "kartun indonesia",
+      "shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 9,
+      "twist": 8,
+      "clarity": 8,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "-",
+    "kenapa_lucu": "Penonton Indonesia pasti relate dengan kebiasaan menunda olahraga dan cara licik Ayah melimpahkan beban resolusi ke tetangga (Om Brad). Karakter Max yang usil dan Ayah yang pemalas sangat pas menggambarkan dinamika keluarga lokal.",
+    "risiko": "-",
+    "saran": "Tambahkan ekspresi kaget Max di akhir saat tahu Om Brad yang kena batunya supaya visualnya makin kocak.",
+    "lolos": true
+  }
+}

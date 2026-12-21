@@ -28,5 +28,35 @@
     "premise": "Max cari cara kabur dari tugas (cuci piring, mandi, tidur siang, makan sayur)",
     "winner_role": "biscuit",
     "season": false
+  },
+  {
+    "date": "20261221_055304",
+    "title": "Alarm Resolusi Ayah",
+    "topic": "Max memasang alarm olahraga di kasur Ayah, tapi Ayah memindahkannya ke kamar Om Brad.",
+    "score": 42,
+    "cast": [
+      "biscuit",
+      "dad",
+      "max"
+    ],
+    "guest": null,
+    "premise": "penemuan atau rencana gadget yang konyol",
+    "winner_role": "dad",
+    "season": true
+  },
+  {
+    "date": "20261221_055627",
+    "title": "PR Liburan Kebawa Banjir",
+    "topic": "Max beralasan PR liburannya hanyut kena banjir, tapi Bu Pickett datang ke rumah dan membalikkan alasannya",
+    "score": 40,
+    "cast": [
+      "dad",
+      "max",
+      "pickett"
+    ],
+    "guest": "pickett",
+    "premise": "masalah sekolah: PR, ulangan, rapor, alasan bolos",
+    "winner_role": "guest",
+    "season": true
   }
 ]

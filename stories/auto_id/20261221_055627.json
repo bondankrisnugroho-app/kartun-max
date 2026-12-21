@@ -1,0 +1,126 @@
+{
+  "title": "PR Liburan Kebawa Banjir",
+  "topic": "Max beralasan PR liburannya hanyut kena banjir, tapi Bu Pickett datang ke rumah dan membalikkan alasannya",
+  "premise": "masalah sekolah: PR, ulangan, rapor, alasan bolos",
+  "winner": "pickett",
+  "hook_text": "PR MAX KEBAWA BANJIR",
+  "comment_question": "TIM MAX ATAU TIM BU PICKETT?",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max",
+        "pickett"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Bu, PR liburanku kebawa banjir semalam.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "sfx": "pop",
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Banjir? Di kamar lantai dua?",
+          "emotion": "neutral",
+          "pose": "point",
+          "action": "enter"
+        },
+        {
+          "who": "max",
+          "text": "Hujannya deras banget, Bu. Tembus sampai lemari.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Genteng kita bocor?! Max, kok Ayah nggak tau!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "shake",
+          "zoom": true
+        },
+        {
+          "who": "pickett",
+          "text": "Tenang, Pak. Tadi pagi Max kirim foto PR-nya.",
+          "emotion": "neutral",
+          "pose": "up",
+          "react": {
+            "max": "shocked",
+            "dad": "neutral"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Secara teknis itu PR tahun lalu, Bu.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": "tremble",
+          "zoom": true
+        },
+        {
+          "who": "pickett",
+          "text": "Betul. Makanya Ibu bawa PR tahun depan.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh",
+          "react": {
+            "dad": "happy",
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Selamat tahun baru, Max. Dikerjain duluan, biar nggak banjir.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "dad": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Alasan PR Kebawa Banjir Gagal Total 😂 #shorts",
+    "description": "Max bilang PR liburannya kebawa banjir, tapi Bu Pickett datang langsung ke rumah. Tim Max atau tim Bu Pickett? 👇\n\n#kartunlucu #kartun #lucu #keluarga #liburansekolah #shorts",
+    "tags": [
+      "kartun lucu",
+      "kartun keluarga",
+      "sitkom kartun",
+      "PR liburan",
+      "alasan anak sekolah",
+      "libur akhir tahun",
+      "tahun baru",
+      "lucu indonesia",
+      "shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 8,
+      "characters": 9
+    },
+    "total": 40,
+    "verdict": "LAYAK",
+    "terjemahan": "-",
+    "kenapa_lucu": "Alasan klasik murid soal PR kena musibah banjir sangat dekat dengan keseharian musim hujan di Indonesia, apalagi direspon panik oleh Ayah yang salah fokus ke genteng. Serangan balik Bu Pickett yang sudah siap bawa PR tahun depan jadi pukulan telak yang memuaskan dan lucu.",
+    "risiko": "-",
+    "saran": "Ekspresi datar Max saat diskakmat Bu Pickett bisa diperpanjang satu detik dengan suara kriket biar punchline 'PR tahun depan' lebih nendang.",
+    "lolos": true
+  }
+}
