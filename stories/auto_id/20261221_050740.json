@@ -1,0 +1,128 @@
+{
+  "title": "Biscuit Cuci Piring, Max Kena",
+  "topic": "Max menyuruh Biscuit cuci piring demi kabur dari tugas, tapi Biscuit malah menagih gaji ke Ibu dan menang",
+  "premise": "Max cari cara kabur dari tugas (cuci piring, mandi, tidur siang, makan sayur)",
+  "winner": "biscuit",
+  "hook_text": "MAX PECAT BISCUIT JADI TUKANG CUCI",
+  "comment_question": "TIM MAX ATAU TIM BISCUIT?",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        "max",
+        "biscuit",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Biscuit, mulai besok kamu cuci piring!",
+          "emotion": "smug",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Guk guk!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "bark",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Gajinya tulang ayam, aku yang bayar, sebulan.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Guk!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "boing",
+          "action": "jump"
+        },
+        {
+          "who": "max",
+          "text": "Dia jilat, piringnya kinclong. Secara teknis, udah dicuci.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Max, kok Biscuit nagih gaji ke Ibu sekarang?",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh",
+          "action": "enter",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "biscuit",
+          "text": "Guk guk guk!",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "bark",
+          "action": "shake"
+        },
+        {
+          "who": "mom",
+          "text": "Katanya gajinya naik. Dibayar pakai uang jajanmu.",
+          "emotion": "happy",
+          "pose": "point",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "biscuit": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Aku nyuruh anjing, kok malah dapat bos?",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": "fall"
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Suruh Biscuit Cuci Piring, Eh Malah... 😂 #shorts",
+    "description": "Max pikir dia jenius karena nyuruh Biscuit cuci piring. Ternyata Biscuit lebih licik. 😂 Kalau kamu jadi Max, bakal bayar Biscuit nggak? Tim Max atau tim Biscuit? 👇\n\n#kartunlucu #kartun #lucu #keluarga #anjinglucu #shorts",
+    "tags": [
+      "kartun lucu",
+      "kartun keluarga",
+      "komedi keluarga",
+      "anjing lucu",
+      "malas cuci piring",
+      "kartun indonesia",
+      "video lucu",
+      "shorts lucu"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 7,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "-",
+    "kenapa_lucu": "Penonton Indonesia pasti senyum-senyum sendiri melihat Max si anak jenius yang awalnya mau mengakali anjing, malah kena mental karena anjingnya pintar nagih ke Ibu. Dinamika Max yang sok pintar tapi akhirnya kena batunya sangat relevan dengan komedi keluarga lokal.",
+    "risiko": "-",
+    "saran": "Tambahkan ekspresi muka Max yang pucat pasca ditagih Ibu supaya punchline-nya makin nampol.",
+    "lolos": true
+  }
+}

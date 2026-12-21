@@ -1,0 +1,122 @@
+{
+  "title": "Max Undang Satu RT",
+  "topic": "Om Brad datang bawa tetangga karena Max salah menafsirkan keinginan Ayah untuk bakar-bakaran.",
+  "premise": "salah paham yang makin parah",
+  "winner": "max",
+  "hook_text": "MAX UNDANG SATU RT",
+  "comment_question": "TIM MAX ATAU TIM AYAH?",
+  "scenes": [
+    {
+      "bg": "backyard",
+      "cast": [
+        "dad",
+        "max",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "brad",
+          "text": "Bro, tiga puluh tetangga udah OTW ke sini!",
+          "emotion": "happy",
+          "pose": "wave",
+          "sfx": "whoosh",
+          "action": "enter"
+        },
+        {
+          "who": "dad",
+          "text": "Hah? Tetangga mana? Ngapain ke rumahku?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Kata Max, Ayah ngundang semua orang bakar-bakaran!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Max! Aku tuh cuma bilang pengen bakar-bakaran!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake",
+          "react": {
+            "max": "smug"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Ayah bilang pengen. Tiketnya sepuluh ribu, lho.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Tenang, Bro! Aku yang bakar, Ayah cuci piring!",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "boing",
+          "action": "jump"
+        },
+        {
+          "who": "dad",
+          "text": "Terus aku dapat apa dari semua ini?!",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "sfx": "slide_down",
+          "action": "fall",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "Om Brad dapat pujian, Ayah dapat cucian, aku untung.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "dad": "sad",
+            "brad": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Undang Satu RT ke Rumah, Ayah Panik 😂 #shorts",
+    "description": "Ayah cuma pengen bakar-bakaran, Max malah bikin pesta sekampung. Tim Max atau tim Ayah? 👇\n\n#kartunlucu #kartun #lucu #keluarga #komedikeluarga #shorts",
+    "tags": [
+      "kartun lucu",
+      "kartun keluarga",
+      "komedi keluarga",
+      "video lucu",
+      "bakar-bakaran",
+      "ayah dan anak",
+      "kartun indonesia",
+      "shorts lucu",
+      "max attacks"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 9,
+      "twist": 9,
+      "clarity": 9,
+      "characters": 10
+    },
+    "total": 45,
+    "verdict": "LAYAK",
+    "terjemahan": "-",
+    "kenapa_lucu": "Penonton Indonesia pasti relate dengan kebiasaan tetangga yang suka datang tiba-tiba kalau dengar ada acara makanan gratis. Dinamika Ayah yang kena tipu licik Max dan sok asisten Om Brad sangat menghibur.",
+    "risiko": "-",
+    "saran": "Tambahkan visual Ayah memegang spons cuci piring dengan muka melongo di detik terakhir untuk memperkuat punchline.",
+    "lolos": true
+  }
+}

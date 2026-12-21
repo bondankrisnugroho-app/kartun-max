@@ -1,0 +1,32 @@
+[
+  {
+    "date": "20261221_050133",
+    "title": "Max Undang Satu RT",
+    "topic": "Om Brad datang bawa tetangga karena Max salah menafsirkan keinginan Ayah untuk bakar-bakaran.",
+    "score": 45,
+    "cast": [
+      "brad",
+      "dad",
+      "max"
+    ],
+    "guest": "brad",
+    "premise": "salah paham yang makin parah",
+    "winner_role": "max",
+    "season": false
+  },
+  {
+    "date": "20261221_050740",
+    "title": "Biscuit Cuci Piring, Max Kena",
+    "topic": "Max menyuruh Biscuit cuci piring demi kabur dari tugas, tapi Biscuit malah menagih gaji ke Ibu dan menang",
+    "score": 41,
+    "cast": [
+      "biscuit",
+      "max",
+      "mom"
+    ],
+    "guest": "biscuit",
+    "premise": "Max cari cara kabur dari tugas (cuci piring, mandi, tidur siang, makan sayur)",
+    "winner_role": "biscuit",
+    "season": false
+  }
+]
