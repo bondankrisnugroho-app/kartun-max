@@ -105,7 +105,7 @@ def build_timeline(ep):
         for ln in sc["lines"]:
             ch = characters.CHARACTERS[ln["who"]]
             if ch["voice"]:
-                wav = audio.speak(ln["text"], ch["voice"])
+                wav = audio.speak(ln["text"], ch["voice"], ln.get("emotion"))
             else:                                   # anjing: gonggongan sesuai jumlah kata
                 n = max(1, min(4, len(ln["text"].split())))
                 bark = audio.sfx("bark")

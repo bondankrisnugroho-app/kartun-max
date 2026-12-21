@@ -5,7 +5,7 @@ File ini TIDAK mengubah file lain. Saat aktifkan() dipanggil (oleh run_daily_id.
 pengaturan di generate_story.py dan audio.py diganti sementara, HANYA untuk proses yang sedang jalan:
   - naskah ditulis dalam bahasa Indonesia sehari-hari, untuk penonton Indonesia
   - juri AI menilai untuk penonton Indonesia
-  - suara memakai Microsoft Edge TTS (suara Indonesia: Ardi & Gadis), nada dibedakan per karakter
+  - suara: ElevenLabs v3 lewat OpenRouter (dikunci per karakter, ikut emosi); cadangan Gemini TTS lalu Edge TTS
   - riwayat cerita disimpan terpisah (history_id.json, stories/auto_id)
 Karakter, latar, gerakan, jingle: sama persis dengan versi Amerika.
 """
@@ -55,15 +55,103 @@ def _edge(text, voice, rate):
     raise RuntimeError("Edge TTS gagal 4 kali")
 
 
-def speak(text, voice_cfg):
-    """Pengganti audio.speak: suara Indonesia, keluaran sama (float32, 24 kHz, dinormalkan)."""
+# ------------------------------------------------- SUARA GEMINI TTS (utama)
+# Suara DIKUNCI per karakter: nama suara Gemini selalu sama untuk karakter yang sama.
+# kunci = suara Kokoro karakter di characters.py -> (suara Gemini, nada tambahan, gaya bicara)
+GEMINI_VOICES = {
+    "af_sky":     ("Puck", 1.18, "Max, a smug, calm and clever 10-year-old Indonesian boy who talks like a little CEO"),
+    "am_michael": ("Fenrir", 0.95, "Ayah, a loud, dramatic, easily-panicking Indonesian dad"),
+    "af_bella":   ("Kore", 1.0, "Ibu, a calm, sarcastic and very smart Indonesian mom"),
+    "af_nova":    ("Leda", 1.08, "Leo, a sweet, naive and excited 10-year-old Indonesian boy"),
+    "am_eric":    ("Sadachbia", 1.0, "Om Brad, an over-the-top cheerful and sporty neighbor"),
+    "bf_emma":    ("Gacrux", 1.0, "Bu Pickett, a strict, dry and unimpressed school teacher"),
+    "am_santa":   ("Algenib", 0.92, "a jolly old man with a deep warm voice"),
+}
+EMOTION_STYLE = {
+    "neutral": "casually", "happy": "cheerfully and excitedly", "angry": "angrily and loudly",
+    "shocked": "in total shock, panicking", "sad": "sadly, whining", "smug": "smugly and confidently, very relaxed",
+}
+TTS_MODELS = [m for m in [os.environ.get("GEMINI_TTS_MODEL"), "gemini-2.5-flash-preview-tts",
+                          "gemini-2.5-pro-preview-tts"] if m]
+_last_call = [0.0]
+CURRENT_EMOTION = ["neutral"]          # diisi oleh render sebelum tiap baris (lihat aktifkan())
+
+
+def _gemini_tts(text, voice_name, persona, emotion):
+    import base64
+    import json as _json
+    import time
+    import urllib.error
+    import urllib.request
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        raise RuntimeError("GEMINI_API_KEY kosong")
+    prompt = (f"Read this line in natural, casual everyday Indonesian (Jakarta style), as {persona}, "
+              f"speaking {EMOTION_STYLE.get(emotion, 'casually')}, like a funny cartoon voice actor. "
+              f"Say only the line:\n{text}")
+    body = _json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+                        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+                            "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice_name}}}}}).encode()
+    gap = float(os.environ.get("GEMINI_TTS_GAP", "7"))     # jeda antar permintaan (batas kuota gratis)
+    last = None
+    for model in TTS_MODELS:
+        for attempt in range(4):
+            wait = _last_call[0] + gap - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            _last_call[0] = time.time()
+            req = urllib.request.Request(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", data=body,
+                headers={"Content-Type": "application/json", "x-goog-api-key": key})
+            try:
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    data = _json.load(r)
+                part = data["candidates"][0]["content"]["parts"][0]["inlineData"]
+                pcm = base64.b64decode(part["data"])
+                return np.frombuffer(pcm, dtype="<i2").astype(np.float32) / 32768.0
+            except urllib.error.HTTPError as e:
+                last = f"{model}: HTTP {e.code} {e.read()[:200]!r}"
+                print("[tts-gemini]", last)
+                if e.code == 404:
+                    break                                   # model tidak ada -> coba model berikutnya
+                time.sleep(20 * (attempt + 1) if e.code == 429 else 5)
+            except Exception as e:  # noqa
+                last = f"{model}: {e}"
+                print("[tts-gemini]", last)
+                time.sleep(5)
+    raise RuntimeError(f"Gemini TTS gagal: {last}")
+
+
+def speak(text, voice_cfg, emotion=None):
+    """Pengganti audio.speak: suara Indonesia. Urutan: ElevenLabs (lewat OpenRouter) -> Gemini TTS -> Edge TTS.
+    Suara dikunci per karakter. Keluaran sama: float32, 24 kHz, dinormalkan."""
     import audio
-    voice, rate, pitch = VOICES.get(voice_cfg["voice"], ("id-ID-ArdiNeural", "+0%", 1.0))
-    mp3 = _edge(text, voice, rate)
-    p = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "f32le", "-ar", str(audio.SR), "-ac", "1",
-                        "pipe:1"], input=mp3, capture_output=True, check=True)
-    x = np.frombuffer(p.stdout, dtype=np.float32).copy()
-    x = audio._pitch_shift(x, pitch).astype(np.float32)
+    import tts_eleven
+    if emotion:
+        CURRENT_EMOTION[0] = emotion
+    x = None
+    if tts_eleven.enabled():
+        try:
+            x = tts_eleven.speak(text, voice_cfg, CURRENT_EMOTION[0], audio.SR)
+        except Exception as e:  # noqa
+            print(f"[tts] ElevenLabs gagal, coba Gemini: {e}")
+    if x is None and os.environ.get("TTS_FALLBACK", "gemini") == "gemini":
+        gv = GEMINI_VOICES.get(voice_cfg["voice"])
+        if gv:
+            try:
+                x = _gemini_tts(text, gv[0], gv[2], CURRENT_EMOTION[0])
+                x = audio._pitch_shift(x, gv[1]).astype(np.float32)
+                print(f"[tts] Gemini {gv[0]}: {text[:40]}")
+            except Exception as e:  # noqa
+                print(f"[tts] Gemini gagal, pakai Edge TTS: {e}")
+                x = None
+    if x is None:
+        voice, rate, pitch = VOICES.get(voice_cfg["voice"], ("id-ID-ArdiNeural", "+0%", 1.0))
+        mp3 = _edge(text, voice, rate)
+        p = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "f32le", "-ar", str(audio.SR), "-ac", "1",
+                            "pipe:1"], input=mp3, capture_output=True, check=True)
+        x = np.frombuffer(p.stdout, dtype=np.float32).copy()
+        x = audio._pitch_shift(x, pitch).astype(np.float32)
     nz = np.where(np.abs(x) > 0.01)[0]
     if len(nz):
         x = x[max(0, nz[0] - 600): nz[-1] + 1200]
@@ -77,9 +165,16 @@ SERIES: "MAX ATTACKS!" - kartun sitkom keluarga, video YouTube Shorts 20-28 deti
 (remaja dan orang tua). Humor: konyol, cerdas, relatable dengan kehidupan keluarga Indonesia sehari-hari.
 Bersih: tanpa kata kasar, tanpa jokes jorok, tanpa politik, tanpa SARA/agama, tanpa merek asli, tanpa artis asli.
 
-BAHASA: bahasa Indonesia lisan sehari-hari yang santai dan natural (pakai "aku/kamu", boleh "dong", "sih", "kok",
-"lho", "deh", "kan"), seperti obrolan keluarga di kota besar. BUKAN bahasa baku/buku. Tanpa kata bahasa Inggris
-kecuali yang memang biasa dipakai orang Indonesia (WiFi, HP, game, online).
+BAHASA (PALING PENTING): bahasa Indonesia LISAN sehari-hari, santai, seperti keluarga di Jakarta ngobrol di rumah
+atau seperti dialog sinetron komedi/kartun lokal. BUKAN bahasa baku, BUKAN terjemahan dari bahasa Inggris.
+- Pakai: "nggak", "udah", "aja", "banget", "gimana", "kenapa sih", "emang", "kayak", "bikin", "dikit", "doang",
+  "dong", "sih", "kok", "lho", "deh", "kan", "yuk", "wah", "astaga", "ya ampun", "lah".
+- Panggilan: anak ke ayah "Yah", ke ibu "Bu"; ayah/ibu ke anak "Max", "Nak". Max boleh "aku", Ayah ke Ibu "Bun".
+- DILARANG kata baku: "tidak" (pakai "nggak"), "sudah" (pakai "udah"), "saja" (pakai "aja"), "sangat",
+  "bagaimana", "mengapa", "saya", "Anda", "kalian semua", "apakah", "tersebut", "merupakan".
+- Contoh BAGUS: "Yah, kulkasnya udah aku sewain ke Om Brad." / "Ya ampun Max, terus es teh Ayah di mana?!"
+- Contoh JELEK (kaku): "Ayah, saya telah menyewakan kulkas tersebut." / "Apakah kamu tidak merasa bersalah?"
+Tanpa kata bahasa Inggris kecuali yang biasa dipakai orang Indonesia (WiFi, HP, game, online, bro).
 
 KARAKTER UTAMA (sifat TIDAK PERNAH berubah; pakai kunci dalam tanda kutip):
 - "max": MAX, anak laki-laki 10 tahun. Jenius usil dan licik. Tenang, pede, bicara seperti bos atau pengacara.
@@ -145,7 +240,8 @@ Nilai 1-10:
 - hook: apakah 2 detik pertama bikin orang berhenti scroll?
 - punchline: apakah kalimat terakhir benar-benar lucu dan mengejutkan?
 - twist: ada pembalikan cerdas, bukan lelucon yang ketebak?
-- clarity: bahasanya natural seperti orang Indonesia ngobrol (bukan terjemahan kaku)? gampang dimengerti?
+- clarity: bahasanya natural seperti orang Indonesia ngobrol santai (bukan terjemahan kaku)? gampang dimengerti?
+  Kalau ada kalimat yang terdengar baku/kaku/seperti terjemahan, beri "clarity" maks 5.
   Kalau leluconnya perlu MELIHAT benda/orang yang tidak ada di cast, beri "clarity" maks 4.
 - characters: sesuai karakter? Max = jenius licik tenang, Ayah = malas & gampang dikibuli, Ibu = paling pintar,
   Leo = polos, Biscuit = anjing yang cuma menggonggong tapi paling pintar, Om Brad = tetangga sempurna, Bu Pickett = guru tegas.
@@ -237,6 +333,12 @@ def aktifkan():
         for k in ("hook_text", "comment_question"):
             if not story.get(k):
                 raise render.StoryError(f"field '{k}' wajib diisi")
+        import re
+        baku = re.compile(r"\b(tidak|saya|anda|bagaimana|mengapa|apakah|tersebut|merupakan|sangat)\b", re.I)
+        kaku = [ln["text"] for sc in story["scenes"] for ln in sc["lines"] if baku.search(ln.get("text", ""))]
+        if kaku:
+            raise render.StoryError("bahasa terlalu baku/kaku, ganti dengan bahasa lisan sehari-hari "
+                                    f"(nggak, aku, gimana, kenapa, banget): {kaku[:3]}")
 
     gs.check = check
     # kata contoh di prompt bawaan berbahasa Inggris: beri tahu AI bahwa contoh hanya format

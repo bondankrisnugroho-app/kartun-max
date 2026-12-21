@@ -94,7 +94,7 @@ def build_timeline(story):
         for ln in sc["lines"]:
             ch = characters.CHARACTERS[ln["who"]]
             if ch["voice"]:
-                wav = audio.speak(ln["text"], ch["voice"])
+                wav = audio.speak(ln["text"], ch["voice"], ln.get("emotion"))
             else:                                   # Biscuit: gonggongan sesuai jumlah "woof"
                 n = max(1, min(4, len(ln["text"].split())))
                 wav = (np.concatenate([audio.sfx("bark")] * n) / 0.6 * 0.85).astype(np.float32)

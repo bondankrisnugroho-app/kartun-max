@@ -26,11 +26,20 @@ def _pitch_shift(x, factor):
     return np.frombuffer(p.stdout, dtype=np.float32)
 
 
-def speak(text, voice_cfg):
-    samples, sr = _kokoro().create(text, voice=voice_cfg["voice"], speed=voice_cfg.get("speed", 1.0), lang="en-us")
-    x = np.asarray(samples, dtype=np.float32)
-    assert sr == SR
-    x = _pitch_shift(x, voice_cfg.get("pitch", 1.0)).astype(np.float32)
+def speak(text, voice_cfg, emotion=None):
+    x = None
+    try:                                     # utama: ElevenLabs lewat OpenRouter (lihat tts_eleven.py)
+        import tts_eleven
+        if tts_eleven.enabled():
+            x = tts_eleven.speak(text, voice_cfg, emotion, SR)
+    except Exception as e:  # noqa
+        print(f"[tts] ElevenLabs gagal, pakai Kokoro: {e}")
+        x = None
+    if x is None:                            # cadangan: Kokoro (gratis, offline)
+        samples, sr = _kokoro().create(text, voice=voice_cfg["voice"], speed=voice_cfg.get("speed", 1.0), lang="en-us")
+        x = np.asarray(samples, dtype=np.float32)
+        assert sr == SR
+        x = _pitch_shift(x, voice_cfg.get("pitch", 1.0)).astype(np.float32)
     # rapikan hening di awal/akhir
     nz = np.where(np.abs(x) > 0.01)[0]
     if len(nz):
