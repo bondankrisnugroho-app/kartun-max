@@ -1,0 +1,113 @@
+name: Kartun Indonesia
+
+# MAX ATTACKS! versi INDONESIA - workflow terpisah, tidak mengubah "Kartun Harian" (Amerika)
+# maupun "Episode Panjang". Hasil: GitHub Release bertag  indo-TANGGAL-NOMOR  (tanpa kata "video-").
+
+on:
+  schedule:
+    - cron: "23 4 * * *"        # 11:23 WIB (jadwal utama)
+    - cron: "53 6 * * *"        # 13:53 WIB (cadangan, dilewati kalau video Indonesia hari ini sudah ada)
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Topik cerita (kosongkan = dipilih AI)"
+        required: false
+      count:
+        description: "Jumlah video"
+        required: false
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kartun-indonesia
+  cancel-in-progress: false
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.cek.outputs.skip }}
+    steps:
+      - name: Cek apakah video Indonesia hari ini sudah dibuat
+        id: cek
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && \
+             gh release list --repo "${{ github.repository }}" --limit 40 | grep -q "indo-$(TZ=Asia/Jakarta date +%Y%m%d)-"; then
+            echo "Video Indonesia hari ini sudah ada, dilewati."; echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  make-video:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ffmpeg & library
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2
+          pip install -r requirements.txt
+          pip install edge-tts
+
+      - name: Cache model suara
+        id: cache-models
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0
+
+      - name: Download model suara Kokoro (sekali saja)
+        if: steps.cache-models.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models
+          curl -sL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sL -o models/voices-v1.0.bin  https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+
+      - name: Download font subtitle
+        run: |
+          mkdir -p fonts
+          curl -sL -o fonts/LuckiestGuy-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/apache/luckiestguy/LuckiestGuy-Regular.ttf
+
+      - name: Buat cerita Indonesia + render video + kirim ke Telegram
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          MIN_SCORE: ${{ vars.MIN_SCORE || '33' }}
+          CANDIDATES: ${{ vars.CANDIDATES || '3' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          STORY_TOPIC: ${{ github.event.inputs.topic }}
+          VIDEO_COUNT: ${{ github.event.inputs.count || vars.VIDEO_COUNT_ID || '2' }}
+        run: python run_daily_id.py
+
+      - name: Terbitkan video sebagai GitHub Release (link publik untuk vidIQ)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="indo-$(TZ=Asia/Jakarta date +%Y%m%d)-${{ github.run_number }}"
+          gh release create "$TAG" output/*.mp4 output/*.json \
+            --title "Video Indonesia $(TZ=Asia/Jakarta date +%Y-%m-%d) #${{ github.run_number }}" \
+            --notes "MAX ATTACKS! versi Indonesia. Belum diposting." --repo "${{ github.repository }}"
+
+      - name: Simpan riwayat cerita Indonesia
+        run: |
+          git config user.name "cartoon-bot"
+          git config user.email "cartoon-bot@users.noreply.github.com"
+          git add history_id.json 2>/dev/null || true
+          git add stories/auto_id 2>/dev/null || true
+          git commit -m "Riwayat indo ${{ github.run_number }}" || echo "tidak ada perubahan"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 10; done
