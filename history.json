@@ -487,5 +487,35 @@
     "premise": "school trouble or homework excuse",
     "winner_role": "max",
     "season": false
+  },
+  {
+    "date": "20261222_032451",
+    "title": "Max's Dishwashing Robot",
+    "topic": "Max shows Mom a dishwashing robot that is really Leo in disguise, and Leo's honesty gets Max recalled as the replacement part.",
+    "score": 40,
+    "cast": [
+      "leo",
+      "max",
+      "mom"
+    ],
+    "guest": "leo",
+    "premise": "a ridiculous invention or gadget plan",
+    "winner_role": "mom",
+    "season": false
+  },
+  {
+    "date": "20261222_032948",
+    "title": "Max Buried the Whole Street",
+    "topic": "Max's snow day wish buries the street, and Santa uses it to draft Max as his sleigh puller.",
+    "score": 37,
+    "cast": [
+      "dad",
+      "max",
+      "santa"
+    ],
+    "guest": "santa",
+    "premise": "a misunderstanding that snowballs",
+    "winner_role": "guest",
+    "season": true
   }
 ]

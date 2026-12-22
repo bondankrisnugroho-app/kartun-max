@@ -1,0 +1,129 @@
+{
+  "title": "Max's Dishwashing Robot",
+  "topic": "Max shows Mom a dishwashing robot that is really Leo in disguise, and Leo's honesty gets Max recalled as the replacement part.",
+  "premise": "a ridiculous invention or gadget plan",
+  "winner": "mom",
+  "hook_text": "MAX BUILT A ROBOT... SORT OF",
+  "comment_question": "WHO WON: MAX OR MOM?",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        "leo",
+        "max",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Mom, meet my new dishwashing robot.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Beep boop. I am definitely not Leo.",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "boing"
+        },
+        {
+          "who": "mom",
+          "text": "Impressive. How does it work?",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {
+            "max": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Advanced technology. Runs entirely on cookies.",
+          "emotion": "smug",
+          "pose": "idle",
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Beep. Max pays me two cookies per plate.",
+          "emotion": "happy",
+          "pose": "wave",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Objection. Robots cannot testify.",
+          "emotion": "angry",
+          "pose": "facepalm",
+          "sfx": "gasp",
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Leo, here's a cookie for your honesty.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Beep boop. Thank you, Mrs. Linda!",
+          "emotion": "happy",
+          "pose": "wave",
+          "action": "exit",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "mom",
+          "text": "Robot recalled. Max, you're the replacement part.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max's Robot Is Just Leo 🤖 #shorts #cartoon",
+    "description": "Max built the perfect dishwashing robot. Leo forgot to stay in character. 😂\n\nWho won, Max or Mom? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "sitcom",
+      "kids prank"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 8,
+      "twist": 7,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 40,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Bu, kenalkan robot pencuci piring baruku.\nLeo: Bip bup. Aku jelas-jelas bukan Leo.\nMom: Mengesankan. Bagaimana cara kerjanya?\nMax: Teknologi canggih. Bergerak sepenuhnya dengan tenaga kue kering.\nLeo: Bip. Max membayarku dua kue per piring.\nMax: Keberatan! Robot tidak bisa bersaksi.\nMom: Leo, ini kue untuk kejujuranmu.\nLeo: Bip bup. Terima kasih, Bu Linda!\nMom: Robot ditarik dari peredaran. Max, kamu suku cadang penggantinya.",
+    "kenapa_lucu": "Lelucon klasik tentang anak yang mencoba mengakali pekerjaan rumah tangga dengan memperalat sahabatnya yang naif. Penonton Barat menyukai respons legalitas konyol dari Max ('Robot tidak bisa bersaksi') serta pembalasan cerdas dari Ibu yang memperlakukan Max seperti suku cadang mesin.",
+    "risiko": "-",
+    "saran": "Beri jeda komedi sesaat sebelum kalimat terakhir Ibu, atau biarkan Leo menjatuhkan piring dengan bunyi 'klang' agar situasi Max semakin terjepit.",
+    "lolos": true
+  }
+}

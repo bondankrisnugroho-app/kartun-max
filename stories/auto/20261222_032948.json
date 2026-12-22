@@ -1,0 +1,138 @@
+{
+  "title": "Max Buried the Whole Street",
+  "topic": "Max's snow day wish buries the street, and Santa uses it to draft Max as his sleigh puller.",
+  "premise": "a misunderstanding that snowballs",
+  "winner": "santa",
+  "hook_text": "MAX BURIED THE WHOLE STREET",
+  "comment_question": "WAS SANTA FAIR TO MAX?",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "max",
+        "santa"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Santa, why is the whole street buried?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Your letter said, \"Please, a lot of snow.\"",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "I meant one snow day. For school.",
+          "emotion": "neutral",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Ho ho ho! Well, now it's a snow month.",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {
+            "max": "shocked"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "dad",
+        "max",
+        "santa"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "My grill is buried! Brad's lawn is spotless!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "tremble",
+          "sfx": "crash"
+        },
+        {
+          "who": "max",
+          "text": "Santa, undo it. I'll pay in cookies.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Can't. My reindeer are stuck in your drifts.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Then who pulls the sleigh tonight?",
+          "emotion": "shocked",
+          "pose": "point",
+          "action": "shake",
+          "react": {
+            "dad": "happy"
+          }
+        },
+        {
+          "who": "santa",
+          "text": "Put on these antlers, Rudolph Junior. Ho ho ho!",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "dad": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Wished for Snow and Got Antlers 😂 #shorts #cartoon",
+    "description": "Max asked Santa for snow. Santa asked Max for a favor. 😂 Was Santa fair, or did Max get what he asked for? 👇\n\n#cartoon #funny #christmas #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "christmas cartoon",
+      "santa claus",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 7,
+      "twist": 7,
+      "clarity": 9,
+      "characters": 7
+    },
+    "total": 37,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Santa, kenapa seluruh jalan tertimbun salju?!\nSanta: Suratmu bilang, \"Tolong beri banyak salju.\"\nMax: Maksudku cuma libur sekolah satu hari!\nSanta: Ho ho ho! Nah, sekarang jadi libur sebulan.\nDad: Panggangan barbekyu-ku terkubur! Rumputnya si Brad malah bersih!\nMax: Santa, batalkan ini. Aku bayar pakai kue.\nSanta: Nggak bisa. Rusa kutubku terjebak di tumpukan saljumu.\nMax: Lalu siapa yang narik kereta salju malam ini?\nSanta: Pakai tanduk rusa ini, Rudolph Junior. Ho ho ho!",
+    "kenapa_lucu": "Lelucon ini memanfaatkan kiasan klasik 'hati-hati dengan apa yang kamu minta' yang sangat dipahami penonton Barat saat musim dingin. Reaksi ayah yang lebih peduli panggangan dan iri pada rumput Brad sangat khas bapak-bapak pinggiran kota, ditutup dengan Santa yang membalas Max dengan menjadikannya pengganti rusa kutub.",
+    "risiko": "-",
+    "saran": "Beri Max respons sarkastik atau negosiasi terakhir sebelum pasrah dipasangi tanduk agar sifat jenius tenangnya tetap menonjol.",
+    "lolos": true
+  }
+}
