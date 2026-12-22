@@ -1,0 +1,131 @@
+{
+  "title": "Token Listrik Pura-Pura Habis",
+  "topic": "Max pura-pura bilang token listrik habis dan menyewa Leo jadi petugas listrik, tapi Ibu membalikkannya jadi liburan tanpa WiFi",
+  "premise": "token listrik / WiFi rumah",
+  "winner": "mom",
+  "hook_text": "MAX PURA-PURA LISTRIK HABIS",
+  "comment_question": "TIM MAX ATAU TIM IBU?",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "max",
+        "leo",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Bu, token listrik habis. Gelap sampai tahun baru!",
+          "emotion": "neutral",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Oh ya? Terus kulkas kok masih nyala?",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Itu... sisa listrik doang. Leo, jelasin!",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {
+            "leo": "happy"
+          },
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Siap! Aku petugas listrik, dibayar pakai kue.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "pop",
+          "action": "jump",
+          "zoom": true,
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Leo! Itu rahasia perusahaan!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "shake"
+        },
+        {
+          "who": "mom",
+          "text": "Tenang. Ibu udah beli tokennya tadi pagi.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Tapi WiFi-nya Ibu matiin sampai tahun baru.",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "whoosh",
+          "react": {
+            "max": "sad",
+            "leo": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Bu, terus kami ngapain? Di luar hujan!",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "sfx": "slide_down",
+          "action": "fall"
+        },
+        {
+          "who": "mom",
+          "text": "Bagus. Resolusi Ibu: kalian hujan-hujanan. Yuk!",
+          "emotion": "smug",
+          "pose": "wave",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Pura-Pura Token Listrik Habis, Ibu Balas 😂 #shorts",
+    "description": "Max bayar Leo pakai kue buat bohongin Ibu, tapi Ibu selalu selangkah lebih maju. Tim Max atau tim Ibu? 👇\n\n#kartunlucu #kartun #lucu #keluarga #liburan #shorts",
+    "tags": [
+      "kartun lucu",
+      "kartun keluarga",
+      "komedi keluarga",
+      "lucu banget",
+      "liburan akhir tahun",
+      "tahun baru",
+      "token listrik",
+      "shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "-",
+    "kenapa_lucu": "Penonton Indonesia pasti relate sama drama token listrik bunyi tut-tut dan ancaman matiin WiFi. Plot twist Ibu yang sengaja matiin WiFi dan nyuruh hujan-hujanan sangat mencerminkan tipikal ibu-ibu lokal yang gregetan sama anak gadget.",
+    "risiko": "-",
+    "saran": "Tambahkan suara token listrik lowbatt di 2 detik pertama untuk memperkuat hook.",
+    "lolos": true
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "title": "Taruhan Resolusi Ayah",
+  "topic": "Ayah bertaruh nggak akan rebahan sampai tahun baru, tapi Max dan Biscuit menjebaknya sampai hukumannya jatuh tepat di pergantian tahun.",
+  "premise": "taruhan atau lomba (Ayah vs Max)",
+  "winner": "max",
+  "hook_text": "AYAH KALAH TARUHAN RESOLUSI",
+  "comment_question": "TIM MAX ATAU TIM AYAH?",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Yah, Ayah udah kalah taruhan.",
+          "emotion": "smug",
+          "pose": "point",
+          "action": "enter"
+        },
+        {
+          "who": "dad",
+          "text": "Kalah apa? Ayah nggak rebahan dari tadi pagi!",
+          "emotion": "angry",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Guk guk guk!",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "bark",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Kata Biscuit, kaki Ayah udah naik dari tadi.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Astaga! Ya udah, Ayah kalah. Hukumannya apa?",
+          "emotion": "sad",
+          "pose": "facepalm",
+          "sfx": "slide_down",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Gampang. Tahun depan, Ayah yang cuci piring.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Oh, tahun depan? Ya masih lama dong!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "sfx": "boing"
+        },
+        {
+          "who": "max",
+          "text": "Yah, tahun depan tinggal tiga menit lagi.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "gasp",
+          "react": {
+            "dad": "shocked",
+            "biscuit": "happy"
+          },
+          "zoom": true,
+          "action": "tremble"
+        },
+        {
+          "who": "max",
+          "text": "Dengar kembang apinya? Selamat mencuci, Yah!",
+          "emotion": "happy",
+          "pose": "wave",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "dad": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Taruhan Resolusi Ayah Kalah Sebelum Tahun Baru 😂 #shorts",
+    "description": "Ayah yakin banget resolusinya bakal berhasil, tapi Max dan Biscuit punya rencana lain di malam tahun baru. Tim Max atau tim Ayah? 👇\n\n#kartunlucu #kartun #lucu #keluarga #tahunbaru #shorts",
+    "tags": [
+      "kartun lucu",
+      "kartun keluarga",
+      "komedi keluarga",
+      "tahun baru",
+      "resolusi tahun baru",
+      "max attacks",
+      "video lucu",
+      "shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "-",
+    "kenapa_lucu": "Penonton Indonesia pasti relate dengan momen detik-detik pergantian tahun baru Masehi di mana orang sering iseng bikin taruhan kilat. Twist soal 'tahun depan tinggal tiga menit lagi' sukses membalikkan situasi dengan cerdas dan bikin Ayah kena jebakan betmen.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara terompet tahun baru yang kencang di detik terakhir untuk mempertegas punchline.",
+    "lolos": true
+  }
+}

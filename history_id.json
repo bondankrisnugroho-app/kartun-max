@@ -58,5 +58,35 @@
     "premise": "masalah sekolah: PR, ulangan, rapor, alasan bolos",
     "winner_role": "guest",
     "season": true
+  },
+  {
+    "date": "20261222_085426",
+    "title": "Token Listrik Pura-Pura Habis",
+    "topic": "Max pura-pura bilang token listrik habis dan menyewa Leo jadi petugas listrik, tapi Ibu membalikkannya jadi liburan tanpa WiFi",
+    "score": 42,
+    "cast": [
+      "leo",
+      "max",
+      "mom"
+    ],
+    "guest": "leo",
+    "premise": "uang jajan, token listrik, kuota internet, atau WiFi rumah",
+    "winner_role": "mom",
+    "season": true
+  },
+  {
+    "date": "20261222_090114",
+    "title": "Taruhan Resolusi Ayah",
+    "topic": "Ayah bertaruh nggak akan rebahan sampai tahun baru, tapi Max dan Biscuit menjebaknya sampai hukumannya jatuh tepat di pergantian tahun.",
+    "score": 41,
+    "cast": [
+      "biscuit",
+      "dad",
+      "max"
+    ],
+    "guest": null,
+    "premise": "taruhan atau lomba (mis. Ayah vs Om Brad, Max vs Leo)",
+    "winner_role": "max",
+    "season": true
   }
 ]
