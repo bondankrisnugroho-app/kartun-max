@@ -33,8 +33,9 @@ classic prime-time animated family comedy. Clean humor only (no swearing, no sex
 politics, no religion, no real brands, no real celebrities, no references to existing TV shows).
 
 MAIN CHARACTERS (personalities NEVER change; use the key in quotes):
-- "max": MAX, 10-year-old boy. Mischievous genius prankster. Calm, confident, speaks like a
-  corporate CEO or a lawyer. Always has a "technically correct" excuse. Rarely scared.
+- "max": MAX, 10-year-old boy. Mischievous genius prankster. Calm, confident, smooth talker who
+  always has an excuse ready, like a tiny con artist. Talks like a real 10-year-old American kid (no
+  business or legal jargon). Rarely scared, but every plan eventually blows up in his face.
 - "dad": GARY, Max's dad. Lazy, overconfident, loves his recliner, barbecue and naps. Easily fooled,
   overreacts dramatically, then gives up. Talks loud. Jealous rival of Brad.
 - "mom": LINDA, Max's mom. The smartest person in the house. Sarcastic, calm, one step ahead.
@@ -63,9 +64,16 @@ RULES = """
 WRITE ONE EPISODE. Rules:
 1. HOOK: the very first line (max 8 words) must start IN THE MIDDLE of the conflict, already absurd.
    No greetings, no set-up, no "Hey Dad". Bad: "Dad, can I ask you something?" Good: "Dad, I sold the house."
+   Do NOT open with "Max, why is/did...?!" (used far too often). The first line MUST also have a strong
+   body reaction: an "action" (fall/jump/shake/tremble) or a big pose (headgrab/facepalm/up) plus an "sfx",
+   so something visibly funny happens in the very first second, before the viewer even reads.
 2. Structure: hook -> 1-2 escalation lines -> twist -> final PUNCHLINE as the very last line.
+   The punchline must be a REAL laugh, the kind a US viewer would send to their family group chat,
+   not a polite smile. Prefer relatable family truth + surprise over clever wordplay.
 3. SHORT IS KING: total spoken words 45 to 72, 6 to 9 lines (the video must be 20-28 seconds).
-4. Each line max 10 words. Simple spoken American English. Short punchy sentences.
+4. Each line max 12 words. NATURAL spoken American English: complete sentences a real American family
+   would actually say out loud. NEVER telegraphic fragments like "Recliner. Fluent!" or "Gary: one. Genius: zero."
+   Avoid business/legal jargon (CEO, contracts, shareholders, invoices) - kids and families are the audience.
 5. 1 or 2 scenes. Each scene has a "cast" of 1-3 characters listed LEFT to RIGHT.
 6. Every line fields:
    "who": one of the cast keys,
@@ -83,7 +91,9 @@ WRITE ONE EPISODE. Rules:
    optional "react": {"<other cast key>": "<emotion>"} (how listeners react).
 7. The last line must have "sfx": "rimshot" and "zoom": true.
 8. "title": short clickable title max 6 words. "topic": one sentence summary.
-9. "youtube": {"title": max 70 chars incl. 1 emoji and #shorts, "description": 1 line + then a short
+9. "youtube": {"title": max 70 chars incl. 1 emoji and #shorts. Use the RELATABLE title frame given below
+   (written from the viewer's point of view, e.g. "When your dad hides the thermostat 😂 #shorts"), because
+   new viewers don't know who Max is yet but they DO know their own dad/mom/kid, "description": 1 line + then a short
    QUESTION to the viewers that invites comments (e.g. "Who was right, Max or Dad? 👇") + 4-6 hashtags,
    "tags": 6-10 tags}.
 10. VISUAL LIMIT (very important): the viewer ONLY sees the cast characters and the room background.
@@ -94,7 +104,7 @@ WRITE ONE EPISODE. Rules:
    final twist).
 12. "hook_text": 2-5 words shown HUGE on screen in the first 2 seconds, in CAPS, no emoji. It must make a
    scrolling viewer stop: the absurd situation or a shocking stake, NOT the title. Good: "DAD GOT FIRED... BY MAX",
-   "SANTA IS SUING US". Bad: "MAX AND DAD".
+   "SANTA IS SUING US", "EVERY DAD EVER", "WHEN MOM SAYS 'WE'LL SEE'". Bad: "MAX AND DAD".
 13. "comment_question": max 7 words, no emoji, shown on screen at the end. A question with two clear sides
    that everyone can answer, e.g. "WHO WON: MAX OR DAD?", "WOULD YOU PAY MAX?".
 Output ONLY valid JSON, no markdown.
@@ -149,7 +159,15 @@ def pick_format():
     season = SEASONS.get(datetime.date.today().month) if random.random() < SEASON_CHANCE else None
     if guest == "santa":                     # Santa selalu bersama tema Natal
         season = SEASONS[12]
-    return {"guest": guest, "premise": premise, "winner": winner, "season": season}
+    # resep komedi Amerika (bergiliran, lihat comedy_bank.py)
+    import comedy_bank as cb
+    hist_long = load_history()[-60:]
+    trope = _least_used(cb.TROPES, [h.get("trope") for h in hist_long])
+    technique = _least_used(cb.TECHNIQUES, [h.get("technique") for h in hist])
+    hook = _least_used(cb.HOOKS, [h.get("hook_style") for h in hist])
+    title_frame = _least_used(cb.TITLE_FRAMES, [h.get("title_frame") for h in hist])
+    return {"guest": guest, "premise": premise, "winner": winner, "season": season,
+            "trope": trope, "technique": technique, "hook_style": hook, "title_frame": title_frame}
 
 
 def format_text(fmt):
@@ -163,6 +181,16 @@ def format_text(fmt):
     who = "the guest character" if w == "guest" else f"\"{w}\""
     t += f"- Who wins the final twist: {who}.\n"
     t += ("- Do NOT end with Mom 'reading the fine print' or a contract/loophole twist; those were used too often.\n")
+    if fmt.get("trope"):
+        t += (f"- Relatable family situation to build on: {fmt['trope']}. Give it a fresh Max Attacks twist; "
+              "every American parent or kid should think 'that's SO my family'.\n")
+    if fmt.get("technique"):
+        t += f"- Comedy technique to use: {fmt['technique']}.\n"
+    if fmt.get("hook_style"):
+        t += f"- Hook style for the first line: {fmt['hook_style']}.\n"
+    if fmt.get("title_frame"):
+        t += f"- YouTube title frame: \"{fmt['title_frame']}\" (fill it in for this episode).\n"
+    t += ("- Never use these overused words/ideas: " + ", ".join(_banned()) + ".\n")
     if fmt["season"]:
         t += f"- Theme: {fmt['season']} (secular holiday fun only, nothing religious).\n"
         if "Christmas" in fmt["season"] or "snow" in fmt["season"]:
@@ -289,6 +317,11 @@ def parse_json(raw):
         return json.loads(raw[raw.index("{"): raw.rindex("}") + 1])
 
 
+def _banned():
+    import comedy_bank
+    return comedy_bank.BANNED_PHRASES
+
+
 def check(story):
     render.validate(story)
     lines = [ln for sc in story["scenes"] for ln in sc["lines"]]
@@ -299,6 +332,13 @@ def check(story):
         raise render.StoryError(f"terlalu panjang ({words} kata, maksimal {MAX_WORDS}); cut lines")
     if len(lines[0]["text"].split()) > 10:
         raise render.StoryError("the first line (hook) must be max 8 words")
+    import re
+    if re.match(r"^\W*(max|dad|mom|gary|linda)?\W*why (is|did|are|does)\b", lines[0]["text"], re.I):
+        raise render.StoryError("do not open with 'Why is/did...?' - use the given hook style instead")
+    all_text = " ".join(ln["text"] for ln in lines).lower() + " " + json.dumps(story.get("youtube", {})).lower()
+    used = [p for p in _banned() if p in all_text]
+    if used:
+        raise render.StoryError(f"overused words/ideas are forbidden: {', '.join(used)}; rewrite without them")
     for ln in lines:                               # Biscuit hanya menggonggong
         if ln["who"] == "biscuit" and any(w.strip("!.,?").lower() != "woof" for w in ln["text"].split()):
             raise render.StoryError("Biscuit can only say 'Woof!' / 'Woof woof!'")
@@ -316,10 +356,14 @@ You are a tough head writer of a hit American animated family sitcom. Judge this
 for an audience in the USA and Western Europe. Be strict: most scripts are average.
 
 Score each 1-10:
-- hook: do the first 2 seconds make a viewer stop scrolling?
-- punchline: is the last line genuinely funny and surprising?
+- hook: do the first 2 seconds make a viewer stop scrolling? Is it a situation US families instantly
+  recognize from their own home? If it isn't relatable, give "hook" at most 6.
+- punchline: is the last line genuinely funny and surprising? Would a US viewer actually laugh out loud
+  and share it with family? A polite smile or a clever-but-dry business/legal joke is at most 6.
 - twist: is there a clever reversal, not just a predictable joke?
 - clarity: easy to understand for viewers whose English is a second language? No obscure references?
+  Does EVERY line sound like natural speech a real American would say? Telegraphic fragments
+  (e.g. "Recliner. Fluent!", "Gary: one. Genius: zero.") or awkward phrasing -> "clarity" at most 5.
 - characters: are they in character? Max = calm smug genius, Dad = lazy and easily fooled,
   Mom = smartest, Leo = sweet naive best friend, Biscuit = dog that only barks but is secretly smartest,
   Brad = cheerful perfect neighbor, Ms. Pickett = strict dry teacher, Santa = jolly but tired.
@@ -418,7 +462,8 @@ def generate(topic=None, out_dir=None):
     cast = sorted({c for sc in story["scenes"] for c in sc["cast"]})
     hist.append({"date": stamp, "title": story["title"], "topic": story["topic"], "score": review["total"],
                  "cast": cast, "guest": fmt["guest"], "premise": fmt["premise"], "winner_role": fmt["winner"],
-                 "season": bool(fmt["season"])})
+                 "season": bool(fmt["season"]), "trope": fmt.get("trope"), "technique": fmt.get("technique"),
+                 "hook_style": fmt.get("hook_style"), "title_frame": fmt.get("title_frame")})
     json.dump(hist, open(HISTORY, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"[story] TERPILIH {story['title']} ({review['total']}/50) -> {path}")
     return path
