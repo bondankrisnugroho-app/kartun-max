@@ -88,5 +88,34 @@
     "premise": "taruhan atau lomba (mis. Ayah vs Om Brad, Max vs Leo)",
     "winner_role": "max",
     "season": true
+  },
+  {
+    "date": "20261223_114350",
+    "title": "Sembuh Pas Soal Pertama",
+    "topic": "Max pura-pura sakit supaya lolos ulangan, tapi Bu Pickett datang ke rumah dan membuatnya keceplosan sembuh.",
+    "score": 42,
+    "cast": [
+      "max",
+      "pickett"
+    ],
+    "guest": "pickett",
+    "premise": "prank yang jadi bumerang",
+    "winner_role": "guest",
+    "season": false
+  },
+  {
+    "date": "20261223_114759",
+    "title": "Biscuit Jadi Ketua RT",
+    "topic": "Biscuit terpilih jadi ketua RT, lalu memecat Max si sekretaris dan Ibu menyuruh Max menyapu satu komplek",
+    "score": 43,
+    "cast": [
+      "biscuit",
+      "max",
+      "mom"
+    ],
+    "guest": "biscuit",
+    "premise": "urusan tetangga dan kompleks perumahan",
+    "winner_role": "mom",
+    "season": false
   }
 ]

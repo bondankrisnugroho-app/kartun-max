@@ -1,0 +1,126 @@
+{
+  "title": "Biscuit Jadi Ketua RT",
+  "topic": "Biscuit terpilih jadi ketua RT, lalu memecat Max si sekretaris dan Ibu menyuruh Max menyapu satu komplek",
+  "premise": "urusan tetangga dan kompleks perumahan",
+  "winner": "mom",
+  "hook_text": "BISCUIT JADI KETUA RT",
+  "comment_question": "TIM MAX ATAU TIM BISCUIT?",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "max",
+        "biscuit",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Bu, Biscuit kepilih jadi ketua RT!",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "pop",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Hah? Kok bisa anjing jadi ketua RT?",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {
+            "max": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Satu komplek milih. Dia paling rajin ronda.",
+          "emotion": "smug",
+          "pose": "up",
+          "action": "enter"
+        },
+        {
+          "who": "max",
+          "text": "Aku sekretarisnya, jadi bebas kerja bakti Minggu.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Guk guk guk!",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "bark",
+          "action": "jump",
+          "react": {
+            "max": "shocked",
+            "mom": "smug"
+          }
+        },
+        {
+          "who": "mom",
+          "text": "Barusan dia bilang, sekretaris dipecat.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Dipecat?! Kok nggak ada rapat dulu?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "shake",
+          "zoom": true
+        },
+        {
+          "who": "mom",
+          "text": "Rapatnya udah tadi. Sekarang sapu satu komplek, Nak.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "biscuit": "happy",
+            "max": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Biscuit Jadi Ketua RT, Max Kena Kerja Bakti 😂 #shorts",
+    "description": "Max kira jadi sekretaris Biscuit itu enak, ternyata Ibu selangkah lebih maju. 😂 Tim Max atau tim Biscuit? 👇\n\n#kartunlucu #kartun #lucu #keluarga #komplek #shorts",
+    "tags": [
+      "kartun lucu",
+      "kartun keluarga",
+      "komedi keluarga",
+      "lucu banget",
+      "ketua RT",
+      "kerja bakti",
+      "anjing lucu",
+      "sitkom indonesia",
+      "shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 9,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 43,
+    "verdict": "LAYAK",
+    "terjemahan": "-",
+    "kenapa_lucu": "Penonton Indonesia pasti relate dengan birokrasi RT yang absurd tapi nyata, ditambah sifat Max yang selalu ingin curang malah kena batunya lewat anjingnya sendiri. Dialog penutup Ibu sangat pas menggambarkan tipe ibu-ibu Indonesia yang jago nge-skakmat anak pemalas.",
+    "risiko": "-",
+    "saran": "Tambahkan ekspresi muka Max yang panik banget pas denger Biscuit ngomong 'guk guk' biar punchline terakhir makin nampol.",
+    "lolos": true
+  }
+}

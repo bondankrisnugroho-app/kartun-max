@@ -1,0 +1,121 @@
+{
+  "title": "Sembuh Pas Soal Pertama",
+  "topic": "Max pura-pura sakit supaya lolos ulangan, tapi Bu Pickett datang ke rumah dan membuatnya keceplosan sembuh.",
+  "premise": "prank yang jadi bumerang",
+  "winner": "pickett",
+  "hook_text": "MAX SEKARAT PAS ULANGAN",
+  "comment_question": "TIM MAX ATAU BU PICKETT?",
+  "scenes": [
+    {
+      "bg": "bedroom",
+      "cast": [
+        "max",
+        "pickett"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Bu Pickett, aku sekarat. Ulangannya batal ya.",
+          "emotion": "sad",
+          "pose": "headgrab",
+          "action": "tremble"
+        },
+        {
+          "who": "pickett",
+          "text": "Wah, kasihan. Untung Ibu bawain ulangannya ke sini.",
+          "emotion": "neutral",
+          "pose": "point",
+          "sfx": "whoosh",
+          "action": "enter"
+        },
+        {
+          "who": "max",
+          "text": "Bu, orang sakit nggak boleh mikir keras!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "gasp",
+          "action": "shake",
+          "zoom": true
+        },
+        {
+          "who": "pickett",
+          "text": "Betul. Makanya Ibu bacain, kamu jawab sambil rebahan.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Tenggorokanku juga sakit, Bu. Nggak bisa ngomong.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "react": {
+            "pickett": "neutral"
+          },
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "Oke. Dua tambah dua berapa?",
+          "emotion": "neutral",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Empat! Eh... uhuk, uhuk.",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "pop",
+          "action": "jump",
+          "zoom": true,
+          "react": {
+            "pickett": "smug"
+          }
+        },
+        {
+          "who": "pickett",
+          "text": "Sembuh pas soal pertama. Sisa empat puluh soal, sambil berdiri.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Max Pura-pura Sakit, Bu Pickett Datang 😂 #shorts",
+    "description": "Max pura-pura sakit biar lolos ulangan, tapi Bu Pickett datang bawa soal ke kamarnya. Kamu pernah pura-pura sakit juga nggak? Tim Max atau Bu Pickett? 👇\n\n#kartunlucu #kartun #lucu #keluarga #sekolah #shorts",
+    "tags": [
+      "kartun lucu",
+      "kartun keluarga",
+      "komedi keluarga",
+      "pura-pura sakit",
+      "bu guru",
+      "ulangan sekolah",
+      "lucu banget",
+      "shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "-",
+    "kenapa_lucu": "Sangat relatable dengan pengalaman anak sekolah di Indonesia yang suka lebay pura-pura sakit demi menghindari ujian. Jebakan psikologis Bu Pickett dengan pertanyaan sepele 'dua tambah dua' langsung membongkar kebohongan Max secara instan dan memuaskan penonton.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara batuk yang dibuat-buat banget dan reaksi Max langsung membekap mulutnya sendiri setelah keceplosan agar komedi visualnya makin nendang.",
+    "lolos": true
+  }
+}
