@@ -517,5 +517,35 @@
     "premise": "a misunderstanding that snowballs",
     "winner_role": "guest",
     "season": true
+  },
+  {
+    "date": "20261223_024141",
+    "title": "Biscuit Locked Dad Outside",
+    "topic": "Max's plan to get Dad out of his recliner on Christmas Eve backfires when Biscuit locks Dad outside and hires Leo away with double cookies.",
+    "score": 41,
+    "cast": [
+      "biscuit",
+      "leo",
+      "max"
+    ],
+    "guest": "leo",
+    "premise": "a prank that backfires",
+    "winner_role": "biscuit",
+    "season": true
+  },
+  {
+    "date": "20261223_025144",
+    "title": "The Snowman Ate It",
+    "topic": "Max blames a snowman for his missing homework, and Mom sends him out to dig the driveway for it.",
+    "score": 42,
+    "cast": [
+      "leo",
+      "max",
+      "mom"
+    ],
+    "guest": null,
+    "premise": "school trouble or homework excuse",
+    "winner_role": "mom",
+    "season": true
   }
 ]

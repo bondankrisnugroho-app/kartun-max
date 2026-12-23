@@ -1,0 +1,133 @@
+{
+  "title": "The Snowman Ate It",
+  "topic": "Max blames a snowman for his missing homework, and Mom sends him out to dig the driveway for it.",
+  "premise": "school trouble or homework excuse",
+  "winner": "mom",
+  "hook_text": "A SNOWMAN ATE MY HOMEWORK",
+  "comment_question": "WHO WON: MAX OR MOM?",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "max",
+        "leo",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "A snowman ate my homework. Leo saw everything.",
+          "emotion": "neutral",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Yes! Max paid me three cookies to say that.",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Objection. Leo is clearly a confused witness.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "I believe you, sweetie. Let's go find that snowman.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "ding",
+          "react": {
+            "max": "shocked",
+            "leo": "happy"
+          },
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "max",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Mom, it's freezing. Snowmen don't even have stomachs.",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "tremble"
+        },
+        {
+          "who": "mom",
+          "text": "Then dig. Every snowdrift. Homework could be anywhere.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "I dug the whole driveway. Nothing!",
+          "emotion": "sad",
+          "pose": "shrug",
+          "action": "fall",
+          "sfx": "slide_down",
+          "zoom": true
+        },
+        {
+          "who": "mom",
+          "text": "I've had it since Monday. B-plus. Thanks for shoveling, honey.",
+          "emotion": "happy",
+          "pose": "wave",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "My Kid Blamed a Snowman for Homework 😂 #shorts #cartoon",
+    "description": "Max swears a snowman ate his homework. Mom has a plan. ⛄😂\n\nWho won, Max or Mom? 👇\n\n#cartoon #funny #animation #christmas #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "christmas cartoon",
+      "shorts",
+      "funny shorts",
+      "homework excuse"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Manusia salju memakan PR-ku. Leo melihat semuanya.\nLeo: Ya! Max membayarku tiga kue untuk bilang begitu.\nMax: Keberatan. Leo jelas saksi yang bingung.\nMom: Aku percaya padamu, sayang. Ayo kita cari manusia salju itu.\nMax: Ibu, ini dingin. Manusia salju bahkan tidak punya perut.\nMom: Kalau begitu gali. Setiap gundukan salju. PR bisa ada di mana saja.\nMax: Aku sudah menggali seluruh jalan masuk. Tidak ada apa-apa!\nMom: Aku sudah memegangnya sejak hari Senin. Nilai B-plus. Terima kasih sudah menyekop salju, sayang.",
+    "kenapa_lucu": "Premis klasik tentang anak yang mencoba membohongi orang tuanya berbalik menjadi bumerang ketika ibu mereka menggunakan trik kerja rodi terselubung untuk membersihkan salju halaman. Penonton Barat menyukai ironi situasional di mana pelaku kebohongan justru menjadi korban dari kejahatannya sendiri tanpa kekerasan.",
+    "risiko": "-",
+    "saran": "Percepat sedikit tempo dialog pertama agar langsung masuk ke inti konflik dalam waktu kurang dari 2 detik.",
+    "lolos": true
+  }
+}

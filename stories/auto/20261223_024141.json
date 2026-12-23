@@ -1,0 +1,123 @@
+{
+  "title": "Biscuit Locked Dad Outside",
+  "topic": "Max's plan to get Dad out of his recliner on Christmas Eve backfires when Biscuit locks Dad outside and hires Leo away with double cookies.",
+  "premise": "a prank that backfires",
+  "winner": "biscuit",
+  "hook_text": "DAD LOCKED OUT BY BISCUIT",
+  "comment_question": "WHO WON: MAX OR BISCUIT?",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "leo",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Leo! Why is Dad locked outside in the snow?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "You said get Dad out of his recliner.",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump"
+        },
+        {
+          "who": "max",
+          "text": "Yes! For ten minutes! Who locked the door?",
+          "emotion": "angry",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "bark",
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Biscuit says Dad stays out until he gets cookies.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "That's blackmail! Leo, you work for me!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "shake",
+          "zoom": true
+        },
+        {
+          "who": "leo",
+          "text": "Biscuit pays double cookies. I took the job.",
+          "emotion": "happy",
+          "pose": "wave",
+          "sfx": "ding",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "leo": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "My Dog Locked Dad Outside on Christmas Eve 😂 #shorts",
+    "description": "Max wanted Dad out of his recliner. Biscuit had a better plan. 😂\nWho won this Christmas heist, Max or Biscuit? 👇\n\n#cartoon #funny #christmas #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "christmas cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "funny dog"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 7,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Leo! Kenapa Ayah dikunci di luar di tengah salju?!\nLeo: Kamu bilang suruh Ayah bangun dari kursi nyantainya.\nMax: Ya! Cuma sepuluh menit! Siapa yang mengunci pintu?\nBiscuit: Guk guk!\nLeo: Kata Biscuit, Ayah harus tetap di luar sampai dia dapat kue.\nMax: Itu pemerasan! Leo, kamu bekerja untukku!\nLeo: Biscuit membayar dua kali lipat kue. Aku ambil pekerjaannya.\nBiscuit: Guk guk guk!",
+    "kenapa_lucu": "Premis komedi ini berpusat pada pengkhianatan pekerja oleh sahabat yang naif demi sogokan kue dari seekor anjing yang ternyata lebih licik. Penonton Barat menyukai humor absurd di mana hewan peliharaan memegang kendali atas dinamika keluarga secara diam-diam.",
+    "risiko": "-",
+    "saran": "Tambahkan aksi visual singkat saat Biscuit menggoyangkan sekantong kue untuk memperjelas suapannya.",
+    "lolos": true
+  }
+}
