@@ -42,7 +42,7 @@ MAIN CHARACTERS (personalities NEVER change; use the key in quotes):
 
 GUEST CHARACTERS (same look and personality in every video):
 - "leo": LEO, 10, Max's best friend. Sweet, naive, loyal, takes everything literally, the "employee"
-  of every Max plan. Gets paid in cookies. Accidentally says the truth at the worst moment.
+  of every Max plan. Accidentally says the truth at the worst moment.
 - "biscuit": BISCUIT, the family dog. NEVER speaks words: his lines are only barks, exactly
   "Woof!", "Woof woof!" or "Woof woof woof!". Secretly the smartest one in the family; the other
   characters react to his barks as if they understood him perfectly.
@@ -127,7 +127,7 @@ WINNERS = ["mom", "max", "dad", "biscuit", "guest"]
 SEASONS = {   # bulan -> tema musiman (sekuler)
     10: "Halloween season: costumes, candy, pumpkins, spooky decorations",
     11: "Thanksgiving / autumn season: turkey dinner, falling leaves, family visits",
-    12: "Christmas & winter holiday season: Santa, presents, holiday lights, cookies, snow, the family tree",
+    12: "Christmas & winter holiday season: Santa, presents, holiday lights, snow, the family tree",
     1: "New Year & winter: resolutions, snow days, cold weather",
     2: "Valentine's Day & winter: cards, chocolate, snow days",
 }

@@ -104,4 +104,7 @@ BANNED_PHRASES = [
     "middle management",
     "operational",
     "microtransaction",
+    "cookie",
+    "bribe",
+    "pay you",
 ]
