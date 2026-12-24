@@ -1,0 +1,125 @@
+{
+  "title": "Grandma Outranks Teachers",
+  "premise": "a prank that backfires",
+  "winner": "pickett",
+  "topic": "Max pranks his teacher by claiming Grandma canceled school, and Dad's confident grandma 'expertise' gets both of them assigned homework.",
+  "hook_text": "GRANDMA CANCELED SCHOOL?!",
+  "comment_question": "WHO WON: PICKETT OR GRANDMA?",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "max",
+        "pickett",
+        "dad"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Ms. Pickett?! Grandma said you were canceled!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "jump",
+          "zoom": true
+        },
+        {
+          "who": "pickett",
+          "text": "It's four in the afternoon, Maxwell, and you're wearing cake.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Ms. Pickett, I'm a grandma expert. Her rules beat school rules.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {
+            "pickett": "neutral"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Grandmas are the boss of teachers!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "boing",
+          "action": "jump"
+        },
+        {
+          "who": "dad",
+          "text": "Grandmas outrank everybody. Look it up. It's science.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "pickett",
+          "text": "How fascinating. Your mother invited me here, Gary.",
+          "emotion": "smug",
+          "pose": "idle",
+          "zoom": true,
+          "react": {
+            "dad": "shocked",
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "My own mother called the teacher on her grandson?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "crash",
+          "action": "fall"
+        },
+        {
+          "who": "pickett",
+          "text": "Correct. Grandmas outrank everyone, Gary. She assigned homework to you both.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "dad": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Dads be like 'I'm a grandma expert' 😂 #shorts",
+    "description": "Max said Grandma canceled school. Dad agreed. Ms. Pickett had a surprise. 😂\n\nWho won, Ms. Pickett or Grandma? 👇\n\n#cartoon #funny #animation #family #grandma #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "grandma",
+      "dads be like",
+      "teacher"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 7,
+      "twist": 8,
+      "clarity": 8,
+      "characters": 8
+    },
+    "total": 38,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Bu Pickett?! Nenek bilang Ibu sudah di-cancel!\nMs. Pickett: Ini jam empat sore, Maxwell, dan kamu belepotan kue.\nDad: Bu Pickett, aku ini pakar nenek. Peraturan ibu saya mengalahkan peraturan sekolah.\nMax: Nenek adalah bosnya guru!\nDad: Nenek punya kedudukan di atas segalanya. Cari saja. Itu sains.\nMs. Pickett: Menarik sekali. Ibumu yang mengundang saya ke sini, Gary.\nDad: Ibu kandungku sendiri memanggil guru ke rumah untuk cucunya sendiri?!\nMs. Pickett: Benar. Nenek memang di atas segalanya, Gary. Dia memberi kalian berdua PR.",
+    "kenapa_lucu": "Komedi ini berpusat pada dinamika keluarga klasik di mana Ayah yang sok tahu dan anak yang bebas aturan tiba-tiba dihancurkan oleh figur otoritas tertinggi di keluarga: sang Nenek. Penonton Barat, khususnya di AS dan Eropa, sangat relate dengan konsep 'ibu mertua atau nenek adalah bos yang sebenarnya' serta hukuman tak terduga berupa PR untuk si Ayah.",
+    "risiko": "-",
+    "saran": "Tambahkan visual reaksi panik dari Ayah saat mendengar kata 'PR' untuk memperkuat komedi fisiknya.",
+    "lolos": true
+  }
+}

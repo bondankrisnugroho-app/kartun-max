@@ -1,0 +1,146 @@
+{
+  "title": "Mom Is Not Mad. Just Disappointed.",
+  "topic": "Max bets he can handle Mom's disappointed voice, cracks instantly, and Biscuit uses the same line on him.",
+  "premise": "a misunderstanding that snowballs",
+  "winner": "biscuit",
+  "hook_text": "NOT MAD. JUST DISAPPOINTED.",
+  "comment_question": "WHICH IS WORSE: YELLING OR DISAPPOINTED?",
+  "scenes": [
+    {
+      "bg": "xmas_kitchen",
+      "cast": [
+        "max",
+        "brad",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Bet I can survive Mom's disappointed voice, Brad!",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "boing",
+          "action": "jump"
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, nobody survives that! My lawn wilted once!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Max, I'm not mad about Santa's cookies. Just disappointed.",
+          "emotion": "sad",
+          "pose": "hips",
+          "action": "enter",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "I won't cry. I'm fine. I'm sorry! Please yell!",
+          "emotion": "sad",
+          "pose": "headgrab",
+          "action": "tremble",
+          "sfx": "slide_down",
+          "react": {
+            "brad": "shocked"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "max",
+        "brad",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "bark",
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "He says he ate Santa's cookies. You confessed for nothing!",
+          "emotion": "shocked",
+          "pose": "point",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Her voice made me say things!",
+          "emotion": "sad",
+          "pose": "shrug",
+          "action": "fall",
+          "sfx": "crash"
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "bark",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Biscuit's not mad, buddy. Just disappointed. Also, you're walking him.",
+          "emotion": "happy",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "biscuit": "smug"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "When your mom says 'I'm not mad, just disappointed' 😂 #shorts",
+    "description": "Max thought he could handle Mom's disappointed voice. Biscuit had other plans. 😂\n\nWhich is worse: getting yelled at or hearing 'I'm just disappointed'? 👇\n\n#cartoon #funny #animation #family #christmas #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "christmas cartoon",
+      "shorts",
+      "funny shorts",
+      "mom humor"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 7,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Bet I can survive Mom's disappointed voice, Brad!\nBrad: Buddy, nobody survives that! My lawn wilted once!\nMom: Max, I'm not mad about Santa's cookies. Just disappointed.\nMax: I won't cry. I'm fine. I'm sorry! Please yell!\nBiscuit: Woof woof woof!\nBrad: He says he ate Santa's cookies. You confessed for nothing!\nMax: Her voice made me say things!\nBiscuit: Woof woof!\nBrad: Biscuit's not mad, buddy. Just disappointed. Also, you're walking him.",
+    "kenapa_lucu": "Episode ini sangat relatable karena mengangkat trauma masa kecil yang universal di Barat: kalimat 'I'm not mad, just disappointed' dari orang tua yang jauh lebih menyakitkan daripada kemarahan biasa. Twist di akhir ketika anjing menggunakan taktik psikologis yang sama untuk menghukum Max sangat menghibur dan segar.",
+    "risiko": "-",
+    "saran": "Percepat sedikit tempo dialog di awal agar langsung masuk ke punchline pertama dalam waktu kurang dari 2 detik.",
+    "lolos": true
+  }
+}

@@ -547,5 +547,44 @@
     "premise": "school trouble or homework excuse",
     "winner_role": "mom",
     "season": true
+  },
+  {
+    "date": "20261224_025102",
+    "title": "Mom Is Not Mad. Just Disappointed.",
+    "topic": "Max bets he can handle Mom's disappointed voice, cracks instantly, and Biscuit uses the same line on him.",
+    "score": 41,
+    "cast": [
+      "biscuit",
+      "brad",
+      "max",
+      "mom"
+    ],
+    "guest": "brad",
+    "premise": "a misunderstanding that snowballs",
+    "winner_role": "biscuit",
+    "season": true,
+    "trope": "Mom says 'I'm not mad, I'm disappointed' and it's worse than yelling",
+    "technique": "SAY ONE THING, DO ANOTHER: a character swears they won't, then instantly does",
+    "hook_style": "BOLD CHALLENGE: a bet or dare in the first line ('Bet you can't last one hour without your phone.')",
+    "title_frame": "When your mom ..."
+  },
+  {
+    "date": "20261224_025527",
+    "title": "Grandma Outranks Teachers",
+    "topic": "Max pranks his teacher by claiming Grandma canceled school, and Dad's confident grandma 'expertise' gets both of them assigned homework.",
+    "score": 38,
+    "cast": [
+      "dad",
+      "max",
+      "pickett"
+    ],
+    "guest": "pickett",
+    "premise": "a prank that backfires",
+    "winner_role": "guest",
+    "season": false,
+    "trope": "grandma visiting and spoiling Max, breaking every house rule",
+    "technique": "THE CONFIDENT EXPERT: someone acts like a total expert and is completely wrong",
+    "hook_style": "CAUGHT RED-HANDED: open at the exact second someone gets caught, with a big reaction",
+    "title_frame": "Dads be like ..."
   }
 ]
