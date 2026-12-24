@@ -1,0 +1,126 @@
+{
+  "title": "Max Unplugged The Wi-Fi",
+  "topic": "Max cuts the Wi-Fi so Dad can't text him chores from the recliner, but Dad turns Brad into a human Wi-Fi and wins.",
+  "premise": "Max tries to get out of something (chores, bedtime, vegetables...)",
+  "winner": "dad",
+  "hook_text": "MAX KILLED THE WI-FI",
+  "comment_question": "WHO WON: MAX OR DAD?",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "dad",
+        "max",
+        "brad"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "I unplugged the Wi-Fi. Dad can't text chores.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "ding",
+          "action": "jump"
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, your dad texts you chores from the recliner?",
+          "emotion": "happy",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "No Wi-Fi?! How do I text Max chores?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "shake",
+          "zoom": true,
+          "react": {
+            "max": "smug"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Weird. Must be the snow. Guess no chores today.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Brad, you're my Wi-Fi now. Tell Max to shovel.",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "whoosh",
+          "action": null
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, honored! Max, shovel the driveway! Message delivered!",
+          "emotion": "happy",
+          "pose": "up",
+          "action": "jump",
+          "zoom": true,
+          "react": {
+            "max": "shocked",
+            "dad": "smug"
+          }
+        },
+        {
+          "who": "max",
+          "text": "I'm right here! Dad, just say it to me!",
+          "emotion": "shocked",
+          "pose": "facepalm",
+          "action": "fall",
+          "sfx": "slide_down"
+        },
+        {
+          "who": "dad",
+          "text": "Talk to my own son? Face to face? Like cavemen?",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "brad": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Nobody: ... Max: unplugs the Wi-Fi 😂 #shorts",
+    "description": "Max cut the Wi-Fi to dodge chores. Dad found a very Brad solution. 😂\n\nWho won, Max or Dad? 👇\n\n#cartoon #funny #animation #family #christmas #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "christmas cartoon",
+      "wifi down",
+      "funny dad",
+      "shorts",
+      "funny shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 7,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Aku mencabut kabel Wi-Fi. Ayah tidak bisa mengirim pesan untuk menyuruh pekerjaan rumah.\nBrad: Kawan, ayahmu mengirim pesan pekerjaan rumah dari kursi malas?\nDad: Tidak ada Wi-Fi?! Bagaimana cara mengirim pesan pekerjaan rumah ke Max?!\nMax: Aneh. Pasti karena salju. Sepertinya tidak ada pekerjaan rumah hari ini.\nDad: Brad, sekarang kau adalah Wi-Fi-ku. Suruh Max menyekop salju.\nBrad: Kawan, suatu kehormatan! Max, sekop jalan masuk rumah! Pesan terkirim!\nMax: Aku ada tepat di sini! Ayah, katakan saja langsung padaku!\nDad: Berbicara dengan anakku sendiri? Tatap muka? Seperti manusia gua?",
+    "kenapa_lucu": "Lelucon ini menyoroti kebiasaan modern keluarga di Barat di mana komunikasi antar anggota keluarga di satu rumah sering bergantung pada gawai dan aplikasi alih-alih berbicara langsung. Penonton di AS dan Eropa Barat akan tertawa karena absurditas sang ayah yang menggunakan tetangga sebagai 'router Wi-Fi' manusia demi menghindari percakapan tatap muka secara langsung.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara 'loading' atau pesan terkirim dari suara Brad untuk memperkuat kesan lelucon teknologi.",
+    "lolos": true
+  }
+}

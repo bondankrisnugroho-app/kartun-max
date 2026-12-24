@@ -1,0 +1,131 @@
+{
+  "title": "The Blink Emergency",
+  "topic": "Dad treats a single blink in the family photo like a national disaster, and Max bets he can ruin the next shot, but Dad outsmarts him with reverse psychology.",
+  "premise": "a bet or competition (e.g. Dad vs Brad, Max vs Leo)",
+  "winner": "dad",
+  "hook_text": "ONE BLINK. TOTAL PANIC.",
+  "comment_question": "WHO WON: MAX OR DAD?",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Linda blinked again! This is a national emergency!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "tremble",
+          "zoom": true
+        },
+        {
+          "who": "mom",
+          "text": "Gary, it's a photo, not a moon landing.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "One blink and Grandma thinks we're ghosts!",
+          "emotion": "angry",
+          "pose": "up",
+          "action": "shake",
+          "react": {
+            "mom": "neutral"
+          }
+        },
+        {
+          "who": "max",
+          "text": "Bet you dishes for a week I can ruin it.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Ha! Go ahead. Ruin it. I dare you.",
+          "emotion": "smug",
+          "pose": "point",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Fine. Behold my best monster face!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "boing",
+          "action": "jump"
+        },
+        {
+          "who": "dad",
+          "text": "Perfect! Grandma loves weird. That's our card!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "ding",
+          "zoom": true,
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Wait, you wanted it ruined? That's cheating!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "crash",
+          "action": "fall"
+        },
+        {
+          "who": "dad",
+          "text": "Dishes tonight, son. Linda, hold on, I think I blinked.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "mom": "angry",
+            "max": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Mom vs Dad when the family photo takes 47 tries 😂 #shorts",
+    "description": "One blink. One bet. One very smug dad. 😂\n\nWho won, Max or Dad? Tell us your family photo disaster story 👇\n\n#shorts #cartoon #funny #familyphoto #animation #familycomedy",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "family photo",
+      "funny shorts",
+      "shorts",
+      "dad jokes"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 8
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Linda kedip lagi! Ini darurat nasional!\nMom: Gary, ini cuma foto keluarga, bukan pendaratan di bulan.\nDad: Sekali kedip saja Nenek bakal ngira kita ini hantu!\nMax: Taruhan cuci piring seminggu, aku bisa merusak foto ini.\nDad: Ha! Coba saja. Rusak sana. Siapa takut.\nMax: Oke. Lihat wajah monster terbaikku!\nDad: Sempurna! Nenek suka hal aneh. Ini foto kartu ucapan kita!\nMax: Tunggu, Ayah sengaja mau fotonya aneh? Curang banget!\nDad: Giliranmu cuci piring malam ini, Nak. Linda, tunggu, kayaknya tadi aku yang kedip.",
+    "kenapa_lucu": "Momen mengambil foto keluarga untuk kartu Natal yang selalu penuh drama dan gagal karena ada yang berkedip sangat relatable bagi keluarga di Barat. Leluconnya semakin lucu saat keisengan Max yang sok pintar justru dimanfaatkan Dad untuk mendapatkan kartu unik kesukaan Nenek, lalu ditutup dengan Dad yang mengulang masalah berkedip dari awal.",
+    "risiko": "-",
+    "saran": "Ekspresi monster Max bisa diperjelas lewat arahan visual yang konyol agar reaksi kaget dan puas Dad terlihat semakin kontras dan menggelitik penonton.",
+    "lolos": true
+  }
+}

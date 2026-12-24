@@ -586,5 +586,43 @@
     "technique": "THE CONFIDENT EXPERT: someone acts like a total expert and is completely wrong",
     "hook_style": "CAUGHT RED-HANDED: open at the exact second someone gets caught, with a big reaction",
     "title_frame": "Dads be like ..."
+  },
+  {
+    "date": "20261224_030827",
+    "title": "Max Unplugged The Wi-Fi",
+    "topic": "Max cuts the Wi-Fi so Dad can't text him chores from the recliner, but Dad turns Brad into a human Wi-Fi and wins.",
+    "score": 41,
+    "cast": [
+      "brad",
+      "dad",
+      "max"
+    ],
+    "guest": "brad",
+    "premise": "Max tries to get out of something (chores, bedtime, vegetables...)",
+    "winner_role": "dad",
+    "season": true,
+    "trope": "the Wi-Fi goes down and the family has to talk to each other",
+    "technique": "DRAMATIC IRONY: the viewer knows something a character doesn't",
+    "hook_style": "CONFESSION: the first line is a guilty confession that makes you need to know more",
+    "title_frame": "Nobody: ... Max: ..."
+  },
+  {
+    "date": "20261224_031544",
+    "title": "The Blink Emergency",
+    "topic": "Dad treats a single blink in the family photo like a national disaster, and Max bets he can ruin the next shot, but Dad outsmarts him with reverse psychology.",
+    "score": 41,
+    "cast": [
+      "dad",
+      "max",
+      "mom"
+    ],
+    "guest": null,
+    "premise": "a bet or competition (e.g. Dad vs Brad, Max vs Leo)",
+    "winner_role": "dad",
+    "season": false,
+    "trope": "the family group photo where someone always ruins it",
+    "technique": "ESCALATION: a tiny problem is treated like a world disaster, getting bigger each line",
+    "hook_style": "PANIC: a character opens already panicking about something tiny, with an action (fall/headgrab/tremble)",
+    "title_frame": "Mom vs Dad when ..."
   }
 ]
