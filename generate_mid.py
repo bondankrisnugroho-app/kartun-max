@@ -54,21 +54,36 @@ LANGUAGE: short spoken American English a German teenager understands. No puns, 
 """
 
 
-MAX_TOKENS = int(os.environ.get("MID_MAX_TOKENS", "24000"))      # naskah 3-4 menit jauh lebih panjang dari Shorts
+MAX_TOKENS = int(os.environ.get("MID_MAX_TOKENS", "30000"))      # termasuk token "berpikir" model
+BUDGET = float(os.environ.get("MID_BUDGET", "1.0"))              # batas biaya penulisan per video (US$)
+SPENT = {"usd": 0.0, "reasoning": True}
 
 
 def call(prompt, role, temperature):
-    """Penulis: Claude lewat OpenRouter dengan ruang jawaban lebih besar. Juri: tetap jalur lama (Gemini dulu)."""
+    """Penulis: Claude lewat OpenRouter, berpikir seperlunya. Juri: tetap jalur lama (Gemini dulu)."""
     key = os.environ.get("OPENROUTER_API_KEY")
     if role != "writer" or not key:
         return gs.call_gemini(prompt, os.environ.get("GEMINI_API_KEY"), temperature=temperature, role=role)
-    d = gs._post("https://openrouter.ai/api/v1/chat/completions",
-                 {"model": gs.OPENROUTER_MODEL, "temperature": min(temperature, 1.0), "max_tokens": MAX_TOKENS,
-                  "messages": [{"role": "system", "content": "You are a sitcom writer. Reply with valid JSON only, no markdown."},
-                               {"role": "user", "content": prompt}]},
-                 {"Authorization": f"Bearer {key}", "X-Title": "Max Attacks cartoon"})
+    if SPENT["usd"] >= BUDGET and not SPENT.get("wajib"):
+        raise RuntimeError(f"batas biaya US${BUDGET} per video tercapai")
+    body = {"model": gs.OPENROUTER_MODEL, "temperature": min(temperature, 1.0), "max_tokens": MAX_TOKENS, "usage": {"include": True},
+            "messages": [{"role": "system", "content": "You are a sitcom writer. Reply with valid JSON only, no markdown."},
+                         {"role": "user", "content": prompt}]}
+    if SPENT["reasoning"]:
+        body["reasoning"] = {"effort": "low"}
+    try:
+        d = gs._post("https://openrouter.ai/api/v1/chat/completions", body, {"Authorization": f"Bearer {key}", "X-Title": "Max Attacks cartoon"})
+    except urllib.error.HTTPError as e:
+        if e.code == 400 and SPENT["reasoning"]:                 # model tidak mengenal pengaturan ini -> ulangi tanpa itu
+            SPENT["reasoning"] = False
+            print("[mid] pengaturan reasoning ditolak, dilepas:", e.read()[:200])
+            return call(prompt, role, temperature)
+        raise
     c, u = d["choices"][0], d.get("usage") or {}
-    print(f"[mid] {gs.OPENROUTER_MODEL}: {u.get('completion_tokens')} token, selesai={c.get('finish_reason')}, biaya={u.get('cost')}")
+    SPENT["usd"] += float(u.get("cost") or 0)
+    think = (u.get("completion_tokens_details") or {}).get("reasoning_tokens")
+    print(f"[mid] {gs.OPENROUTER_MODEL}: {u.get('completion_tokens')} token (berpikir {think}), selesai={c.get('finish_reason')}, "
+          f"biaya sejauh ini US${SPENT['usd']:.2f}")
     return c["message"].get("content")
 
 
@@ -276,18 +291,85 @@ def check(ep):
         raise ValueError("; ".join(err))
 
 
-def write(rec, idea, out, notes="", old=None):
+def compact(ep):
+    """Buang kolom kosong supaya hemat token."""
+    out = {k: ep.get(k) for k in ("plant", "payoff", "answer_line", "comment_question")}
+    out["scenes"] = [{**{k: v for k, v in s.items() if k != "lines" and v}, "lines": [{k: v for k, v in l.items() if v not in (None, "", 0, 0.0, {}, [])}
+                                                                                    for l in s["lines"]]} for s in ep["scenes"]]
+    return out
+
+
+def write(rec, idea, out):
     p = BIBLE + STYLE + vb.VIEWER_NEEDS + FORMAT + f"""
 IDEA: {json.dumps(idea, ensure_ascii=False)}
 OUTLINE (keep scene order, bg and cast): {json.dumps(out, ensure_ascii=False)}
 COMEDY TECHNIQUE: {rec['technique']}
-Write the full script: {WORDS[0] + 40}-{WORDS[1] - 60} spoken words, {LINES[0] + 5}-{LINES[1] - 10} lines. First line: "{idea['first_line']}" (you may improve it, max 8 words).
+FORBIDDEN words: {", ".join(cb.BANNED_PHRASES)}.
+Write the full script: {WORDS[0] + 40}-{WORDS[1] - 60} spoken words, {LINES[0] + 5}-{LINES[1] - 15} lines. First line: "{idea['first_line']}" (you may improve it, max 8 words).
 Write "plant", "payoff" and "answer_line" word for word as they are spoken in your script.
 "comment_question": max 5 words, two clear sides.
-{"HERE IS THE CURRENT SCRIPT: " + json.dumps(old, ensure_ascii=False) if old else ""}
-{"THREE VIEWERS WATCHED IT. Fix every point, keep what they loved, do not add length: " + notes if notes else ""}
 Answer ONLY JSON: {{"plant": "...", "payoff": "...", "answer_line": "...", "comment_question": "...", "scenes": [...]}}"""
-    return ask(p, check, tries=4)
+
+    def shape(d):
+        if len(d["scenes"]) < 5 or not all(l["who"] and l["text"] for s in d["scenes"] for l in s["lines"]):
+            raise ValueError("every scene needs lines with who and text")
+        [d[k] for k in ("plant", "payoff", "answer_line")]
+    return repair(ask(p, shape))
+
+
+def revise(ep, problems):
+    """Minta AI mengganti baris yang bermasalah saja (murah), bukan menulis ulang semuanya."""
+    c, n = compact(ep), 0
+    listing = []
+    for si, s in enumerate(c["scenes"]):
+        listing.append(f"SCENE {si + 1} {json.dumps({k: v for k, v in s.items() if k != 'lines'}, ensure_ascii=False)}")
+        for l in s["lines"]:
+            n += 1
+            listing.append(f"{n}. {json.dumps(l, ensure_ascii=False)}")
+    p = BIBLE + STYLE + vb.VIEWER_NEEDS + FORMAT + f"""
+CURRENT SCRIPT ({words_of(ep)} spoken words, {n} lines). plant: {ep.get('plant')} | payoff: {ep.get('payoff')} | answer_line: {ep.get('answer_line')}
+{chr(10).join(listing)}
+
+FIX THIS, keep everything that works, change as few lines as possible (never more than 30):
+{problems}
+FORBIDDEN words: {", ".join(cb.BANNED_PHRASES)}. Keep the total between {WORDS[0]} and {WORDS[1]} spoken words.
+Answer ONLY JSON. Numbers refer to the list above. Every new line is a complete line object:
+{{"replace": [{{"n": 12, "line": {{...}}}}], "delete": [40], "insert_after": [{{"n": 20, "line": {{...}}}}],
+"plant": "...", "payoff": "...", "answer_line": "...", "comment_question": "max 5 words"}}"""
+
+    def ok(d):
+        for r in (d.get("replace") or []) + (d.get("insert_after") or []):
+            int(r["n"]), r["line"]["who"], r["line"]["text"]
+    d = ask(p, ok)
+    rep = {int(r["n"]): r["line"] for r in d.get("replace") or []}
+    ins, gone, n, new = {}, {int(x) for x in d.get("delete") or []}, 0, json.loads(json.dumps(c))
+    for r in d.get("insert_after") or []:
+        ins.setdefault(int(r["n"]), []).append(r["line"])
+    for s in new["scenes"]:
+        lines = []
+        for l in s["lines"]:
+            n += 1
+            if n not in gone:
+                lines.append(rep.get(n, l))
+            lines += ins.get(n, [])
+        s["lines"] = lines
+    new["scenes"] = [s for s in new["scenes"] if s["lines"]]
+    for k in ("plant", "payoff", "answer_line", "comment_question"):
+        new[k] = d.get(k) or new.get(k)
+    print(f"[mid] perbaikan: ganti {len(rep)}, hapus {len(gone)}, tambah {sum(map(len, ins.values()))} baris")
+    return new
+
+
+def repair(ep, tries=4):
+    for i in range(tries + 1):
+        try:
+            check(ep)
+            return ep
+        except (ValueError, KeyError, TypeError, AttributeError, render_mid.StoryError) as e:
+            print(f"[mid] pemeriksaan: {e}")
+            if i == tries:
+                raise RuntimeError(f"naskah belum lolos setelah {tries} perbaikan: {e}")
+            ep = revise(ep, str(e))
 
 
 # --------------------------------------------------------------- 5. panel penonton
@@ -356,6 +438,7 @@ def generate(topic=None, out_dir=None):
         raise SystemExit("Isi OPENROUTER_API_KEY atau GEMINI_API_KEY.")
     out_dir = out_dir or os.path.join(HERE, "episodes_mid")
     os.makedirs(out_dir, exist_ok=True)
+    SPENT["usd"] = 0.0
     rec = pick_recipe()
     print("[mid] resep:", {k: rec[k] for k in ("engine", "technique", "hook", "ending")})
     idea = pitch(rec, topic)
@@ -364,7 +447,7 @@ def generate(topic=None, out_dir=None):
     ep, notes = None, ""
     for rnd in range(ROUNDS + 1):
         try:
-            ep = write(rec, idea, out, notes, ep)
+            ep = repair(revise(ep, notes)) if notes else write(rec, idea, out)
             rv = panel(ep, idea)
         except RuntimeError as e:
             if best is None:
@@ -376,11 +459,20 @@ def generate(topic=None, out_dir=None):
             best = (json.loads(json.dumps(ep)), rv)
         if rv["skor"] >= 8.3 and rv["bertahan"] == 3:
             break
-        notes = json.dumps({"fixes": rv.get("fixes"), "viewers": rv["viewers"]}, ensure_ascii=False)
+        notes = ("Three viewers watched it. Fix every point, keep what they loved, do not add length: " +
+                 json.dumps({"fixes": rv.get("fixes"), "viewers": rv["viewers"]}, ensure_ascii=False))
     ep, rv = best
-    meta = metadata(ep, idea)
+    SPENT["wajib"] = True                                        # judul & thumbnail tetap dibuat walau batas biaya tercapai
+    try:
+        meta = metadata(ep, idea)
+    except RuntimeError as e:
+        print("[mid] metadata gagal, pakai bahan dari ide:", e)
+        meta = {"titles": [idea["title"]], "description": idea["topic"] + "\n\n#cartoon #comedy #family", "tags": ["family cartoon", "funny cartoon", "animated comedy"],
+                "thumbnails": [{"layout": "face_left", "hero": "dad", "hero_expr": "shocked", "text": idea["thumbnail_text"], "color": "blue"},
+                               {"layout": "face_right", "hero": "max", "hero_expr": "smug", "side": "dad", "side_expr": "sad", "text": idea["thumbnail_text"], "color": "red"}]}
+    SPENT["wajib"] = False
     rv["lolos"] = rv["skor"] >= MIN_PANEL and rv["bertahan"] >= 2
-    rv["kata"] = words_of(ep)
+    rv["kata"], rv["biaya_naskah_usd"] = words_of(ep), round(SPENT["usd"], 2)
     ep = {"title": meta["titles"][0], "topic": idea["topic"], "open_question": out["open_question"], **ep, "recipe": rec, "review": rv,
           "thumbnail_text": idea["thumbnail_text"], "thumbnails": meta["thumbnails"][:3],
           "youtube": {"title": meta["titles"][0], "alt_titles": meta["titles"][1:], "description": meta["description"], "tags": meta["tags"]}}
@@ -391,7 +483,7 @@ def generate(topic=None, out_dir=None):
     h.append({"date": stamp, "title": ep["title"], "topic": ep["topic"], "score": rv["skor"], "engine": rec["engine"], "trope": idea.get("trope"),
               "technique": rec["technique"], "hook": rec["hook"], "ending": rec["ending"]})
     json.dump(h, open(HISTORY, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"[mid] {ep['title']} -> {path}")
+    print(f"[mid] {ep['title']} -> {path} (biaya penulisan US${SPENT['usd']:.2f})")
     return path
 
 

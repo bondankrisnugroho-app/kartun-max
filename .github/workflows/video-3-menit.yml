@@ -74,7 +74,8 @@ jobs:
             --title "Video 3-4 menit $(TZ=Asia/Jakarta date +%Y-%m-%d) #${{ github.run_number }}" \
             --notes "Video 3-4 menit. Belum diposting." --repo "${{ github.repository }}"
 
-      - name: Simpan riwayat
+      - name: Simpan riwayat (juga kalau render gagal, supaya naskah berbayar tidak hilang)
+        if: always()
         run: |
           git config user.name "cartoon-bot"
           git config user.email "cartoon-bot@users.noreply.github.com"
