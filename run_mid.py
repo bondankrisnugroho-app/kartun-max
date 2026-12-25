@@ -7,6 +7,7 @@ Environment: OPENROUTER_API_KEY / GEMINI_API_KEY, TELEGRAM_BOT_TOKEN, TELEGRAM_C
 import json
 import os
 import shutil
+import subprocess
 
 import generate_mid
 import render_mid
@@ -49,8 +50,12 @@ def main():
         t = f"{base}_thumb{i}.jpg"
         if os.path.exists(t):
             telegram("sendPhoto", {"caption": f"Thumbnail {i} (pakai Uji & bandingkan di YouTube Studio)"}, {"photo": t})
-    if os.path.getsize(video) / 1e6 < 49:
-        telegram("sendVideo", {"caption": yt["title"], "supports_streaming": "true"}, {"video": video})
+    kirim, ket = video, yt["title"]
+    if os.path.getsize(video) / 1e6 >= 49:                # batas bot Telegram 50 MB -> kirim versi ringan untuk dicek
+        kirim, ket = "/tmp/pratinjau.mp4", yt["title"] + "\n(Versi ringan untuk dicek. Untuk YouTube, unduh yang asli di GitHub Releases.)"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", video, "-vf", "scale=1280:-2", "-c:v", "libx264", "-preset", "veryfast",
+                        "-crf", "27", "-maxrate", "1200k", "-bufsize", "2400k", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", kirim], check=True)
+    telegram("sendVideo", {"caption": ket, "supports_streaming": "true"}, {"video": kirim})
     print(f"[mid] selesai: {video}")
 
 
