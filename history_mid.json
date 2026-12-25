@@ -17,5 +17,16 @@
   "technique": "ESCALATION: a tiny problem is treated like a world disaster, getting bigger each line",
   "hook": "COUNTDOWN: something happens in minutes ('Your mother lands in one hour.')",
   "ending": "FULL CIRCLE: the last scene is the first scene again with the roles reversed"
+ },
+ {
+  "date": "20261225_132743",
+  "title": "Dad Said It Would Take Five Minutes",
+  "topic": "Gary insists on fixing the kitchen sink himself while the family waits for dinner, and every fix makes it worse.",
+  "score": 6.3,
+  "engine": "the_bet",
+  "trope": "Dad pretends he knows how to fix something and makes it worse. Announcement hook.",
+  "technique": "SAY ONE THING, DO ANOTHER: a character swears they won't, then instantly does",
+  "hook": "ANNOUNCEMENT: a parent announces something the family will regret ('Tonight, I am cooking.')",
+  "ending": "THE QUIET ONE: the character nobody suspected (Mom, Leo, Biscuit) ran the whole thing"
  }
 ]
