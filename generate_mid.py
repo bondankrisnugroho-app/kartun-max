@@ -29,11 +29,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 HISTORY = os.path.join(HERE, "history_mid.json")
 WORDS = (500, 680)                 # ~3-4 menit termasuk jeda
 LINES = (55, 95)
-MIN_PANEL = float(os.environ.get("MIN_PANEL", "7.0"))      # rata-rata 1-10
+MIN_PANEL = float(os.environ.get("MIN_PANEL", "7.3"))      # rata-rata 1-10
 ROUNDS = int(os.environ.get("REWRITES", "2"))
+DRAFTS = int(os.environ.get("DRAFTS", "2"))
+NOTES = "Three viewers watched it. Fix every point, keep what they loved, do not add length: "
 # Pola "Max membuka usaha" dipakai di hampir semua episode lama -> dilarang di judul & topik.
 BUSINESS = re.compile(r"\b(sells?|selling|sold|charges?|charging|bills?|business|company|compan\w+|agency|inc|startup|launch\w*|customers?|"
                       r"subscription|fees?|rents? out|premium|package)\b", re.I)
+STIFF = re.compile(r"\b(I am|you are|it is|that is|he is|she is|we are|they are|do not|does not|did not|is not|are not|cannot|can not|will not|I will|I have (?!a|to|the|two|no|my)|"
+                   r"what is|who is|where is)\b(?=\s\w)", re.I)
 SLOW = re.compile(r"let me explain|how we got here|^(hi|hey|hello|good morning|so,? today|guys)\b", re.I)
 
 BIBLE = ge.BIBLE.replace("(8-10 minute episodes)", "(3-4 minute episodes)")
@@ -51,7 +55,20 @@ VOICE: Max is a calm, polite, frighteningly reasonable 10-year-old. He asks simp
 a CEO or a lawyer. Dad is proud, dramatic and lovable. Mom says less than everyone and is always right. Leo tells the truth by
 accident. Brad is sincerely nice, which is the problem.
 LANGUAGE: short spoken American English a German teenager understands. No puns, no idioms that need explaining.
+ALWAYS use contractions the way people talk: "I'm", "don't", "you're", "that's", "it's". "I am going" sounds like a robot.
+REAL TALK: people interrupt, dodge the question, answer something else, repeat one word back. A line that only reports information is dead.
+PLACES: kitchen, living_room, bedroom and backyard belong to Max's family ONLY. Brad's house can only be seen from outside (front_yard).
+OBJECTS: show an object only when the dialogue is about exactly that object. Never use one as a stand-in for something else.
 """
+
+_REF = json.load(open(os.path.join(HERE, "episodes_mid", "contoh_thermostat.json"), encoding="utf-8"))
+
+
+def reference():
+    """Naskah patokan mutu: dipakai penulis sebagai contoh ritme, dan juri sebagai ukuran nilai 8."""
+    return "\n".join(f"[{s['bg']}]\n" + "\n".join(f"{l['who']}: {l['text']}" + (f" <silence {l['beat']}s>" if l.get("beat") else "") for l in s["lines"])
+                     for s in _REF["scenes"])
+
 
 
 MAX_TOKENS = int(os.environ.get("MID_MAX_TOKENS", "30000"))      # termasuk token "berpikir" model
@@ -59,10 +76,10 @@ BUDGET = float(os.environ.get("MID_BUDGET", "1.0"))              # batas biaya p
 SPENT = {"usd": 0.0, "reasoning": True}
 
 
-def call(prompt, role, temperature):
+def call(prompt, role, temperature, effort="low"):
     """Penulis: Claude lewat OpenRouter, berpikir seperlunya. Juri: tetap jalur lama (Gemini dulu)."""
     key = os.environ.get("OPENROUTER_API_KEY")
-    if role != "writer" or not key:
+    if role not in ("writer", "panel") or not key:
         return gs.call_gemini(prompt, os.environ.get("GEMINI_API_KEY"), temperature=temperature, role=role)
     if SPENT["usd"] >= BUDGET and not SPENT.get("wajib"):
         raise RuntimeError(f"batas biaya US${BUDGET} per video tercapai")
@@ -70,14 +87,14 @@ def call(prompt, role, temperature):
             "messages": [{"role": "system", "content": "You are a sitcom writer. Reply with valid JSON only, no markdown."},
                          {"role": "user", "content": prompt}]}
     if SPENT["reasoning"]:
-        body["reasoning"] = {"effort": "low"}
+        body["reasoning"] = {"effort": effort}
     try:
         d = gs._post("https://openrouter.ai/api/v1/chat/completions", body, {"Authorization": f"Bearer {key}", "X-Title": "Max Attacks cartoon"})
     except urllib.error.HTTPError as e:
         if e.code == 400 and SPENT["reasoning"]:                 # model tidak mengenal pengaturan ini -> ulangi tanpa itu
             SPENT["reasoning"] = False
             print("[mid] pengaturan reasoning ditolak, dilepas:", e.read()[:200])
-            return call(prompt, role, temperature)
+            return call(prompt, role, temperature, effort)
         raise
     c, u = d["choices"][0], d.get("usage") or {}
     SPENT["usd"] += float(u.get("cost") or 0)
@@ -87,11 +104,11 @@ def call(prompt, role, temperature):
     return c["message"].get("content")
 
 
-def ask(prompt, check=None, role="writer", temperature=1.0, tries=3):
+def ask(prompt, check=None, role="writer", temperature=1.0, tries=3, effort="low"):
     err = None
     for i in range(tries):
         try:
-            raw = call(prompt if not err else prompt + f"\n\nYour previous answer was rejected: {err}. Fix it.", role, temperature)
+            raw = call(prompt if not err else prompt + f"\n\nYour previous answer was rejected: {err}. Fix it.", role, temperature, effort)
             if not raw:
                 raise ValueError("empty answer; answer with the JSON only")
             d = gs.parse_json(raw)
@@ -183,7 +200,8 @@ ENDING SHAPE: {rec['ending']}
 Write the beat outline: 6 or 7 scenes, about 25-35 seconds each, at least 3 different locations, 2-4 characters per scene.
 - Scene 1 starts inside the problem. No flash-forward and no flashback.
 - Every scene changes the situation: new suspect, new object, new lie or a reversal. Never the same joke twice.
-- "plant": one innocent, TRUE sentence spoken in scene 1-3 that gives the answer away. "payoff": the line in the last two scenes that
+- The viewer must NOT know the answer early. No scene before the reveal may state or show it.
+- "plant": one innocent, TRUE sentence spoken in scene 1-4 that sounds like it means something else and only makes sense after the reveal. "payoff": the line in the last two scenes that
   makes the viewer remember it.
 - "answer_line": the line that answers the open question. It comes in the second-to-last scene or later.
 - The last scene is a very short tag (3-5 lines) with one extra laugh.
@@ -200,7 +218,7 @@ Answer ONLY JSON: {{"open_question": "...", "plant": "...", "payoff": "...", "an
             if s["bg"] not in render_mid.bgw.BACKGROUNDS or not 1 <= len(s["cast"]) <= 4:
                 raise ValueError(f"bad location or cast: {s['bg']} {s['cast']}")
         [o[k] for k in ("open_question", "plant", "payoff", "answer_line")]
-    return ask(p, ok)
+    return ask(p, ok, effort="medium")
 
 
 # --------------------------------------------------------------- 3. naskah
@@ -278,6 +296,13 @@ def check(ep):
     if dull > 8:
         err.append(f"{dull} lines in a row without a beat, object, action or zoom; max 7")
     blob = " ".join(l["text"] for l in ls).lower()
+    stiff = [l["text"] for l in ls if STIFF.search(l["text"])]
+    if len(stiff) > 4:
+        err.append(f"{len(stiff)} lines sound like a robot because they have no contractions; use I'm, don't, it's, you're. Fix all of: {stiff}")
+    brad_in = [i + 1 for i, s in enumerate(ep["scenes"]) if s["bg"] in ("living_room", "kitchen", "bedroom") and set(s["cast"]) & {"brad"} and
+               not set(s["cast"]) & {"dad", "mom"}]
+    if brad_in:
+        err.append(f"scene {brad_in}: this room is in Max's house, not Brad's; move it to front_yard or add Dad or Mom")
     bad = [b for b in cb.BANNED_PHRASES if b in blob]
     if bad:
         err.append("overused words: " + ", ".join(bad))
@@ -305,6 +330,9 @@ IDEA: {json.dumps(idea, ensure_ascii=False)}
 OUTLINE (keep scene order, bg and cast): {json.dumps(out, ensure_ascii=False)}
 COMEDY TECHNIQUE: {rec['technique']}
 FORBIDDEN words: {", ".join(cb.BANNED_PHRASES)}.
+QUALITY REFERENCE. Copy its rhythm, dodging, silences and how the clue pays off. Do NOT copy its topic, jokes or structure:
+{reference()}
+
 Write the full script: {WORDS[0] + 40}-{WORDS[1] - 60} spoken words, {LINES[0] + 5}-{LINES[1] - 15} lines. First line: "{idea['first_line']}" (you may improve it, max 8 words).
 Write "plant", "payoff" and "answer_line" word for word as they are spoken in your script.
 "comment_question": max 5 words, two clear sides.
@@ -380,8 +408,14 @@ def panel(ep, idea):
     p = "You are three real viewers, not writers and not polite:\n" + "\n".join(f"- {n}: {d}" for n, d in vb.PANEL) + vb.VIEWER_NEEDS + f"""
 You clicked "{idea['title']}". Watch the script line by line. For EACH viewer report the exact line where your thumb moves to leave
 (or 0 if you stay to the end), the one line that made you laugh out loud, and anything confusing, repeated, cruel or fake-sounding.
+Also report "guessed_line": the first line where you already knew the final answer (0 = you were surprised at the reveal).
+CALIBRATION: the script below called REFERENCE is an 8. Most scripts are a 5 or 6. Give 8 only if this one is as good, line by line.
+Give "real" 5 or less if the dialogue sounds translated or like characters reporting facts to each other.
+REFERENCE:
+{reference()}
+END OF REFERENCE
 Scores 1-10, 7 = I would watch another one, 9 = I send it to my family.
-Answer ONLY JSON: {{"viewers": [{{"name": "...", "leave_line": 0, "leave_why": "...", "best_line": 0, "problems": ["line N: ..."],
+Answer ONLY JSON: {{"viewers": [{{"name": "...", "leave_line": 0, "leave_why": "...", "guessed_line": 0, "best_line": 0, "problems": ["line N: ..."],
 "hook": n, "laugh": n, "real": n, "ending": n}}],
 "fixes": ["max 6 concrete rewrites, with line numbers"],
 "ringkasan": "4-5 kalimat bahasa Indonesia: alur cerita", "kenapa_lucu": "2-3 kalimat bahasa Indonesia",
@@ -393,9 +427,14 @@ SCRIPT:
         if len(d["viewers"]) < 3:
             raise ValueError("need all three viewers")
         [float(v[k]) for v in d["viewers"] for k in ("hook", "laugh", "real", "ending")]
-    r = ask(p, ok, role="judge", temperature=0.4)
+    r = ask(p, ok, role="panel", temperature=0.4)
     vs = r["viewers"]
     r["skor"] = round(sum(float(v[k]) for v in vs for k in ("hook", "laugh", "real", "ending")) / (4 * len(vs)), 1)
+    n = sum(len(s["lines"]) for s in ep["scenes"])
+    early = sum(0 < int(v.get("guessed_line") or 0) < 0.55 * n for v in vs)
+    if early >= 2:                                               # jawaban ketahuan terlalu cepat -> nilai dipotong
+        r["skor"] = round(r["skor"] - 1.5, 1)
+        r.setdefault("fixes", []).insert(0, "Two or more viewers knew the answer before the middle. Hide it: rewrite the lines that give it away.")
     r["bertahan"] = sum(int(v.get("leave_line") or 0) == 0 for v in vs)
     return r
 
@@ -445,22 +484,35 @@ def generate(topic=None, out_dir=None):
     out = outline(rec, idea)
     best = None
     ep, notes = None, ""
-    for rnd in range(ROUNDS + 1):
+    try:                                                         # dua naskah berbeda, lanjutkan yang lebih baik
+        cand = []
+        for i in range(DRAFTS):
+            e = write(rec, idea, out)
+            v = panel(e, idea)
+            print(f"[mid] naskah awal {i + 1}: {words_of(e)} kata, skor {v['skor']}/10, {v['bertahan']}/3 bertahan")
+            cand.append((e, v))
+    except RuntimeError as e:
+        if not cand:
+            raise
+        print("[mid] hanya satu naskah awal:", e)
+    best = max(cand, key=lambda x: (x[1]["skor"], x[1]["bertahan"]))
+    ep = best[0]
+    notes = NOTES + json.dumps({"fixes": best[1].get("fixes"), "viewers": best[1]["viewers"]}, ensure_ascii=False)
+    for rnd in range(ROUNDS if best[1]["skor"] < 8.0 or best[1]["bertahan"] < 3 else 0):
         try:
-            ep = repair(revise(ep, notes)) if notes else write(rec, idea, out)
+            ep = repair(revise(best[0], notes))
             rv = panel(ep, idea)
         except RuntimeError as e:
             if best is None:
                 raise
             print(f"[mid] tulis ulang gagal ({e}); pakai naskah terbaik sejauh ini")
             break
-        print(f"[mid] naskah {rnd + 1}: {words_of(ep)} kata, skor {rv['skor']}/10, {rv['bertahan']}/3 penonton bertahan")
+        print(f"[mid] perbaikan {rnd + 1}: {words_of(ep)} kata, skor {rv['skor']}/10, {rv['bertahan']}/3 penonton bertahan")
         if best is None or (rv["skor"], rv["bertahan"]) > (best[1]["skor"], best[1]["bertahan"]):
             best = (json.loads(json.dumps(ep)), rv)
-        if rv["skor"] >= 8.3 and rv["bertahan"] == 3:
+        if rv["skor"] >= 8.0 and rv["bertahan"] == 3:
             break
-        notes = ("Three viewers watched it. Fix every point, keep what they loved, do not add length: " +
-                 json.dumps({"fixes": rv.get("fixes"), "viewers": rv["viewers"]}, ensure_ascii=False))
+        notes = NOTES + json.dumps({"fixes": best[1].get("fixes"), "viewers": best[1]["viewers"]}, ensure_ascii=False)
     ep, rv = best
     SPENT["wajib"] = True                                        # judul & thumbnail tetap dibuat walau batas biaya tercapai
     try:

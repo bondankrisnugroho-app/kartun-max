@@ -116,7 +116,7 @@ Jalankan: GitHub > Actions > **Video 3-4 Menit** > Run workflow. Hasil dikirim k
 | `props.py` | 24 benda yang bisa tampil di layar |
 | `thumbs_mid.py` | 3 thumbnail dengan tata letak berbeda per video |
 
-Pengaturan (environment): `MIN_PANEL` skor minimal (7.0), `REWRITES` jumlah tulis ulang (2).
+Pengaturan (environment): `MIN_PANEL` skor minimal (7.3), `DRAFTS` naskah awal (2), `REWRITES` jumlah perbaikan (2), `MID_BUDGET` batas biaya penulisan per video (US$1).
 
 ## Isi folder
 - `characters.py`: 3 karakter tetap + 6 ekspresi + 5 pose + lip-sync

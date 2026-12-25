@@ -25,6 +25,8 @@ def make():
         return path, out
     for attempt in range(2):
         path = generate_mid.generate(os.environ.get("MID_TOPIC") or None)
+        if os.environ.get("MID_TEXT_ONLY") == "true":
+            return path, None
         out = os.path.join(OUT, os.path.basename(path).replace(".json", ".mp4"))
         try:
             render_mid.render(path, out)
@@ -37,6 +39,9 @@ def make():
 def main():
     os.makedirs(OUT, exist_ok=True)
     path, video = make()
+    if video is None:
+        print("[mid] mode naskah saja, tidak dirender:", path)
+        return
     ep = json.load(open(path, encoding="utf-8"))
     base = os.path.splitext(video)[0]
     shutil.copy(path, base + ".json")

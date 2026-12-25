@@ -12,6 +12,10 @@ on:
       file:
         description: "Render naskah yang sudah ada, mis. episodes_mid/contoh_thermostat.json (kosongkan = tulis baru)"
         required: false
+      naskah_saja:
+        description: "Hanya tulis naskah, tanpa render dan tanpa suara (murah)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -63,9 +67,11 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           MID_TOPIC: ${{ github.event.inputs.topic }}
           MID_FILE: ${{ github.event.inputs.file }}
+          MID_TEXT_ONLY: ${{ github.event.inputs.naskah_saja }}
         run: python run_mid.py
 
       - name: Terbitkan sebagai GitHub Release (link publik untuk vidIQ)
+        if: ${{ success() && github.event.inputs.naskah_saja != 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
