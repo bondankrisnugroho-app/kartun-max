@@ -15,6 +15,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 
 import comedy_bank as cb
 import generate_episode as ge
@@ -52,14 +54,45 @@ LANGUAGE: short spoken American English a German teenager understands. No puns, 
 """
 
 
+MAX_TOKENS = int(os.environ.get("MID_MAX_TOKENS", "24000"))      # naskah 3-4 menit jauh lebih panjang dari Shorts
+
+
+def call(prompt, role, temperature):
+    """Penulis: Claude lewat OpenRouter dengan ruang jawaban lebih besar. Juri: tetap jalur lama (Gemini dulu)."""
+    key = os.environ.get("OPENROUTER_API_KEY")
+    if role != "writer" or not key:
+        return gs.call_gemini(prompt, os.environ.get("GEMINI_API_KEY"), temperature=temperature, role=role)
+    d = gs._post("https://openrouter.ai/api/v1/chat/completions",
+                 {"model": gs.OPENROUTER_MODEL, "temperature": min(temperature, 1.0), "max_tokens": MAX_TOKENS,
+                  "messages": [{"role": "system", "content": "You are a sitcom writer. Reply with valid JSON only, no markdown."},
+                               {"role": "user", "content": prompt}]},
+                 {"Authorization": f"Bearer {key}", "X-Title": "Max Attacks cartoon"})
+    c, u = d["choices"][0], d.get("usage") or {}
+    print(f"[mid] {gs.OPENROUTER_MODEL}: {u.get('completion_tokens')} token, selesai={c.get('finish_reason')}, biaya={u.get('cost')}")
+    return c["message"].get("content")
+
+
 def ask(prompt, check=None, role="writer", temperature=1.0, tries=3):
-    def safe(d):
+    err = None
+    for i in range(tries):
         try:
+            raw = call(prompt if not err else prompt + f"\n\nYour previous answer was rejected: {err}. Fix it.", role, temperature)
+            if not raw:
+                raise ValueError("empty answer; answer with the JSON only")
+            d = gs.parse_json(raw)
             if check:
                 check(d)
-        except (AttributeError, IndexError) as e:           # jawaban AI bentuknya salah -> minta ulang, jangan berhenti
-            raise ValueError(f"wrong JSON shape: {e}")
-    return ge._ask(prompt, os.environ.get("GEMINI_API_KEY"), safe, tries=tries, temperature=temperature, role=role)
+            return d
+        except urllib.error.HTTPError as e:
+            msg = e.read()[:200]
+            print(f"[mid] OpenRouter HTTP {e.code} {msg!r}")
+            if e.code in (401, 402, 403):
+                raise RuntimeError(f"OpenRouter menolak (HTTP {e.code}): cek kunci atau saldo")
+            time.sleep(15)
+        except (ValueError, KeyError, TypeError, AttributeError, IndexError, OSError, render_mid.StoryError) as e:
+            err = str(e)[:1200]
+            print(f"[mid] percobaan {i + 1} ditolak: {err}")
+    raise RuntimeError(f"AI gagal memberi jawaban valid: {err}")
 
 
 def load_history():
@@ -172,6 +205,7 @@ LINE FIELDS
 SCENE FIELDS: "bg", "night": true|false, "cast", "props": [{"prop": "...", "text": "...", "x": 1330, "y": 250, "size": 150}] (on the wall,
 x 200-1750, y 150-420; optional, only if the story needs it), "lines".
 "biscuit" only says "Woof." or "Woof woof."
+Leave out every optional field you do not use (no nulls, no empty objects).
 """
 
 
