@@ -1,0 +1,138 @@
+{
+  "title": "Dad's Secret Snack Mystery",
+  "topic": "Dad's secret snacks vanish, Max blames Biscuit, and the lie grows until Dad turns it into a tip about Mom's stash.",
+  "premise": "a small lie that gets bigger and bigger",
+  "winner": "dad",
+  "hook_text": "DAD CALLED THE POLICE ON SNACKS",
+  "comment_question": "WHO HIDES SNACKS: MOM OR DAD?",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        "dad",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Call the police! Someone ate my secret snacks!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "crash",
+          "action": "fall",
+          "zoom": true
+        },
+        {
+          "who": "max",
+          "text": "It was Biscuit, Dad. He's been super stressed lately.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof!",
+          "emotion": "shocked",
+          "pose": "shrug",
+          "sfx": "bark",
+          "react": {
+            "dad": "angry"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "He says Mom made him. She hides snacks too.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Mom has a stash?! I'll get to the bottom of this!",
+          "emotion": "angry",
+          "pose": "point",
+          "action": "shake"
+        },
+        {
+          "who": "max",
+          "text": "The bottom drawer of the freezer. Behind the peas.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "react": {
+            "biscuit": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "angry",
+          "pose": "up",
+          "sfx": "bark",
+          "action": "jump",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "Wait, Biscuit says I ate mine sleepwalking?",
+          "emotion": "shocked",
+          "pose": "facepalm",
+          "sfx": "gasp",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Well, thanks for the tip on hers, son!",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": "exit",
+          "react": {
+            "max": "shocked",
+            "biscuit": "smug"
+          }
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "When your dad hides snacks from Mom 😂 #shorts",
+    "description": "Dad's secret snacks vanished and Max had a story ready. Dad had a better one. 😂\n\nWho hides snacks better in your house, Mom or Dad? 👇\n\n#cartoon #funny #family #animation #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "dad jokes",
+      "secret snacks",
+      "relatable"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 6,
+      "twist": 6,
+      "clarity": 8,
+      "characters": 7
+    },
+    "total": 34,
+    "verdict": "TIDAK LAYAK",
+    "terjemahan": "Dad: Panggil polisi! Seseorang memakan camilan rahasia saya!\nMax: Itu Biscuit, Ayah. Dia akhir-akhir ini sangat stres.\nBiscuit: Guk guk!\nMax: Dia bilang Ibu yang menyuruhnya. Ibu juga menyembunyikan camilan.\nDad: Ibu punya tempat penyimpanan?! Akan kutelusuri masalah ini sampai tuntas!\nMax: Laci paling bawah di freezer. Di belakang kacang polong.\nBiscuit: Guk guk guk!\nDad: Tunggu, Biscuit bilang aku memakan camilanku saat berjalan dalam tidur?\nDad: Yah, terima kasih atas petunjuk tentang camilannya, Nak!",
+    "kenapa_lucu": "Lelucon ini berputar pada dinamika keluarga klasik di mana anak dan anjing peliharaan seolah bersekongkol untuk menjebak orang tua. Penonton barat menyukai trope anjing yang 'berbicara' melalui penerjemahan cerdas sang anak untuk membongkar rahasia rumah tangga.",
+    "risiko": "-",
+    "saran": "Buat twist akhir yang lebih mengejutkan, misalnya ternyata Max dan Biscuit sengaja mengarahkan Ayah ke freezer agar Ayah menemukan tumpukan sayuran sehat, bukan camilan.",
+    "lolos": true
+  }
+}

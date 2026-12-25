@@ -1,0 +1,121 @@
+{
+  "title": "Dad Was Just Resting",
+  "topic": "Max grounds Dad for napping through Christmas Eve, then reveals Dad mumbled yes to a pony in his sleep.",
+  "premise": "a holiday or seasonal disaster",
+  "winner": "max",
+  "hook_text": "DAD GROUNDED BY HIS SON",
+  "comment_question": "WHO'S THE REAL PARENT?",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "dad",
+        "biscuit",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Gary, you're grounded for sleeping through Christmas Eve.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "crash",
+          "action": "shake",
+          "react": {
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "I wasn't sleeping! I was resting my eyes and watching the game!",
+          "emotion": "angry",
+          "pose": "up",
+          "action": "jump"
+        },
+        {
+          "who": "max",
+          "text": "Okay. Then you heard everything I asked you tonight.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Obviously! I heard every word! You can't prove anything!",
+          "emotion": "angry",
+          "pose": "point",
+          "react": {
+            "max": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "bark",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Biscuit says you said 'mm-hmm' eleven times. Even about the pony.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "zoom": true,
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "What pony?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "fall"
+        },
+        {
+          "who": "max",
+          "text": "The one in the garage. Relax, Dad, he's just resting his eyes.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "POV: Dad swears he was just resting his eyes 😂 #shorts",
+    "description": "Dad was NOT sleeping. Max has proof. And a pony. 😂\n\nWho's the real parent in your house? 👇\n\n#cartoon #funny #animation #familycomedy #christmas #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "christmas cartoon",
+      "dad humor",
+      "funny shorts",
+      "shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 42,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Gary, kamu dihukum karena tidur sepanjang Malam Natal.\nDad: Ayah nggak tidur! Ayah cuma mengistirahatkan mata sambil nonton pertandingan!\nMax: Oke. Berarti Ayah dengar semua yang aku tanyakan malam ini.\nDad: Jelas dong! Ayah dengar setiap kata! Kamu nggak bisa buktiin apa-apa!\nBiscuit: Guk guk guk!\nMax: Kata Biscuit, Ayah bilang 'he-eh' sebelas kali. Termasuk soal kuda poni itu.\nDad: Kuda poni apa?!\nMax: Yang ada di garasi. Santai, Yah, dia cuma lagi mengistirahatkan matanya.",
+    "kenapa_lucu": "Lelucon ini sangat relatable bagi keluarga di Barat di mana para ayah sering tertidur di sofa sambil berkilah hanya 'mengistirahatkan mata'. Kejutan bahwa sang anak memanfaatkan momen ketidaksadaran ayahnya untuk membeli kuda poni, lalu membalikkan alasan yang sama persis ('kudanya cuma istirahat mata'), memberikan punchline yang memuaskan dan lucu.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara ringkikan kuda samar-samar dari arah garasi tepat sebelum Max mengucapkan kalimat terakhir untuk memperkuat komedinya.",
+    "lolos": true
+  }
+}

@@ -624,5 +624,43 @@
     "technique": "ESCALATION: a tiny problem is treated like a world disaster, getting bigger each line",
     "hook_style": "PANIC: a character opens already panicking about something tiny, with an action (fall/headgrab/tremble)",
     "title_frame": "Mom vs Dad when ..."
+  },
+  {
+    "date": "20261225_024752",
+    "title": "Dad's Secret Snack Mystery",
+    "topic": "Dad's secret snacks vanish, Max blames Biscuit, and the lie grows until Dad turns it into a tip about Mom's stash.",
+    "score": 34,
+    "cast": [
+      "biscuit",
+      "dad",
+      "max"
+    ],
+    "guest": "biscuit",
+    "premise": "a small lie that gets bigger and bigger",
+    "winner_role": "dad",
+    "season": false,
+    "trope": "Max discovers the parents' secret snack stash",
+    "technique": "LITERAL MISUNDERSTANDING: someone (often Leo) takes an expression literally",
+    "hook_style": "WRONG REACTION: something big happens and a character reacts in the funniest wrong way",
+    "title_frame": "When your dad ..."
+  },
+  {
+    "date": "20261225_025321",
+    "title": "Dad Was Just Resting",
+    "topic": "Max grounds Dad for napping through Christmas Eve, then reveals Dad mumbled yes to a pony in his sleep.",
+    "score": 42,
+    "cast": [
+      "biscuit",
+      "dad",
+      "max"
+    ],
+    "guest": "biscuit",
+    "premise": "a holiday or seasonal disaster",
+    "winner_role": "max",
+    "season": true,
+    "trope": "Dad falls asleep on the couch but swears he was 'just resting his eyes' and watching the game",
+    "technique": "ROLE REVERSAL: the kid acts like the parent and the parent acts like the kid",
+    "hook_style": "SHOCKING STATEMENT: the first line is an absurd fact said calmly (e.g. 'Dad, I sold your recliner.')",
+    "title_frame": "POV: ..."
   }
 ]
