@@ -1,0 +1,1164 @@
+{
+ "title": "Mom Said Max Is Going to the Neighbors",
+ "topic": "Max thinks he is being sent to live next door and politely moves in on the neighbor's perfect couch.",
+ "open_question": "What did Mom really say about Max and Brad?",
+ "plant": "Brad, our lawn looks sad. Can Max come over this weekend?",
+ "payoff": "I heard it wrong. But your couch is still better.",
+ "answer_line": "Max, you are going to Brad's for the weekend to learn how to mow. Our lawn looks sad.",
+ "comment_question": "Would you move next door?",
+ "scenes": [
+  {
+   "bg": "kitchen",
+   "cast": [
+    "max",
+    "mom",
+    "biscuit"
+   ],
+   "lines": [
+    {
+     "who": "max",
+     "text": "Mom said I'm going to live with Brad.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "hold": {
+      "prop": "box",
+      "text": "MAX"
+     },
+     "beat": 0.6,
+     "beat_look": "mom",
+     "react": {},
+     "action": null,
+     "insert": null
+    },
+    {
+     "who": "mom",
+     "text": "Brad, our lawn looks sad. Can Max come over this weekend?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "insert": {
+      "prop": "phone",
+      "text": "BRAD"
+     },
+     "react": {},
+     "action": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "Okay. Thank you for telling me so calmly.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.8,
+     "beat_look": "max",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "mom",
+     "text": "You are welcome. Take a sweater.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "I already packed. I am very organized.",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "close",
+     "react": {
+      "mom": "neutral"
+     },
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "biscuit",
+     "text": "Woof?",
+     "emotion": "shocked",
+     "pose": "idle",
+     "shot": "close",
+     "sfx": "bark",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "Biscuit, you can visit. Brad has a fence with no holes.",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "two",
+     "beat": 1.0,
+     "beat_look": "mom",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "mom",
+     "text": "I will tell your father.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "action": "exit",
+     "react": {},
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    "max",
+    "leo",
+    "biscuit"
+   ],
+   "lines": [
+    {
+     "who": "max",
+     "text": "Leo, I need someone to carry my box. Strong, quiet, loyal.",
+     "emotion": "neutral",
+     "pose": "point",
+     "shot": "two",
+     "action": "enter",
+     "react": {},
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "leo",
+     "text": "I am two of those.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "I pay in snacks. Six now, six at Brad's.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "leo",
+     "text": "Why are you moving? Did your parents return you?",
+     "emotion": "sad",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.7,
+     "beat_look": "max",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "max",
+     "text": "Like a store? No. It is a fair trade.",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "Brad has a perfect lawn. We have a lawn that gives up.",
+     "emotion": "neutral",
+     "pose": "point",
+     "shot": "two",
+     "insert": {
+      "prop": "note",
+      "text": "LAWN: SAD"
+     },
+     "react": {},
+     "action": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "leo",
+     "text": "That is true. Your dad waters it with a coffee mug.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "He said it makes him feel close to nature.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.6,
+     "beat_look": "leo",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "leo",
+     "text": "Can I bring my own pillow? In case I am returned too?",
+     "emotion": "sad",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "Leo. Just lift the box.",
+     "emotion": "neutral",
+     "pose": "point",
+     "shot": "close",
+     "action": "shake",
+     "react": {},
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "biscuit",
+     "text": "Woof woof.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.5,
+     "beat_look": "biscuit",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "living_room",
+   "cast": [
+    "dad",
+    "max",
+    "mom"
+   ],
+   "lines": [
+    {
+     "who": "max",
+     "text": "Dad, thank you for ten good years.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "two",
+     "action": "enter",
+     "react": {},
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "dad",
+     "text": "Ten what? I am watching the game.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "May I keep the little pillow from your recliner?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.6,
+     "beat_look": "dad",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "dad",
+     "text": "Nobody touches the pillow. Why are you saying goodbye?",
+     "emotion": "shocked",
+     "pose": "point",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "I am going to Brad's. His couch is firmer.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "zoom": true,
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "dad",
+     "text": "Firmer? Mine is firm. It has character in the middle.",
+     "emotion": "angry",
+     "pose": "hips",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "Brad's couch has no crumbs. I asked.",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "close",
+     "hold": {
+      "prop": "sock",
+      "text": ""
+     },
+     "react": {},
+     "action": null,
+     "insert": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "dad",
+     "text": "Linda! Did you give our son to Brad?",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "two",
+     "action": "jump",
+     "react": {},
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "mom",
+     "text": "Mm-hm.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 1.1,
+     "beat_look": "mom",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "dad",
+     "text": "She said mm-hm.",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "Dad, it is okay. You can visit on Sundays.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.9,
+     "beat_look": "dad",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "dad",
+     "text": "I will not. I will not look at his lawn.",
+     "emotion": "sad",
+     "pose": "facepalm",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "front_yard",
+   "cast": [
+    "max",
+    "leo",
+    "brad"
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "This house is so shiny. Is the grass wet or happy?",
+     "emotion": "happy",
+     "pose": "point",
+     "shot": "wide",
+     "action": "enter",
+     "react": {},
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "Both. It is trained.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "brad",
+     "text": "Buddy! You are early! I am so happy!",
+     "emotion": "happy",
+     "pose": "wave",
+     "shot": "close",
+     "action": "jump",
+     "react": {},
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "Early means the plan is real. Leo, write that down.",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "two",
+     "insert": {
+      "prop": "sign",
+      "text": "WELCOME"
+     },
+     "react": {},
+     "action": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "leo",
+     "text": "I cannot write. I am carrying the box.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "brad",
+     "text": "I made a schedule. Mowing at eight.",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "He has a schedule for me already. He cares.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.7,
+     "beat_look": "max",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "living_room",
+   "cast": [
+    "brad",
+    "max",
+    "leo"
+   ],
+   "lines": [
+    {
+     "who": "max",
+     "text": "It is so quiet here. Nobody has dropped a sock.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "brad",
+     "text": "I fold them. Even before they are worn.",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "brad",
+     "text": "Buddy, here is a safety card and a green juice.",
+     "emotion": "happy",
+     "pose": "point",
+     "shot": "two",
+     "insert": {
+      "prop": "note",
+      "text": "SAFETY 1"
+     },
+     "react": {},
+     "action": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "It tastes like fresh grass and regret.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "hold": {
+      "prop": "broccoli",
+      "text": ""
+     },
+     "react": {},
+     "action": null,
+     "insert": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "brad",
+     "text": "Thank you! That is the goal.",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close",
+     "beat": 0.6,
+     "beat_look": "max",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "max",
+     "text": "I will sit here for a long time. Maybe years.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "leo",
+     "text": "He has a box and a bag of snacks.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close",
+     "zoom": true,
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "brad",
+     "text": "Oh. Buddy. Is everything okay at home?",
+     "emotion": "sad",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 1.2,
+     "beat_look": "max",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "max",
+     "text": "Leo, you are not getting the second six.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "two",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "leo",
+     "text": "I only said what you said.",
+     "emotion": "sad",
+     "pose": "shrug",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "backyard",
+   "cast": [
+    "dad",
+    "mom",
+    "max",
+    "brad"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "Max! Get your box. We are going home!",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "wide",
+     "action": "enter",
+     "react": {},
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "Dad, I am learning a skill. Please do not shout at the grill.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "dad",
+     "text": "Linda, say something! He thinks we gave him away!",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "two",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "mom",
+     "text": "Max, you are going to Brad's for the weekend to learn how to mow. Our lawn looks sad.",
+     "emotion": "neutral",
+     "pose": "hips",
+     "shot": "close",
+     "beat": 1.6,
+     "beat_look": "max",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "max",
+     "text": "Oh.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "dad",
+     "text": "Sad? My lawn is not sad. It is resting.",
+     "emotion": "sad",
+     "pose": "hips",
+     "shot": "close",
+     "insert": {
+      "prop": "trophy",
+      "text": "BEST LAWN"
+     },
+     "react": {},
+     "action": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "brad",
+     "text": "Buddy, it is a little sad. But I can help!",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close",
+     "beat": 0.8,
+     "beat_look": "dad",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "max",
+     "text": "I heard it wrong. But your couch is still better.",
+     "emotion": "smug",
+     "pose": "shrug",
+     "shot": "close",
+     "beat": 1.4,
+     "beat_look": "dad",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "dad",
+     "text": "Better than what? Say it slowly.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "action": "tremble",
+     "react": {},
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "mom",
+     "text": "Gary, breathe. Brad, he can stay until dinner.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "two",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "Can I still stay forever?",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.7,
+     "beat_look": "brad",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "brad",
+     "text": "Buddy, you are always welcome!",
+     "emotion": "happy",
+     "pose": "wave",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    }
+   ],
+   "props": []
+  },
+  {
+   "bg": "front_yard",
+   "cast": [
+    "max",
+    "dad",
+    "biscuit"
+   ],
+   "lines": [
+    {
+     "who": "max",
+     "text": "Next morning, Brad's lawn. I am here to mow.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "wide",
+     "hold": {
+      "prop": "box",
+      "text": "MOWING"
+     },
+     "react": {},
+     "action": null,
+     "insert": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "dad",
+     "text": "Max, wait. I packed too.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "action": "enter",
+     "react": {},
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "Dad. Is that a bag?",
+     "emotion": "shocked",
+     "pose": "point",
+     "shot": "close",
+     "beat": 0.7,
+     "beat_look": "dad",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "dad",
+     "text": "I want to learn too. Brad's couch is not that firm.",
+     "emotion": "sad",
+     "pose": "shrug",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "You have not even sat on it.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "dad",
+     "text": "I pressed my face on his window. Excellent springs.",
+     "emotion": "sad",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.9,
+     "beat_look": "max",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "max",
+     "text": "Dad, you can come. But you carry the box.",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "two",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "dad",
+     "text": "Fine. Do I get anything?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null,
+     "beat": 0.0,
+     "beat_look": null
+    },
+    {
+     "who": "max",
+     "text": "Six snacks now. Leo gets the second six.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.6,
+     "beat_look": "dad",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    },
+    {
+     "who": "biscuit",
+     "text": "Woof woof.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 1.2,
+     "beat_look": "biscuit",
+     "react": {},
+     "action": null,
+     "insert": null,
+     "hold": null
+    }
+   ],
+   "props": []
+  }
+ ],
+ "recipe": {
+  "engine": "wrong_conclusion",
+  "engine_text": "A character overhears half a sentence and believes something huge (they are moving, Dad is sick of Brad, Max is adopted by the neighbors). They act on it with total confidence.",
+  "question": "When will someone explain?",
+  "tropes": [
+   "Mom uses your full name and everyone freezes",
+   "Max's screen time runs out at the worst possible moment of his game",
+   "the dog gets better treatment than Dad",
+   "Mom cleans the whole house in a panic because guests are coming"
+  ],
+  "technique": "ESCALATION: a tiny problem is treated like a world disaster, getting bigger each line",
+  "hook": "COUNTDOWN: something happens in minutes ('Your mother lands in one hour.')",
+  "ending": "FULL CIRCLE: the last scene is the first scene again with the roles reversed"
+ },
+ "review": {
+  "viewers": [
+   {
+    "name": "Mike",
+    "leave_line": 0,
+    "leave_why": "stayed because the dad watering the lawn with a coffee mug and defending his lumpy couch hit way too close to home.",
+    "best_line": 25,
+    "problems": [
+     "line 42: 'fresh grass and regret' feels a bit writer-y for a kid, but funny enough to let slide"
+    ],
+    "hook": 8,
+    "laugh": 9,
+    "real": 9,
+    "ending": 9
+   },
+   {
+    "name": "Emma",
+    "leave_line": 0,
+    "leave_why": "stayed for the deadpan delivery and lack of loud screaming or over-explaining.",
+    "best_line": 56,
+    "problems": [
+     "line 61: unnecessary voiceover narration starting with 'Next morning, Brad's lawn' breaks the flow slightly."
+    ],
+    "hook": 7,
+    "laugh": 8,
+    "real": 8,
+    "ending": 8
+   },
+   {
+    "name": "Jonas",
+    "leave_line": 0,
+    "leave_why": "kept watching because the English is simple, clear, and doesn't rely on confusing idioms.",
+    "best_line": 15,
+    "problems": [
+     "line 25: 'character in the middle' took a second to get, but context made it funny."
+    ],
+    "hook": 8,
+    "laugh": 7,
+    "real": 8,
+    "ending": 8
+   }
+  ],
+  "fixes": [
+   "line 15: leo (happy): Your dad waters it with a chipped coffee mug. -> line 15: leo (happy): Your dad waters it with a stained coffee mug.",
+   "line 25: dad (angry): Firmer? Mine is firm. It has character in the middle. -> line 25: dad (angry): Firmer? Mine is firm. It has history in the middle.",
+   "line 42: max (neutral): It tastes like fresh grass and regret. -> line 42: max (neutral): It tastes like wet lawn clippings and punishment.",
+   "line 54: dad (sad): Sad? My lawn is not sad. It is resting. -> line 54: dad (sad): Sad? My lawn is not sad. It's sleeping in.",
+   "line 61: [front_yard] max (neutral): Next morning, Brad's lawn. I am here to mow. -> line 61: [front_yard] max (neutral): Next morning. Brad's lawn.",
+   "line 66: dad (sad): I pressed my face on his window. Excellent springs. -> line 66: dad (sad): I peeked through his window. Excellent springs."
+  ],
+  "ringkasan": "Max salah paham mengira ia akan diberikan kepada tetangganya, Brad, karena rumput rumahnya jelek. Ia berkemas dan pindah ke rumah Brad bersama temannya, Leo. Ayahnya akhirnya menyusul setelah kebingungan dikira membuang anak. Di akhir cerita, sang ayah justru ikut pindah ke rumah Brad demi mencoba sofa dan rumput tetangga.",
+  "kenapa_lucu": "Humor lahir dari logika anak kecil yang sangat literal menanggapi sindiran orang tua tentang rumput jelek. Sikap tenang Max menghadapi kepindahannya dipadukan dengan kepanikan sang ayah soal sofa dan rumput menciptakan komedi situasi yang kering.",
+  "risiko": "-",
+  "skor": 8.1,
+  "bertahan": 3,
+  "lolos": true,
+  "kata": 545,
+  "biaya_naskah_usd": 0.18
+ },
+ "thumbnail_text": "PACKED BAG",
+ "thumbnails": [
+  {
+   "layout": "face_left",
+   "hero": "max",
+   "side": null,
+   "hero_expr": "smug",
+   "side_expr": "shocked",
+   "prop": "box",
+   "prop_text": "MINE",
+   "text": "NEW HOME",
+   "color": "blue",
+   "bg": "front_yard"
+  },
+  {
+   "layout": "duel",
+   "hero": "max",
+   "side": "dad",
+   "hero_expr": "happy",
+   "side_expr": "shocked",
+   "prop": "key",
+   "prop_text": null,
+   "text": "HE CHOSE BRAD",
+   "color": "orange",
+   "bg": "living_room"
+  },
+  {
+   "layout": "tiny",
+   "hero": "brad",
+   "side": null,
+   "hero_expr": "shocked",
+   "side_expr": "shocked",
+   "prop": "sign",
+   "prop_text": "HOME",
+   "text": "UNINVITED GUEST",
+   "color": "green",
+   "bg": "backyard"
+  }
+ ],
+ "youtube": {
+  "title": "Mom Said Max Is Going to the Neighbors",
+  "alt_titles": [
+   "Moving In With the Neighbors Was His Idea",
+   "Boy Politely Moves Into Neighbor's House"
+  ],
+  "description": "A boy overhears half of his mom's sentence and calmly moves next door, convinced the neighbors are his new family.\nHe has already picked out the perfect couch, but something about this plan is not what it seems.\nWhat do you think Mom really said about Max and Brad?\n#sitcom #familycomedy #funnyfamily",
+  "tags": [
+   "family sitcom",
+   "funny misunderstanding",
+   "kid moves in with neighbor",
+   "neighbor comedy",
+   "overheard conversation comedy",
+   "sitcom episode",
+   "kid thinks he is being given away",
+   "funny family video",
+   "neighbor's perfect house",
+   "lawn mowing comedy",
+   "dad jealous of neighbor"
+  ]
+ }
+}
