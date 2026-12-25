@@ -99,6 +99,25 @@ python run_daily.py
 ```
 Hasilnya ada di folder `output/`. Butuh `ffmpeg` dan Python 3.10+.
 
+## Video 3-4 menit (baru)
+Terpisah dari Shorts dan episode 8-10 menit. Tokoh dan suaranya sama; `characters.py` tidak diubah.
+
+Jalankan: GitHub > Actions > **Video 3-4 Menit** > Run workflow. Hasil dikirim ke Telegram dan Releases, tidak diunggah otomatis.
+- Kolom `file` = `episodes_mid/contoh_thermostat.json` untuk merender naskah contoh dengan suara ElevenLabs.
+- Kolom `file` kosong = AI menulis cerita baru.
+- Jadwal Selasa/Kamis/Minggu belum aktif: hapus tanda `#` di `.github/workflows/video-3-menit.yml`.
+
+| File | Fungsi |
+|---|---|
+| `comedy_bank.py` | Bank komedi lama. Tetap dipakai: situasi keluarga, teknik, kata terlarang |
+| `viewer_bank.py` | Kebutuhan psikologis penonton, 10 mesin cerita, hook, ending, panel 3 penonton |
+| `generate_mid.py` | Ide > kerangka > naskah > pemeriksaan otomatis > panel > tulis ulang > metadata |
+| `render_mid.py` | Close-up, jeda reaksi, benda terlihat, tokoh lewat di belakang |
+| `props.py` | 24 benda yang bisa tampil di layar |
+| `thumbs_mid.py` | 3 thumbnail dengan tata letak berbeda per video |
+
+Pengaturan (environment): `MIN_PANEL` skor minimal (7.0), `REWRITES` jumlah tulis ulang (2).
+
 ## Isi folder
 - `characters.py`: 3 karakter tetap + 6 ekspresi + 5 pose + lip-sync
 - `backgrounds.py`: 4 latar: kitchen, living_room, backyard, bedroom

@@ -1,0 +1,365 @@
+"""
+Penulis VIDEO 3-4 MENIT. Urutannya sengaja seperti ruang penulis sitkom:
+
+  1. KEMASAN DULU : 8 ide (judul + thumbnail + hook), dipilih oleh AI yang berperan sebagai penonton
+  2. KERANGKA     : 6-7 adegan, satu pertanyaan ditahan sampai akhir, satu petunjuk jujur di awal
+  3. NASKAH       : ditulis dengan kamera, jeda, dan benda yang terlihat
+  4. PEMERIKSAAN  : aturan pasti (panjang, hook, pola lama, petunjuk terbayar) dicek oleh kode, bukan AI
+  5. PANEL        : tiga penonton (AS, Inggris, Jerman) menandai detik mereka akan pergi -> naskah ditulis ulang
+  6. PILIH        : naskah terbaik disimpan + ringkasan bahasa Indonesia
+
+Pemakaian:  python generate_mid.py ["topik opsional"]      Butuh OPENROUTER_API_KEY (atau GEMINI_API_KEY).
+"""
+import datetime
+import json
+import os
+import re
+import sys
+
+import comedy_bank as cb
+import generate_episode as ge
+import generate_story as gs
+import props
+import render_mid
+import viewer_bank as vb
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+HISTORY = os.path.join(HERE, "history_mid.json")
+WORDS = (500, 680)                 # ~3-4 menit termasuk jeda
+LINES = (55, 95)
+MIN_PANEL = float(os.environ.get("MIN_PANEL", "7.0"))      # rata-rata 1-10
+ROUNDS = int(os.environ.get("REWRITES", "2"))
+# Pola "Max membuka usaha" dipakai di hampir semua episode lama -> dilarang di judul & topik.
+BUSINESS = re.compile(r"\b(sells?|selling|sold|charges?|charging|bills?|business|company|compan\w+|agency|inc|startup|launch\w*|customers?|"
+                      r"subscription|fees?|rents? out|premium|package)\b", re.I)
+SLOW = re.compile(r"let me explain|how we got here|^(hi|hey|hello|good morning|so,? today|guys)\b", re.I)
+
+BIBLE = ge.BIBLE.replace("(8-10 minute episodes)", "(3-4 minute episodes)")
+# sifat Max disamakan dengan versi Shorts: anak kecil sungguhan, bukan direktur perusahaan
+BIBLE = BIBLE.replace("""- "max": MAX, 10. Mischievous genius prankster and tiny CEO. Calm, smug, speaks like a corporate lawyer.
+  Always has a "technically correct" excuse. Rarely scared.""", """- "max": MAX, 10. Mischievous genius prankster. Calm, smug, talks like a real 10-year-old who is too smart.
+  Always has an excuse ready. Rarely scared.""")
+BIBLE = BIBLE[:BIBLE.index("VISUAL LIMIT:")] + f"""
+WHAT CAN BE SEEN: the characters, the room, and these objects ONLY (use the exact key): {", ".join(sorted(props.PROPS))}.
+Objects that can carry a short text (max 10 characters): {", ".join(sorted(props.WITH_TEXT))}.
+Anything else must be talked about as off-screen.
+"""
+STYLE = """
+VOICE: Max is a calm, polite, frighteningly reasonable 10-year-old. He asks simple questions that ruin adults. He does NOT talk like
+a CEO or a lawyer. Dad is proud, dramatic and lovable. Mom says less than everyone and is always right. Leo tells the truth by
+accident. Brad is sincerely nice, which is the problem.
+LANGUAGE: short spoken American English a German teenager understands. No puns, no idioms that need explaining.
+"""
+
+
+def ask(prompt, check=None, role="writer", temperature=1.0, tries=3):
+    def safe(d):
+        try:
+            if check:
+                check(d)
+        except (AttributeError, IndexError) as e:           # jawaban AI bentuknya salah -> minta ulang, jangan berhenti
+            raise ValueError(f"wrong JSON shape: {e}")
+    return ge._ask(prompt, os.environ.get("GEMINI_API_KEY"), safe, tries=tries, temperature=temperature, role=role)
+
+
+def load_history():
+    try:
+        return json.load(open(HISTORY, encoding="utf-8"))
+    except FileNotFoundError:
+        return []
+
+
+def pick_recipe():
+    """Resep bergiliran: yang paling jarang dipakai keluar dulu."""
+    h = load_history()[-40:]
+    eng = gs._least_used([e[0] for e in vb.ENGINES], [x.get("engine") for x in h[-9:]])
+    e = next(x for x in vb.ENGINES if x[0] == eng)
+    tropes, used = [], [x.get("trope") for x in h]
+    for _ in range(4):
+        t = gs._least_used([x for x in cb.TROPES if x not in tropes], used)
+        tropes.append(t)
+    return {"engine": e[0], "engine_text": e[1], "question": e[2], "tropes": tropes,
+            "technique": gs._least_used(cb.TECHNIQUES, [x.get("technique") for x in h[-7:]]),
+            "hook": gs._least_used(vb.HOOKS_MID, [x.get("hook") for x in h[-5:]]),
+            "ending": gs._least_used(vb.ENDINGS, [x.get("ending") for x in h[-5:]])}
+
+
+# --------------------------------------------------------------- 1. kemasan
+def pitch(rec, topic):
+    past = [h["title"] + ": " + h["topic"] for h in (ge.load_history() + load_history())][-60:]
+    p = BIBLE + STYLE + vb.VIEWER_NEEDS + f"""
+Pitch 8 different episodes. PACKAGING FIRST: if the title and one picture do not make a stranger curious, the episode is worthless.
+RECIPE: story engine = {rec['engine_text']}
+Family truths to build on (use a different one for each pitch when possible): {json.dumps(rec['tropes'])}
+Hook shape: {rec['hook']}
+FORBIDDEN: Max selling, charging, renting, launching or running anything. No company, agency, fee or package.
+FORBIDDEN words: {", ".join(cb.BANNED_PHRASES)}.
+Title: 3-8 words, max 50 characters, no emoji, does not start with "Max", understandable to someone who never saw the show.
+Title style examples (style only): {json.dumps(vb.TITLE_SHAPES)}
+Thumbnail text: 2-4 words that ADD to the title and never repeat it.
+ALREADY MADE, do something different: {json.dumps(past, ensure_ascii=False)}
+{"THIS EPISODE'S TOPIC (all 8 pitches): " + topic if topic else ""}
+Answer ONLY JSON: {{"pitches": [{{"title": "...", "thumbnail_text": "...", "thumbnail_picture": "one face + one object",
+"first_line": "max 8 words", "trope": "...", "open_question": "...", "secret_answer": "the surprising final reveal",
+"topic": "one sentence"}}]}}"""
+
+    def ok(d):
+        good = [x for x in d["pitches"] if not BUSINESS.search(x["title"] + " " + x["topic"]) and len(x["title"]) <= 55
+                and not x["title"].lower().startswith("max") and len(x["first_line"].split()) <= 9]
+        if len(good) < 3:
+            raise ValueError("need at least 3 pitches without business schemes, title max 50 characters, first line max 8 words")
+        d["pitches"] = good
+    ps = ask(p, ok)["pitches"]
+    q = "You are three strangers:\n" + "\n".join(f"- {n}: {d}" for n, d in vb.PANEL) + """
+Your home feed shows these 8 videos from a channel you have never heard of. Score every pitch 1-10 on:
+click (would you really tap it?), home (is it exactly like a house you know?), guess (10 = you cannot guess the reveal, but it is fair).
+Be harsh; most videos get ignored. Answer ONLY JSON: {"ranking": [{"index": 0, "click": n, "home": n, "guess": n, "why": "..."}]}
+PITCHES: """ + json.dumps(list(enumerate(ps)), ensure_ascii=False)
+    try:
+        rk = ask(q, lambda d: [ps[int(r["index"])] for r in d["ranking"]], role="judge", temperature=0.4)["ranking"]
+        best = max(rk, key=lambda r: 2 * float(r["click"]) + float(r["home"]) + float(r["guess"]))
+        print("[mid] ide terpilih:", ps[int(best["index"])]["title"], best)
+        return ps[int(best["index"])]
+    except Exception as e:  # noqa
+        print("[mid] pemilihan ide gagal, pakai ide pertama:", e)
+        return ps[0]
+
+
+# --------------------------------------------------------------- 2. kerangka
+def outline(rec, idea):
+    p = BIBLE + STYLE + vb.VIEWER_NEEDS + f"""
+IDEA: {json.dumps(idea, ensure_ascii=False)}
+STORY ENGINE: {rec['engine_text']}
+COMEDY TECHNIQUE: {rec['technique']}
+ENDING SHAPE: {rec['ending']}
+Write the beat outline: 6 or 7 scenes, about 25-35 seconds each, at least 3 different locations, 2-4 characters per scene.
+- Scene 1 starts inside the problem. No flash-forward and no flashback.
+- Every scene changes the situation: new suspect, new object, new lie or a reversal. Never the same joke twice.
+- "plant": one innocent, TRUE sentence spoken in scene 1-3 that gives the answer away. "payoff": the line in the last two scenes that
+  makes the viewer remember it.
+- "answer_line": the line that answers the open question. It comes in the second-to-last scene or later.
+- The last scene is a very short tag (3-5 lines) with one extra laugh.
+Answer ONLY JSON: {{"open_question": "...", "plant": "...", "payoff": "...", "answer_line": "...",
+"scenes": [{{"bg": "...", "night": false, "cast": ["left to right"], "beat": "2 sentences", "new": "what changes", "objects": ["..."]}}]}}"""
+
+    def ok(o):
+        ge.fix_names(o["scenes"])
+        if not 5 <= len(o["scenes"]) <= 8:
+            raise ValueError("6 or 7 scenes")
+        if len({s["bg"] for s in o["scenes"]}) < 3:
+            raise ValueError("at least 3 different locations")
+        for s in o["scenes"]:
+            if s["bg"] not in render_mid.bgw.BACKGROUNDS or not 1 <= len(s["cast"]) <= 4:
+                raise ValueError(f"bad location or cast: {s['bg']} {s['cast']}")
+        [o[k] for k in ("open_question", "plant", "payoff", "answer_line")]
+    return ask(p, ok)
+
+
+# --------------------------------------------------------------- 3. naskah
+FORMAT = """
+LINE FIELDS
+"who", "text" (max 16 words), "emotion": neutral|happy|angry|shocked|sad|smug,
+"pose": idle|point|up|hips|shrug|wave|facepalm|headgrab, "react": {"<cast key>": "<emotion>"},
+"shot": close|two|wide  (close = the default for jokes, wide only for entrances and falls),
+"beat": seconds of silence AFTER the line, 0.4-1.7, and "beat_look": "<cast key>" = whose face we see in that silence.
+   Use 7-14 beats in the whole episode. The biggest one (1.3-1.7) comes right after the answer line.
+"insert": {"prop": "...", "text": "..."} = the object fills the screen after the line. 3-8 times in the whole episode.
+"hold": {"prop": "...", "text": "..."} = the speaker holds it for the rest of the scene.
+"gag": {"who": "biscuit", "prop": "pizza"} = someone NOT in the cast walks past behind the talk, ignored by everyone. 1-2 times.
+"action": jump|shake|fall|tremble|enter|exit (4-9 in the whole episode; "fall" max 2),
+"sfx": boing|rimshot|crash|whoosh|slide_down|slide_up|pop|ding|gasp|bark (max 1 rimshot in the whole episode),
+"zoom": true (max 5).
+SCENE FIELDS: "bg", "night": true|false, "cast", "props": [{"prop": "...", "text": "...", "x": 1330, "y": 250, "size": 150}] (on the wall,
+x 200-1750, y 150-420; optional, only if the story needs it), "lines".
+"biscuit" only says "Woof." or "Woof woof."
+"""
+
+
+def words_of(ep):
+    return sum(len(l["text"].split()) for s in ep["scenes"] for l in s["lines"] if l["who"] != "biscuit")
+
+
+def _norm(s):
+    return re.sub(r"[^a-z0-9 ]", "", s.lower()).strip()
+
+
+def check(ep):
+    """Aturan yang dicek KODE. Pesan error dikirim balik ke penulis."""
+    ge.fix_names(ep["scenes"])
+    render_mid.validate(ep)
+    ls = [l for s in ep["scenes"] for l in s["lines"]]
+    n, w = len(ls), words_of(ep)
+    err = []
+    if not WORDS[0] <= w <= WORDS[1]:
+        err.append(f"{w} spoken words; must be {WORDS[0]}-{WORDS[1]}")
+    if not LINES[0] <= n <= LINES[1]:
+        err.append(f"{n} lines; must be {LINES[0]}-{LINES[1]}")
+    if len(ls[0]["text"].split()) > 8:
+        err.append("the first line must be max 8 words")
+    if any(SLOW.search(l["text"]) for l in ls[:4]) or any("let me explain" in l["text"].lower() for l in ls):
+        err.append("no greeting, no set-up, no 'let me explain' flashback")
+    long = [l["text"] for l in ls if len(l["text"].split()) > 19]
+    if long:
+        err.append(f"too long to say in one breath: {long[:2]}")
+    text = [_norm(l["text"]) for l in ls]
+
+    def where(key):
+        k = _norm(ep.get(key, ""))
+        return next((i / n for i, t in enumerate(text) if k and (k in t or t in k and len(t) > 12)), None)
+    a, pl, pay = where("answer_line"), where("plant"), where("payoff")
+    if a is None or a < 0.68:
+        err.append("answer_line must appear word for word in the last third")
+    if pl is None or pl > 0.55:
+        err.append("plant must appear word for word in the first half")
+    if pay is None or pay < 0.65:
+        err.append("payoff must appear word for word near the end")
+    loud = sum(l["emotion"] in ("angry", "shocked") for l in ls) / n
+    if loud > 0.48:
+        err.append(f"{loud:.0%} of the lines are angry or shocked; keep it under 45% and let calm lines land")
+    for key, lo, hi in (("beat", 5, 20), ("insert", 2, 10)):
+        c = sum(bool(l.get(key)) for l in ls)
+        if not lo <= c <= hi:
+            err.append(f"{c} lines have '{key}'; use {lo}-{hi}")
+    if sum(l.get("sfx") == "rimshot" for l in ls) > 1:
+        err.append("only one rimshot")
+    dull = run = 0
+    for l in ls:                                       # terlalu lama tanpa perubahan gambar
+        run = 0 if any(l.get(k) for k in ("beat", "insert", "action", "gag", "zoom")) else run + 1
+        dull = max(dull, run)
+    if dull > 8:
+        err.append(f"{dull} lines in a row without a beat, object, action or zoom; max 7")
+    blob = " ".join(l["text"] for l in ls).lower()
+    bad = [b for b in cb.BANNED_PHRASES if b in blob]
+    if bad:
+        err.append("overused words: " + ", ".join(bad))
+    if len(BUSINESS.findall(blob)) > 2:
+        err.append("this turned into a business scheme again; keep it about the family")
+    for l in ls:
+        if l["who"] == "biscuit" and any(x.strip("!.,?").lower() != "woof" for x in l["text"].split()):
+            err.append("Biscuit only says Woof")
+            break
+    if err:
+        raise ValueError("; ".join(err))
+
+
+def write(rec, idea, out, notes="", old=None):
+    p = BIBLE + STYLE + vb.VIEWER_NEEDS + FORMAT + f"""
+IDEA: {json.dumps(idea, ensure_ascii=False)}
+OUTLINE (keep scene order, bg and cast): {json.dumps(out, ensure_ascii=False)}
+COMEDY TECHNIQUE: {rec['technique']}
+Write the full script: {WORDS[0] + 40}-{WORDS[1] - 60} spoken words, {LINES[0] + 5}-{LINES[1] - 10} lines. First line: "{idea['first_line']}" (you may improve it, max 8 words).
+Write "plant", "payoff" and "answer_line" word for word as they are spoken in your script.
+"comment_question": max 5 words, two clear sides.
+{"HERE IS THE CURRENT SCRIPT: " + json.dumps(old, ensure_ascii=False) if old else ""}
+{"THREE VIEWERS WATCHED IT. Fix every point, keep what they loved, do not add length: " + notes if notes else ""}
+Answer ONLY JSON: {{"plant": "...", "payoff": "...", "answer_line": "...", "comment_question": "...", "scenes": [...]}}"""
+    return ask(p, check, tries=4)
+
+
+# --------------------------------------------------------------- 5. panel penonton
+def panel(ep, idea):
+    num = "\n".join(f"{i + 1}. [{s['bg']}] {l['who']} ({l['emotion']}): {l['text']}" + (f"  <silence {l['beat']}s>" if l.get("beat") else "") +
+                    (f"  <object: {l['insert']['prop']} {l['insert'].get('text') or ''}>" if l.get("insert") else "")
+                    for i, (s, l) in enumerate((s, l) for s in ep["scenes"] for l in s["lines"]))
+    p = "You are three real viewers, not writers and not polite:\n" + "\n".join(f"- {n}: {d}" for n, d in vb.PANEL) + vb.VIEWER_NEEDS + f"""
+You clicked "{idea['title']}". Watch the script line by line. For EACH viewer report the exact line where your thumb moves to leave
+(or 0 if you stay to the end), the one line that made you laugh out loud, and anything confusing, repeated, cruel or fake-sounding.
+Scores 1-10, 7 = I would watch another one, 9 = I send it to my family.
+Answer ONLY JSON: {{"viewers": [{{"name": "...", "leave_line": 0, "leave_why": "...", "best_line": 0, "problems": ["line N: ..."],
+"hook": n, "laugh": n, "real": n, "ending": n}}],
+"fixes": ["max 6 concrete rewrites, with line numbers"],
+"ringkasan": "4-5 kalimat bahasa Indonesia: alur cerita", "kenapa_lucu": "2-3 kalimat bahasa Indonesia",
+"risiko": "bahasa Indonesia: hal yang bisa menyinggung/membingungkan, atau '-'"}}
+SCRIPT:
+{num}"""
+
+    def ok(d):
+        if len(d["viewers"]) < 3:
+            raise ValueError("need all three viewers")
+        [float(v[k]) for v in d["viewers"] for k in ("hook", "laugh", "real", "ending")]
+    r = ask(p, ok, role="judge", temperature=0.4)
+    vs = r["viewers"]
+    r["skor"] = round(sum(float(v[k]) for v in vs for k in ("hook", "laugh", "real", "ending")) / (4 * len(vs)), 1)
+    r["bertahan"] = sum(int(v.get("leave_line") or 0) == 0 for v in vs)
+    return r
+
+
+# --------------------------------------------------------------- 6. metadata
+def metadata(ep, idea):
+    chars = [k for k in render_mid.characters.CHARACTERS]
+    p = f"""You package YouTube videos for the USA and Europe. Episode idea: {json.dumps(idea, ensure_ascii=False)}
+Script answer (NEVER reveal it): {ep['answer_line']}
+Write:
+- "titles": 3 options, 3-8 words, max 50 characters, no emoji, no clickbait the episode does not deliver, not starting with "Max". Best first.
+- "description": line 1 = the situation in one sentence a stranger understands (this shows in search). Line 2 = one teasing sentence.
+  Line 3 = the comment question. Then exactly 3 hashtags. No list of characters.
+- "tags": 8-12 real search phrases.
+- "thumbnails": 3 DIFFERENT designs. "layout": face_left|face_right|tiny|duel (use 3 different ones), "hero" and "side" from {chars}
+  ("side" may be null, required for duel), "hero_expr"/"side_expr": neutral|happy|angry|shocked|sad|smug, "prop" from {sorted(props.PROPS)},
+  "prop_text" (max 6 characters or null), "text": 2-4 words that add to the title and never repeat it,
+  "color": blue|red|green|purple|orange|teal, "bg": a location key used in the episode ({sorted({s['bg'] for s in ep['scenes']})}).
+Answer ONLY JSON with those keys."""
+
+    def ok(d):
+        d["titles"] = [t for t in d["titles"] if len(t) <= 60 and not BUSINESS.search(t)]
+        if not d["titles"] or not d["thumbnails"]:
+            raise ValueError("titles max 50 characters without business words; 3 thumbnails")
+        for t in d["thumbnails"]:
+            if t.get("hero") not in chars or (t.get("side") and t["side"] not in chars) or (t.get("prop") and t["prop"] not in props.PROPS):
+                raise ValueError(f"unknown hero/side/prop in {t}")
+            if t.get("layout") == "duel" and not t.get("side"):
+                raise ValueError("duel needs a side character")
+            if len(t["text"].split()) > 4:
+                raise ValueError("thumbnail text max 4 words")
+            for k in ("hero_expr", "side_expr"):
+                if t.get(k) not in render_mid.characters.EXPRESSIONS:
+                    t[k] = "shocked"
+    return ask(p, ok)
+
+
+def generate(topic=None, out_dir=None):
+    if not gs.has_ai_key():
+        raise SystemExit("Isi OPENROUTER_API_KEY atau GEMINI_API_KEY.")
+    out_dir = out_dir or os.path.join(HERE, "episodes_mid")
+    os.makedirs(out_dir, exist_ok=True)
+    rec = pick_recipe()
+    print("[mid] resep:", {k: rec[k] for k in ("engine", "technique", "hook", "ending")})
+    idea = pitch(rec, topic)
+    out = outline(rec, idea)
+    best = None
+    ep, notes = None, ""
+    for rnd in range(ROUNDS + 1):
+        try:
+            ep = write(rec, idea, out, notes, ep)
+            rv = panel(ep, idea)
+        except RuntimeError as e:
+            if best is None:
+                raise
+            print(f"[mid] tulis ulang gagal ({e}); pakai naskah terbaik sejauh ini")
+            break
+        print(f"[mid] naskah {rnd + 1}: {words_of(ep)} kata, skor {rv['skor']}/10, {rv['bertahan']}/3 penonton bertahan")
+        if best is None or (rv["skor"], rv["bertahan"]) > (best[1]["skor"], best[1]["bertahan"]):
+            best = (json.loads(json.dumps(ep)), rv)
+        if rv["skor"] >= 8.3 and rv["bertahan"] == 3:
+            break
+        notes = json.dumps({"fixes": rv.get("fixes"), "viewers": rv["viewers"]}, ensure_ascii=False)
+    ep, rv = best
+    meta = metadata(ep, idea)
+    rv["lolos"] = rv["skor"] >= MIN_PANEL and rv["bertahan"] >= 2
+    rv["kata"] = words_of(ep)
+    ep = {"title": meta["titles"][0], "topic": idea["topic"], "open_question": out["open_question"], **ep, "recipe": rec, "review": rv,
+          "thumbnail_text": idea["thumbnail_text"], "thumbnails": meta["thumbnails"][:3],
+          "youtube": {"title": meta["titles"][0], "alt_titles": meta["titles"][1:], "description": meta["description"], "tags": meta["tags"]}}
+    stamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+    path = os.path.join(out_dir, f"mid_{stamp}.json")
+    json.dump(ep, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    h = load_history()
+    h.append({"date": stamp, "title": ep["title"], "topic": ep["topic"], "score": rv["skor"], "engine": rec["engine"], "trope": idea.get("trope"),
+              "technique": rec["technique"], "hook": rec["hook"], "ending": rec["ending"]})
+    json.dump(h, open(HISTORY, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"[mid] {ep['title']} -> {path}")
+    return path
+
+
+if __name__ == "__main__":
+    generate(" ".join(sys.argv[1:]) or None)

@@ -1,0 +1,840 @@
+{
+ "title": "Nobody Touches Dad's Thermostat",
+ "topic": "Dad finds the thermostat at 74 and interrogates the whole house, until he learns what he has been guarding for six years.",
+ "open_question": "Who touched the thermostat?",
+ "answer_line": "That's because it isn't connected to anything.",
+ "plant": "Gary, I have never once touched that thermostat.",
+ "payoff": "And I told you the truth. I never touch that one.",
+ "comment_question": "Who controls the heat?",
+ "scenes": [
+  {
+   "bg": "living_room",
+   "cast": [
+    "dad",
+    "max",
+    "mom"
+   ],
+   "props": [
+    {
+     "prop": "thermostat",
+     "text": "74°",
+     "x": 1330,
+     "y": 250,
+     "size": 150
+    }
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "Somebody touched my thermostat.",
+     "emotion": "angry",
+     "pose": "hips",
+     "sfx": "gasp",
+     "shot": "close",
+     "insert": {
+      "prop": "thermostat",
+      "text": "74°"
+     },
+     "react": {
+      "max": "shocked"
+     }
+    },
+    {
+     "who": "dad",
+     "text": "Seventy-four degrees. SEVENTY-FOUR! In January!",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "action": "shake",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Is that bad?",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "two"
+    },
+    {
+     "who": "dad",
+     "text": "Bad? Max, at seventy-four, we are heating the entire neighborhood!",
+     "emotion": "angry",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "It's a house, Gary. It's supposed to be warm.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "It's supposed to be SIXTY-EIGHT! Nobody leaves until I find out who did it!",
+     "emotion": "angry",
+     "pose": "point",
+     "action": "jump",
+     "sfx": "boing"
+    },
+    {
+     "who": "max",
+     "text": "Dad. We live here.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 1.0,
+     "beat_look": "dad",
+     "react": {
+      "dad": "neutral"
+     }
+    },
+    {
+     "who": "dad",
+     "text": "Then this could take a while.",
+     "emotion": "neutral",
+     "pose": "hips",
+     "shot": "close",
+     "beat": 0.4,
+     "beat_look": "mom",
+     "react": {
+      "mom": "smug"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    "dad",
+    "leo"
+   ],
+   "night": true,
+   "props": [],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "State your name.",
+     "emotion": "angry",
+     "pose": "idle",
+     "hold": {
+      "prop": "flashlight"
+     },
+     "shot": "wide",
+     "sfx": "pop"
+    },
+    {
+     "who": "leo",
+     "text": "Leo. You know me. You drove me to soccer yesterday.",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "I'll ask the questions! Were you cold last night, Leo?",
+     "emotion": "angry",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "A little. I wore two sweaters. And your jacket. And a towel.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "two"
+    },
+    {
+     "who": "dad",
+     "text": "Did you touch the thermostat?",
+     "emotion": "angry",
+     "pose": "idle",
+     "zoom": true
+    },
+    {
+     "who": "leo",
+     "text": "No, sir! You said if I ever touched it, we'd lose the house!",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "action": "tremble",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "And who did you tell that you were cold?",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "Just Max.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 1.0,
+     "beat_look": "leo",
+     "react": {}
+    },
+    {
+     "who": "leo",
+     "text": "Wait. Can I take that back?",
+     "emotion": "shocked",
+     "pose": "up",
+     "shot": "close",
+     "sfx": "slide_down"
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    "max",
+    "dad"
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "Your little friend talked.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "wide",
+     "action": "enter"
+    },
+    {
+     "who": "max",
+     "text": "Leo talks to the toaster, Dad.",
+     "emotion": "smug",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Where were you at two in the morning?",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "I'm ten. I was asleep. Where were YOU at two in the morning?",
+     "emotion": "neutral",
+     "pose": "hips",
+     "shot": "two"
+    },
+    {
+     "who": "dad",
+     "text": "In the hallway. Guarding it.",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Every night?",
+     "emotion": "shocked",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Since you were four.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close",
+     "beat": 1.1,
+     "beat_look": "max",
+     "react": {
+      "max": "neutral"
+     }
+    },
+    {
+     "who": "max",
+     "text": "So how did somebody get past you?",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "close",
+     "beat": 0.8,
+     "beat_look": "dad",
+     "react": {
+      "dad": "shocked"
+     }
+    },
+    {
+     "who": "dad",
+     "text": "I may have rested my eyes.",
+     "emotion": "sad",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "So the guard was asleep.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "two"
+    },
+    {
+     "who": "dad",
+     "text": "RESTING! MY! EYES!",
+     "emotion": "angry",
+     "pose": "up",
+     "action": "shake",
+     "sfx": "crash",
+     "zoom": true
+    },
+    {
+     "who": "max",
+     "text": "You don't need a suspect, Dad. You need a trap.",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "close",
+     "insert": {
+      "prop": "clock",
+      "text": "2:00 AM",
+      "sfx": "gasp"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    "mom",
+    "dad"
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "Linda. Sit down.",
+     "emotion": "angry",
+     "pose": "hips",
+     "shot": "wide"
+    },
+    {
+     "who": "mom",
+     "text": "I'm making your lunch, Gary.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "How convenient! Someone makes lunch. Someone gets hungry. Someone turns up the heat!",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "beat": 0.8,
+     "beat_look": "mom"
+    },
+    {
+     "who": "mom",
+     "text": "Those are three completely separate things.",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "You're awfully calm for a suspect.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "two"
+    },
+    {
+     "who": "mom",
+     "text": "I've been married to you for fifteen years. Calm is all I have left.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Then look me in the eyes and tell me you didn't touch that thermostat.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "Gary, I have never once touched that thermostat.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close",
+     "beat": 0.9,
+     "beat_look": "dad",
+     "react": {
+      "dad": "neutral"
+     }
+    },
+    {
+     "who": "dad",
+     "text": "I believe you. You're free to go.",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "This is my kitchen.",
+     "emotion": "neutral",
+     "pose": "facepalm",
+     "shot": "two",
+     "beat": 0.5,
+     "beat_look": "dad"
+    }
+   ]
+  },
+  {
+   "bg": "living_room",
+   "cast": [
+    "max",
+    "dad",
+    "brad"
+   ],
+   "night": true,
+   "props": [
+    {
+     "prop": "thermostat",
+     "text": "68°",
+     "x": 1330,
+     "y": 250,
+     "size": 150
+    }
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "Bells on the door. Flour on the floor. Tonight, nobody gets past me.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "wide",
+     "hold": {
+      "prop": "coffee",
+      "text": "#6"
+     },
+     "gag": {
+      "who": "biscuit",
+      "prop": "pizza"
+     }
+    },
+    {
+     "who": "max",
+     "text": "How much coffee did you drink?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "I can hear the fridge thinking, Max.",
+     "emotion": "shocked",
+     "pose": "idle",
+     "action": "tremble",
+     "shot": "close",
+     "beat": 0.8,
+     "beat_look": "max"
+    },
+    {
+     "who": "dad",
+     "text": "FREEZE!",
+     "emotion": "angry",
+     "pose": "up",
+     "action": "shake",
+     "sfx": "crash",
+     "shot": "close"
+    },
+    {
+     "who": "brad",
+     "text": "Hey, buddy! Your door was open! Ooh, it's so cozy in here!",
+     "emotion": "happy",
+     "pose": "wave",
+     "action": "enter"
+    },
+    {
+     "who": "dad",
+     "text": "Brad?! Why are you in my house at two in the morning?",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "close"
+    },
+    {
+     "who": "brad",
+     "text": "Morning run! I saw your flashlight and thought, Gary's finally exercising!",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close",
+     "react": {
+      "dad": "sad"
+     }
+    },
+    {
+     "who": "dad",
+     "text": "Did YOU touch my thermostat?",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "two"
+    },
+    {
+     "who": "brad",
+     "text": "No need, buddy! My house is always seventy-two.",
+     "emotion": "happy",
+     "pose": "hips",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Always? How?",
+     "emotion": "sad",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "brad",
+     "text": "I just think about it, and it happens.",
+     "emotion": "happy",
+     "pose": "shrug",
+     "shot": "close",
+     "beat": 0.7,
+     "beat_look": "dad",
+     "react": {
+      "dad": "sad"
+     }
+    },
+    {
+     "who": "max",
+     "text": "Uh, Dad? You might want to turn around.",
+     "emotion": "neutral",
+     "pose": "point",
+     "shot": "close",
+     "insert": {
+      "prop": "thermostat",
+      "text": "75°",
+      "sfx": "gasp"
+     },
+     "set": {
+      "thermostat": "75°"
+     }
+    },
+    {
+     "who": "dad",
+     "text": "IT WENT UP! We were ALL STANDING RIGHT HERE!",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "action": "fall",
+     "sfx": "crash"
+    }
+   ]
+  },
+  {
+   "bg": "living_room",
+   "cast": [
+    "max",
+    "mom",
+    "dad",
+    "brad"
+   ],
+   "props": [
+    {
+     "prop": "thermostat",
+     "text": "75°",
+     "x": 1330,
+     "y": 250,
+     "size": 150
+    }
+   ],
+   "lines": [
+    {
+     "who": "mom",
+     "text": "Why is there flour on my floor?",
+     "emotion": "angry",
+     "pose": "hips",
+     "action": "enter"
+    },
+    {
+     "who": "dad",
+     "text": "Linda, get back! The thermostat is haunted!",
+     "emotion": "shocked",
+     "pose": "up",
+     "action": "tremble",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "It's not haunted.",
+     "emotion": "neutral",
+     "pose": "facepalm",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "It moves by itself! I'm calling a plumber! Or a wizard! Or a plumber who's also a wizard!",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "close",
+     "react": {
+      "mom": "smug"
+     }
+    },
+    {
+     "who": "mom",
+     "text": "Gary. Honey. Push the button. Turn it down to sixty-eight.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Fine. There! Sixty-eight! Ha! I WIN!",
+     "emotion": "happy",
+     "pose": "up",
+     "sfx": "ding",
+     "set": {
+      "thermostat": "68°"
+     },
+     "insert": {
+      "prop": "thermostat",
+      "text": "68°"
+     },
+     "action": "jump"
+    },
+    {
+     "who": "mom",
+     "text": "Do you feel any colder?",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close",
+     "beat": 1.0,
+     "beat_look": "dad",
+     "react": {
+      "dad": "neutral"
+     }
+    },
+    {
+     "who": "dad",
+     "text": "No.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "That's because it isn't connected to anything.",
+     "emotion": "smug",
+     "pose": "shrug",
+     "shot": "close",
+     "sfx": "gasp",
+     "beat": 1.7,
+     "beat_look": "dad",
+     "react": {
+      "dad": "shocked",
+      "max": "neutral",
+      "brad": "neutral"
+     }
+    },
+    {
+     "who": "dad",
+     "text": "What do you mean, it isn't connected?",
+     "emotion": "shocked",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "I bought it at a toy store. The numbers are random.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "You looked me in the eyes!",
+     "emotion": "sad",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "And I told you the truth. I never touch that one.",
+     "emotion": "smug",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "I have guarded that wall for SIX YEARS!",
+     "emotion": "sad",
+     "pose": "headgrab",
+     "action": "tremble",
+     "shot": "close",
+     "zoom": true
+    },
+    {
+     "who": "mom",
+     "text": "And we have never been so warm.",
+     "emotion": "happy",
+     "pose": "hips",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Then where is the REAL one?",
+     "emotion": "angry",
+     "pose": "point",
+     "beat": 1.3,
+     "beat_wide": true,
+     "react": {
+      "max": "neutral",
+      "mom": "neutral",
+      "brad": "neutral"
+     },
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "I'm not supposed to say.",
+     "emotion": "sad",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "You KNEW?",
+     "emotion": "shocked",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Everybody knows, Dad.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "two"
+    },
+    {
+     "who": "dad",
+     "text": "That's not true! Brad doesn't know!",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "beat": 0.9,
+     "beat_look": "brad",
+     "react": {
+      "brad": "sad"
+     }
+    },
+    {
+     "who": "brad",
+     "text": "Buddy. Who do you think installed it?",
+     "emotion": "happy",
+     "pose": "shrug",
+     "shot": "close",
+     "zoom": true,
+     "sfx": "rimshot",
+     "beat": 0.9,
+     "beat_look": "dad",
+     "react": {
+      "dad": "shocked"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "living_room",
+   "cast": [
+    "dad",
+    "biscuit"
+   ],
+   "props": [
+    {
+     "prop": "thermostat",
+     "text": "71°",
+     "x": 1330,
+     "y": 250,
+     "size": 150
+    }
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "At least you're on my side, Biscuit.",
+     "emotion": "sad",
+     "pose": "idle",
+     "shot": "wide"
+    },
+    {
+     "who": "biscuit",
+     "text": "Woof.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.8,
+     "beat_look": "dad"
+    },
+    {
+     "who": "dad",
+     "text": "THE DOG KNOWS?!",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "action": "fall",
+     "sfx": "crash",
+     "beat": 0.6,
+     "beat_wide": true
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "Somebody Touched Dad's Thermostat",
+  "description": "Dad has guarded the thermostat every night for six years. Last night, someone got past him.\n\nEverybody in this house is a suspect. Even the dog.\n\nWho really controls the heat at your house? Tell us in the comments.\n\n#cartoon #comedy #family",
+  "tags": [
+   "dad thermostat",
+   "thermostat dad",
+   "family cartoon",
+   "funny cartoon",
+   "animated comedy",
+   "dads be like",
+   "dad vs family",
+   "cartoon for adults",
+   "clean comedy",
+   "max attacks"
+  ]
+ },
+ "thumbnails": [
+  {
+   "layout": "face_left",
+   "hero": "dad",
+   "hero_expr": "angry",
+   "prop": "thermostat",
+   "prop_text": "74°",
+   "text": "WHO TOUCHED IT?",
+   "color": "blue",
+   "bg": "living_room"
+  },
+  {
+   "layout": "face_right",
+   "hero": "max",
+   "hero_expr": "smug",
+   "side": "dad",
+   "side_expr": "sad",
+   "prop": "thermostat",
+   "prop_text": "99°",
+   "text": "HE'LL NEVER KNOW",
+   "color": "red",
+   "bg": "living_room"
+  },
+  {
+   "layout": "duel",
+   "hero": "dad",
+   "hero_expr": "shocked",
+   "side": "mom",
+   "side_expr": "smug",
+   "prop": "thermostat",
+   "prop_text": "68°",
+   "text": "TRUST NO ONE",
+   "color": "purple",
+   "bg": "living_room"
+  }
+ ]
+}
