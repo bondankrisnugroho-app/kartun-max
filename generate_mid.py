@@ -27,8 +27,8 @@ import viewer_bank as vb
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 HISTORY = os.path.join(HERE, "history_mid.json")
-WORDS = (500, 680)                 # ~3-4 menit termasuk jeda
-LINES = (55, 95)
+WORDS = (410, 600)                 # suara ElevenLabs lebih pelan: 533 kata = 3:45. Batas bawah rendah supaya tidak ada kalimat pengisi
+LINES = (50, 95)
 MIN_PANEL = float(os.environ.get("MIN_PANEL", "7.3"))      # rata-rata 1-10
 ROUNDS = int(os.environ.get("REWRITES", "2"))
 DRAFTS = int(os.environ.get("DRAFTS", "2"))
@@ -169,10 +169,11 @@ Answer ONLY JSON: {{"pitches": [{{"title": "...", "thumbnail_text": "...", "thum
 "topic": "one sentence"}}]}}"""
 
     def ok(d):
-        good = [x for x in d["pitches"] if not BUSINESS.search(x["title"] + " " + x["topic"]) and len(x["title"]) <= 55
+        old = {_norm(t) for t in vb.TITLE_SHAPES} | {_norm(h["title"]) for h in load_history() + ge.load_history()}
+        good = [x for x in d["pitches"] if _norm(x["title"]) not in old and not BUSINESS.search(x["title"] + " " + x["topic"]) and len(x["title"]) <= 55
                 and not x["title"].lower().startswith("max") and len(x["first_line"].split()) <= 9]
         if len(good) < 3:
-            raise ValueError("need at least 3 pitches without business schemes, title max 50 characters, first line max 8 words")
+            raise ValueError("need at least 3 pitches with NEW titles (never copy the style examples), without business schemes, title max 50 characters, first line max 8 words")
         d["pitches"] = good
     ps = ask(p, ok)["pitches"]
     q = "You are three strangers:\n" + "\n".join(f"- {n}: {d}" for n, d in vb.PANEL) + """
@@ -283,7 +284,7 @@ def check(ep):
     loud = sum(l["emotion"] in ("angry", "shocked") for l in ls) / n
     if loud > 0.48:
         err.append(f"{loud:.0%} of the lines are angry or shocked; keep it under 45% and let calm lines land")
-    for key, lo, hi in (("beat", 5, 20), ("insert", 2, 10)):
+    for key, lo, hi in (("beat", 5, 26), ("insert", 2, 10)):
         c = sum(bool(l.get(key)) for l in ls)
         if not lo <= c <= hi:
             err.append(f"{c} lines have '{key}'; use {lo}-{hi}")
@@ -343,6 +344,26 @@ Answer ONLY JSON: {{"plant": "...", "payoff": "...", "answer_line": "...", "comm
             raise ValueError("every scene needs lines with who and text")
         [d[k] for k in ("plant", "payoff", "answer_line")]
     return repair(ask(p, shape))
+
+
+def rewrite(rec, idea, ep, notes):
+    """Kepala penulis menulis ulang penuh berdasarkan keluhan penonton (lebih baik daripada menambal belasan baris)."""
+    p = BIBLE + STYLE + vb.VIEWER_NEEDS + FORMAT + f"""
+You are the head writer. Rewrite this script so all three viewers stay. {notes}
+HOW: cut every line that explains a joke. Cut every joke whose object or event was never set up on screen. Keep the 3-4 best running
+ideas and let them build. Never add filler to reach a length; {WORDS[0] + 20}-{WORDS[1] - 60} spoken words is the range, shorter is fine.
+IDEA: {json.dumps(idea, ensure_ascii=False)}
+QUALITY REFERENCE (rhythm only, do not copy content):
+{reference()}
+CURRENT SCRIPT: {json.dumps(compact(ep), ensure_ascii=False)}
+FORBIDDEN words: {", ".join(cb.BANNED_PHRASES)}.
+Answer ONLY JSON: {{"plant": "...", "payoff": "...", "answer_line": "...", "comment_question": "...", "scenes": [...]}}"""
+
+    def shape(d):
+        if len(d["scenes"]) < 5 or not all(l["who"] and l["text"] for s in d["scenes"] for l in s["lines"]):
+            raise ValueError("every scene needs lines with who and text")
+        [d[k] for k in ("plant", "payoff", "answer_line")]
+    return repair(ask(p, shape, effort="medium"))
 
 
 def revise(ep, problems):
@@ -500,7 +521,7 @@ def generate(topic=None, out_dir=None):
     notes = NOTES + json.dumps({"fixes": best[1].get("fixes"), "viewers": best[1]["viewers"]}, ensure_ascii=False)
     for rnd in range(ROUNDS if best[1]["skor"] < 8.0 or best[1]["bertahan"] < 3 else 0):
         try:
-            ep = repair(revise(best[0], notes))
+            ep = rewrite(rec, idea, best[0], notes)
             rv = panel(ep, idea)
         except RuntimeError as e:
             if best is None:

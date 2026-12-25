@@ -71,7 +71,7 @@ jobs:
         run: python run_mid.py
 
       - name: Terbitkan sebagai GitHub Release (link publik untuk vidIQ)
-        if: ${{ success() && github.event.inputs.naskah_saja != 'true' }}
+        if: ${{ success() && hashFiles('output/*.mp4') != '' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

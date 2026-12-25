@@ -25,7 +25,8 @@ def make():
         return path, out
     for attempt in range(2):
         path = generate_mid.generate(os.environ.get("MID_TOPIC") or None)
-        if os.environ.get("MID_TEXT_ONLY") == "true":
+        ep = json.load(open(path, encoding="utf-8"))
+        if os.environ.get("MID_TEXT_ONLY") == "true" or not ep["review"]["lolos"]:      # naskah lemah tidak dirender: hemat biaya suara
             return path, None
         out = os.path.join(OUT, os.path.basename(path).replace(".json", ".mp4"))
         try:
@@ -40,7 +41,12 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     path, video = make()
     if video is None:
-        print("[mid] mode naskah saja, tidak dirender:", path)
+        rv = json.load(open(path, encoding="utf-8"))
+        t, rv = rv["title"], rv["review"]
+        telegram("sendMessage", {"text": f"📝 NASKAH {'LOLOS (mode naskah saja)' if rv['lolos'] else 'BELUM LOLOS, tidak dirender'}\n{t}\nSkor {rv['skor']}/10 · "
+                                         f"bertahan {rv['bertahan']}/3 · biaya US${rv['biaya_naskah_usd']}\n\n{rv.get('ringkasan', '-')}\n\n"
+                                         f"Untuk tetap merender: Run workflow, isi file = episodes_mid/{os.path.basename(path)}"})
+        print("[mid] tidak dirender:", path, "lolos =", rv["lolos"])
         return
     ep = json.load(open(path, encoding="utf-8"))
     base = os.path.splitext(video)[0]
