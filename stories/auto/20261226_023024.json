@@ -1,0 +1,135 @@
+{
+  "title": "Dad Blew Away Santa's Sleigh",
+  "topic": "Dad's new snow blower accidentally blows away Santa's sleigh, and Max offers Santa a replacement powered by Dad himself.",
+  "premise": "a ridiculous invention or gadget plan",
+  "winner": "max",
+  "hook_text": "DAD LOST SANTA'S SLEIGH",
+  "comment_question": "WHO WON: MAX OR DAD?",
+  "scenes": [
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "dad",
+        "santa",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Santa, look! It blew your sleigh across town!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "crash",
+          "action": "jump",
+          "react": {
+            "santa": "shocked"
+          }
+        },
+        {
+          "who": "santa",
+          "text": "Gary, it's Christmas Eve and I have zero sleigh!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "tremble"
+        },
+        {
+          "who": "max",
+          "text": "Relax, Santa. I invented a new sleigh for you.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh",
+          "action": "enter",
+          "zoom": true
+        },
+        {
+          "who": "santa",
+          "text": "Oh, thank goodness. What does it have?",
+          "emotion": "happy",
+          "pose": "up",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Heated seats, cup holders, and my dad pulling it.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "ding",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Pulling it?! I'm not a reindeer, Max!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "fall",
+          "sfx": "gasp",
+          "zoom": true
+        },
+        {
+          "who": "santa",
+          "text": "Gary, you did blow away my sleigh.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {
+            "dad": "sad"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Fine! But I'm sitting in the front seat.",
+          "emotion": "angry",
+          "pose": "shrug",
+          "sfx": "slide_down",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Dad, you ARE the front.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "santa": "happy",
+            "dad": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Parents when they get a new snow blower 😂 #shorts",
+    "description": "Dad's new power tool just ruined Christmas Eve. Max has a plan, and Dad is part of it. 😂\nWho won this one, Max or Dad? 👇\n\n#cartoon #funny #christmas #family #animation #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "christmas cartoon",
+      "santa",
+      "family comedy",
+      "animation",
+      "dad jokes",
+      "funny shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Santa, lihat! Serahmu tertiup angin sampai seberang kota!\nSanta: Gary, ini malam Natal dan aku tidak punya kereta luncur!\nMax: Tenang, Santa. Aku menciptakan kereta luncur baru untukmu.\nSanta: Oh, puji Tuhan. Apa saja fiturnya?\nMax: Kursi penghangat, tempat cangkir, dan ayahku yang menariknya.\nDad: Menariknya?! Aku bukan rusa, Max!\nSanta: Gary, kan kamu yang bikin keretaku tertiup angin.\nDad: Baik! Tapi aku duduk di kursi depan.\nMax: Ayah, Ayah ADALAH bagian depannya.",
+    "kenapa_lucu": "Premis liburan yang kacau dan hubungan ayah-anak yang manipulatif sangat relate dengan penonton Barat. Pukulan terakhir di mana sang ayah mengira dia akan naik kendaraan, padahal dia dijadikan tenaga penggerak, memberikan kejutan visual dan verbal yang cerdas.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara cambuk mainan atau suara napas berat dari Ayah di detik terakhir untuk mempertegas penderitaannya.",
+    "lolos": true
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "title": "Tickets To Dad's Lights",
+  "topic": "Max sells tickets to Dad's sad Christmas lights, the crowd ditches for Brad's light show, and Biscuit keeps the money.",
+  "premise": "a money or business scheme",
+  "winner": "biscuit",
+  "hook_text": "SOLD TICKETS TO DAD'S LIGHTS",
+  "comment_question": "WHO WON: MAX OR BISCUIT?",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "pickett",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "I sold tickets to Dad's Christmas lights!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "boing",
+          "action": "jump",
+          "zoom": true
+        },
+        {
+          "who": "pickett",
+          "text": "Maximilian, your father has one string of lights and a bush.",
+          "emotion": "neutral",
+          "pose": "facepalm",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Thirty neighbors paid five bucks each. Then Brad turned his lights on.",
+          "emotion": "smug",
+          "pose": "shrug",
+          "react": {
+            "pickett": "shocked"
+          },
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "snowy_yard",
+      "cast": [
+        "pickett",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "pickett",
+          "text": "Then you will return every dollar, Maximilian. Today.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "sfx": "whoosh",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Easy. Biscuit took the money. Biscuit, hand it over.",
+          "emotion": "smug",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "bark",
+          "action": "jump",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "pickett",
+          "text": "He says he's keeping it and telling your father everything.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "I sold tickets to Dad's Christmas lights, and Biscuit sold ME out!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "rimshot",
+          "action": "fall",
+          "zoom": true
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Every dad when the neighbor's lights are better 😂 #shorts",
+    "description": "Max sold tickets to Dad's Christmas lights. Brad's lights had other plans. 🎄😂\n\nWho won, Max or Biscuit? 👇\n\n#cartoon #funny #christmas #family #animation #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "christmas lights",
+      "funny dad",
+      "shorts",
+      "funny shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 6,
+      "twist": 6,
+      "clarity": 9,
+      "characters": 7
+    },
+    "total": 35,
+    "verdict": "TIDAK LAYAK",
+    "terjemahan": "Max: I sold tickets to Dad's Christmas lights!\nMs. Pickett: Maximilian, your father has one string of lights and a bush.\nMax: Thirty neighbors paid five bucks each. Then Brad turned his lights on.\nMs. Pickett: Then you will return every dollar, Maximilian. Today.\nMax: Easy. Biscuit took the money. Biscuit, hand it over.\nBiscuit: Woof woof woof!\nMs. Pickett: He says he's keeping it and telling your father everything.\nMax: I sold tickets to Dad's Christmas lights, and Biscuit sold ME out!",
+    "kenapa_lucu": "Lelucon ini memanfaatkan plot twist klasik di mana anjing peliharaan yang biasanya hanya menggonggong ternyata lebih pintar dan mengkhianati si anak demi keuntungan sendiri. Penonton Barat menyukai dinamika hewan peliharaan yang sok berkuasa dan mengalahkan anak jenius.",
+    "risiko": "-",
+    "saran": "Buatlah hukuman dari Ms. Pickett lebih absurd agar akhir cerita tidak terasa menggantung pada dialog pengulangan.",
+    "lolos": true
+  }
+}

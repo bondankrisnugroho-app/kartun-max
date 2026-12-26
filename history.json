@@ -662,5 +662,43 @@
     "technique": "ROLE REVERSAL: the kid acts like the parent and the parent acts like the kid",
     "hook_style": "SHOCKING STATEMENT: the first line is an absurd fact said calmly (e.g. 'Dad, I sold your recliner.')",
     "title_frame": "POV: ..."
+  },
+  {
+    "date": "20261226_023024",
+    "title": "Dad Blew Away Santa's Sleigh",
+    "topic": "Dad's new snow blower accidentally blows away Santa's sleigh, and Max offers Santa a replacement powered by Dad himself.",
+    "score": 41,
+    "cast": [
+      "dad",
+      "max",
+      "santa"
+    ],
+    "guest": "santa",
+    "premise": "a ridiculous invention or gadget plan",
+    "winner_role": "max",
+    "season": true,
+    "trope": "Dad gets way too excited about the grill, the lawn, or a new power tool",
+    "technique": "RULE OF THREE: two normal items, the third one is absurd",
+    "hook_style": "WRONG REACTION: something big happens and a character reacts in the funniest wrong way",
+    "title_frame": "Kids when ... / Parents when ..."
+  },
+  {
+    "date": "20261226_024410",
+    "title": "Tickets To Dad's Lights",
+    "topic": "Max sells tickets to Dad's sad Christmas lights, the crowd ditches for Brad's light show, and Biscuit keeps the money.",
+    "score": 35,
+    "cast": [
+      "biscuit",
+      "max",
+      "pickett"
+    ],
+    "guest": "pickett",
+    "premise": "a money or business scheme",
+    "winner_role": "biscuit",
+    "season": true,
+    "trope": "neighbor Brad makes Gary look bad without even trying",
+    "technique": "CALLBACK: something said in the first line comes back as the punchline",
+    "hook_style": "CONFESSION: the first line is a guilty confession that makes you need to know more",
+    "title_frame": "Every dad when ..."
   }
 ]
