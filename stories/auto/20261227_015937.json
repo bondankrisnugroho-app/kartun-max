@@ -1,0 +1,141 @@
+{
+  "title": "Leo Kept The Secret",
+  "topic": "Max bets Leo he can't keep a secret about hidden homework, and Leo turns out to be Mom's pudding-powered informant.",
+  "premise": "a small lie that gets bigger and bigger",
+  "winner": "leo",
+  "hook_text": "SECRET IN THE FREEZER",
+  "comment_question": "WHO WOULD YOU TRUST: LEO OR MAX?",
+  "scenes": [
+    {
+      "bg": "bedroom",
+      "cast": [
+        "max",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Bet you can't keep a secret until dinner!",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "boing",
+          "action": "jump"
+        },
+        {
+          "who": "leo",
+          "text": "Easy! What's the secret?",
+          "emotion": "happy",
+          "pose": "up",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "My homework is in the freezer, behind the peas.",
+          "emotion": "smug",
+          "pose": "hips",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        "mom",
+        "max",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "Max, where is your homework?",
+          "emotion": "neutral",
+          "pose": "hips",
+          "action": "enter",
+          "sfx": "whoosh"
+        },
+        {
+          "who": "max",
+          "text": "I looked everywhere, Mom. Even the moon.",
+          "emotion": "neutral",
+          "pose": "shrug",
+          "react": {
+            "mom": "smug"
+          },
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "I'm not telling you it's in the freezer!",
+          "emotion": "happy",
+          "pose": "point",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Here it is. That took two seconds, Max.",
+          "emotion": "smug",
+          "pose": "up",
+          "sfx": "ding",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Leo! You said you could keep a secret!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "crash",
+          "action": "fall"
+        },
+        {
+          "who": "leo",
+          "text": "Your mom gives me pudding for every secret. I'm up to forty-one!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "mom": "happy",
+            "max": "sad"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Nobody: ... Max: hides homework in the freezer 😂 #shorts",
+    "description": "Max bet his best friend could keep a secret. Mom found it in two seconds. 😂\n\nWho would you trust with a secret, Leo or Max? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "kids be like",
+      "relatable family",
+      "best friends"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 7,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Bet you can't keep a secret until dinner!\nLeo: Easy! What's the secret?\nMax: My homework is in the freezer, behind the peas.\nMom: Max, where is your homework?\nMom: Here it is. That took two seconds, Max.\nMax: Leo! You said you could keep a secret!\nLeo: Your mom gives me pudding for every secret. I'm up to forty-one!",
+    "kenapa_lucu": "Lelucon ini sangat relatable bagi keluarga di AS dan Eropa karena menggambarkan dinamika klasik anak-anak yang mudah disuap oleh makanan penutup demi membocorkan rahasia temannya. Penonton menyukai kejutan di akhir ketika Leo ternyata dengan sengaja menjual rahasia Max demi puding ibunya.",
+    "risiko": "-",
+    "saran": "Percepat tempo dialog di awal agar langsung masuk ke inti dalam dua detik pertama demi mempertahankan retensi penonton.",
+    "lolos": true
+  }
+}

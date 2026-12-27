@@ -700,5 +700,44 @@
     "technique": "CALLBACK: something said in the first line comes back as the punchline",
     "hook_style": "CONFESSION: the first line is a guilty confession that makes you need to know more",
     "title_frame": "Every dad when ..."
+  },
+  {
+    "date": "20261227_015333",
+    "title": "Santa Finds The Remote",
+    "topic": "Max hires Santa as a detective to find the missing TV remote for fifty bucks, but Dad froze on top of it, and Mom makes Max cover the fee.",
+    "score": 35,
+    "cast": [
+      "dad",
+      "max",
+      "mom",
+      "santa"
+    ],
+    "guest": "santa",
+    "premise": "a money or business scheme",
+    "winner_role": "mom",
+    "season": true,
+    "trope": "the TV remote is missing and the whole family turns into detectives",
+    "technique": "CALLBACK: something said in the first line comes back as the punchline",
+    "hook_style": "PANIC: a character opens already panicking about something tiny, with an action (fall/headgrab/tremble)",
+    "title_frame": "Every dad when ..."
+  },
+  {
+    "date": "20261227_015937",
+    "title": "Leo Kept The Secret",
+    "topic": "Max bets Leo he can't keep a secret about hidden homework, and Leo turns out to be Mom's pudding-powered informant.",
+    "score": 41,
+    "cast": [
+      "leo",
+      "max",
+      "mom"
+    ],
+    "guest": "leo",
+    "premise": "a small lie that gets bigger and bigger",
+    "winner_role": "guest",
+    "season": false,
+    "trope": "Mom finds the thing you 'looked everywhere' for in two seconds",
+    "technique": "DRAMATIC IRONY: the viewer knows something a character doesn't",
+    "hook_style": "BOLD CHALLENGE: a bet or dare in the first line ('Bet you can't last one hour without your phone.')",
+    "title_frame": "Nobody: ... Max: ..."
   }
 ]
