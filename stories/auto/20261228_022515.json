@@ -1,0 +1,144 @@
+{
+  "title": "The Pizza Guard 3000",
+  "topic": "Max and Leo build an alarm to guard the last pizza slice, Dad trips it, and Mom reveals she ate the slice hours ago.",
+  "premise": "a ridiculous invention or gadget plan",
+  "winner": "mom",
+  "hook_text": "DAD CAUGHT WITH THE LAST SLICE",
+  "comment_question": "WHO WOULD EAT IT: MOM OR DAD?",
+  "scenes": [
+    {
+      "bg": "xmas_kitchen",
+      "cast": [
+        "dad",
+        "max",
+        "leo"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "Okay, okay! I only smelled it!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "tremble"
+        },
+        {
+          "who": "max",
+          "text": "Too late, Dad. The Pizza Guard just texted Santa.",
+          "emotion": "smug",
+          "pose": "point",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "leo",
+          "text": "Max said Christmas gets canceled everywhere if the slice is gone.",
+          "emotion": "sad",
+          "pose": "up",
+          "react": {
+            "dad": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Canceled?! Over pepperoni?!",
+          "emotion": "shocked",
+          "pose": "up",
+          "sfx": "crash",
+          "action": "fall"
+        },
+        {
+          "who": "leo",
+          "text": "Also, Max built it so he could eat the slice.",
+          "emotion": "happy",
+          "pose": "idle",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "Leo! That was the secret part!",
+          "emotion": "angry",
+          "pose": "facepalm",
+          "sfx": "boing",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    },
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "dad",
+        "mom",
+        "max"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "You're guarding an empty box, boys.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "whoosh",
+          "action": "enter"
+        },
+        {
+          "who": "dad",
+          "text": "Empty?! Then who ate it?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "shake"
+        },
+        {
+          "who": "mom",
+          "text": "Me. Six a.m., standing in the dark. Best moment of December.",
+          "emotion": "happy",
+          "pose": "shrug",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "dad": "sad",
+            "max": "shocked"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Mom vs Dad when the last pizza slice vanishes 😂 #shorts",
+    "description": "Max built a pizza alarm. Mom had already won. 😂 Who in your house secretly eats the last slice? 👇\n\n#cartoon #funny #animation #family #christmas #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "last pizza slice",
+      "christmas funny",
+      "mom vs dad"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 7,
+      "twist": 8,
+      "clarity": 8,
+      "characters": 8
+    },
+    "total": 39,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: Oke, oke! Aku cuma menciumnya!\nMax: Terlambat, Ayah. Pizza Guard baru saja mengirim pesan ke Sinterklas.\nLeo: Max bilang Natal dibatalkan di seluruh dunia kalau potongannya hilang.\nDad: Dibatalkan?! Cuma gara-gara pepperoni?!\nLeo: Lagipula, Max yang merancangnya supaya dia bisa makan potongannya.\nMax: Leo! Itu bagian rahasianya!\nMom: Kalian sedang menjaga kotak kosong, anak-anak.\nDad: Kosong?! Kalau begitu siapa yang memakannya?!\nMom: Aku. Jam enam pagi, berdiri dalam gelap. Momen terbaik di bulan Desember.",
+    "kenapa_lucu": "Lelucon ini sangat relate dengan dinamika keluarga di Barat, di mana orang tua sering kali diam-diam melanggar aturan anak-anak mereka sendiri demi kenikmatan kecil. Penonton akan tertawa melihat sosok Ibu yang biasanya disiplin ternyata menjadi pelaku utama yang menghancurkan sistem keamanan canggih buatan Max hanya demi sepotong pizza pagi-pagi buta.",
+    "risiko": "-",
+    "saran": "Tambahkan efek suara gigitan yang dramatis saat Ibu mengakui perbuatannya untuk memperkuat unsur komedi.",
+    "lolos": true
+  }
+}

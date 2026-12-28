@@ -1,0 +1,123 @@
+{
+  "title": "Santa's Screen Time Is Over",
+  "topic": "Max's screen time ran out at the final boss, so he catches Santa playing his game and parents him into finishing the level.",
+  "premise": "a holiday or seasonal disaster",
+  "winner": "max",
+  "hook_text": "SANTA GOT SCREEN-TIMED",
+  "comment_question": "WHO WON: MAX OR SANTA?",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "max",
+        "santa"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Santa, tablet down. Your screen time is over.",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "crash",
+          "action": "shake",
+          "zoom": true
+        },
+        {
+          "who": "santa",
+          "text": "Five more minutes! I'm almost at the boss!",
+          "emotion": "sad",
+          "pose": "up",
+          "action": "jump"
+        },
+        {
+          "who": "max",
+          "text": "You said that three chimneys ago.",
+          "emotion": "neutral",
+          "pose": "hips",
+          "react": {
+            "santa": "sad"
+          },
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "You're ten! You can't tell me what to do!",
+          "emotion": "angry",
+          "pose": "point",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "I'm counting to three. One. Two.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "ding",
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "Okay! Just let me finish this last level!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "action": "tremble"
+        },
+        {
+          "who": "max",
+          "text": "Sure. My time ran out at the boss, so thanks!",
+          "emotion": "smug",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "santa",
+          "text": "You made me play YOUR level?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "fall"
+        },
+        {
+          "who": "max",
+          "text": "Not tricked, Santa. Parents call that 'supervising'.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "POV: Santa gets caught gaming past bedtime 😂 #shorts",
+    "description": "Max's screen time ran out at the worst moment, so Santa had to step in. 🎮\n\nWho was the better parent, Max or Santa? 👇\n\n#cartoon #funny #animation #christmas #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "christmas",
+      "santa",
+      "screen time",
+      "funny shorts",
+      "shorts"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 6,
+      "twist": 6,
+      "clarity": 8,
+      "characters": 7
+    },
+    "total": 34,
+    "verdict": "TIDAK LAYAK",
+    "terjemahan": "Max: Santa, tablet down. Your screen time is over.\nSanta: Five more minutes! I'm almost at the boss!\nMax: You said that three chimneys ago.\nSanta: You're ten! You can't tell me what to do!\nMax: I'm counting to three. One. Two.\nSanta: Okay! Just let me finish this last level!\nMax: Sure. My time ran out at the boss, so thanks!\nSanta: You made me play YOUR level?!\nMax: Not tricked, Santa. Parents call that 'supervising'.",
+    "kenapa_lucu": "Premisnya membalik peran di mana anak kecil bertingkah seperti orang tua yang mengatur waktu layar (screen time) Santa Claus yang ketagihan main game. Penonton Barat akan terhibur melihat figur otoritas tradisional seperti Santa malah menjadi anak kecil pemarah yang kecanduan gadget.",
+    "risiko": "-",
+    "saran": "Ganti punchline terakhir dengan sesuatu yang lebih visual atau mengejutkan agar penonton benar-benar tertawa terbahak-bahak, bukan sekadar senyum.",
+    "lolos": true
+  }
+}

@@ -739,5 +739,43 @@
     "technique": "DRAMATIC IRONY: the viewer knows something a character doesn't",
     "hook_style": "BOLD CHALLENGE: a bet or dare in the first line ('Bet you can't last one hour without your phone.')",
     "title_frame": "Nobody: ... Max: ..."
+  },
+  {
+    "date": "20261228_021746",
+    "title": "Santa's Screen Time Is Over",
+    "topic": "Max's screen time ran out at the final boss, so he catches Santa playing his game and parents him into finishing the level.",
+    "score": 34,
+    "cast": [
+      "max",
+      "santa"
+    ],
+    "guest": "santa",
+    "premise": "a holiday or seasonal disaster",
+    "winner_role": "max",
+    "season": true,
+    "trope": "Max's screen time runs out at the worst possible moment of his game",
+    "technique": "ROLE REVERSAL: the kid acts like the parent and the parent acts like the kid",
+    "hook_style": "SHOCKING STATEMENT: the first line is an absurd fact said calmly (e.g. 'Dad, I sold your recliner.')",
+    "title_frame": "POV: ..."
+  },
+  {
+    "date": "20261228_022515",
+    "title": "The Pizza Guard 3000",
+    "topic": "Max and Leo build an alarm to guard the last pizza slice, Dad trips it, and Mom reveals she ate the slice hours ago.",
+    "score": 39,
+    "cast": [
+      "dad",
+      "leo",
+      "max",
+      "mom"
+    ],
+    "guest": "leo",
+    "premise": "a ridiculous invention or gadget plan",
+    "winner_role": "mom",
+    "season": true,
+    "trope": "the last slice of pizza standoff",
+    "technique": "ESCALATION: a tiny problem is treated like a world disaster, getting bigger each line",
+    "hook_style": "CAUGHT RED-HANDED: open at the exact second someone gets caught, with a big reaction",
+    "title_frame": "Mom vs Dad when ..."
   }
 ]
