@@ -1,0 +1,788 @@
+{
+ "title": "Dad Says We Have Food at Home",
+ "topic": "The kids want pizza, Dad insists there is plenty of food at home, but the fridge holds one broccoli, one coffee and a sock, and Dad's whole Saturday grocery cart has vanished.",
+ "open_question": "Dad bought a whole cart of groceries on Saturday. Where did it all go?",
+ "plant": "Gary! Thanks again for Saturday!",
+ "payoff": "That's what I was thanking you for, Gary!",
+ "answer_line": "The bags on my porch? I thought they were a thank-you gift.",
+ "comment_question": "Pizza or food at home?",
+ "scenes": [
+  {
+   "bg": "living_room",
+   "night": false,
+   "cast": [
+    "max",
+    "dad",
+    "leo"
+   ],
+   "lines": [
+    {
+     "who": "max",
+     "text": "Dad, can we order pizza tonight?",
+     "emotion": "happy",
+     "pose": "wave",
+     "shot": "two",
+     "action": "enter"
+    },
+    {
+     "who": "dad",
+     "text": "We have food at home.",
+     "emotion": "smug",
+     "pose": "up",
+     "shot": "close",
+     "beat": 0.8,
+     "beat_look": "max"
+    },
+    {
+     "who": "leo",
+     "text": "What food?",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Food, Leo. Real food. A whole cart of it.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "When did you go shopping?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Saturday. Me. Alone. Like a hero.",
+     "emotion": "happy",
+     "pose": "point",
+     "shot": "close",
+     "zoom": true
+    },
+    {
+     "who": "leo",
+     "text": "Mom says you get lost in that store.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "I don't get lost. I explore.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close",
+     "beat": 0.6,
+     "beat_look": "leo"
+    },
+    {
+     "who": "leo",
+     "text": "Can we at least get fries?",
+     "emotion": "happy",
+     "pose": "wave",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Fries are just potatoes. We have potatoes.",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "We don't have potatoes.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "We have the idea of potatoes.",
+     "emotion": "smug",
+     "pose": "up",
+     "shot": "close",
+     "beat": 0.7,
+     "beat_look": "max"
+    },
+    {
+     "who": "max",
+     "text": "So if I open the fridge right now...",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "You'll see a feast. Go. Open it.",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close",
+     "action": "exit"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "night": false,
+   "cast": [
+    "max",
+    "dad",
+    "leo"
+   ],
+   "lines": [
+    {
+     "who": "max",
+     "text": "Okay. Inside the fridge we have...",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "action": "enter"
+    },
+    {
+     "who": "max",
+     "text": "One broccoli.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "insert": {
+      "prop": "broccoli",
+      "text": ""
+     }
+    },
+    {
+     "who": "max",
+     "text": "One coffee.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "insert": {
+      "prop": "coffee",
+      "text": "COLD"
+     }
+    },
+    {
+     "who": "max",
+     "text": "And one sock.",
+     "emotion": "neutral",
+     "pose": "point",
+     "shot": "close",
+     "insert": {
+      "prop": "sock",
+      "text": ""
+     },
+     "sfx": "boing",
+     "react": {
+      "dad": "shocked"
+     }
+    },
+    {
+     "who": "dad",
+     "text": "Why is there a sock in my fridge?",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "It was hot outside. He needed a break.",
+     "emotion": "happy",
+     "pose": "shrug",
+     "shot": "close",
+     "beat": 0.9,
+     "beat_look": "dad"
+    },
+    {
+     "who": "dad",
+     "text": "Fine. That's still dinner. Broccoli and coffee.",
+     "emotion": "neutral",
+     "pose": "hips",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Dad, where's the cart of food?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "It's... here. Somewhere. In the system.",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "What system?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "The kitchen system, Leo. Don't ask hard questions.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "beat": 0.6,
+     "beat_look": "max"
+    },
+    {
+     "who": "max",
+     "text": "Somebody took our food.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "night": false,
+   "cast": [
+    "dad",
+    "mom",
+    "max"
+   ],
+   "lines": [
+    {
+     "who": "mom",
+     "text": "Where are the groceries, Gary?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "action": "enter",
+     "hold": {
+      "prop": "phone",
+      "text": ""
+     }
+    },
+    {
+     "who": "dad",
+     "text": "Linda! Hi. They're... resting.",
+     "emotion": "happy",
+     "pose": "wave",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "Resting.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 1.0,
+     "beat_look": "dad"
+    },
+    {
+     "who": "dad",
+     "text": "I bought everything. Steaks, milk, bread, the good cheese.",
+     "emotion": "smug",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "And where did you put them?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Where they belong. Obviously.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close",
+     "gag": {
+      "who": "biscuit",
+      "prop": "bones_plate"
+     }
+    },
+    {
+     "who": "mom",
+     "text": "And where does the good cheese belong?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "In the cheese place, Linda. Everybody knows that.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Mom, somebody in this house is a thief.",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "Somebody in this house is something.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.7,
+     "beat_look": "mom"
+    },
+    {
+     "who": "dad",
+     "text": "I'll find them. Nobody calls anybody.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "action": "exit"
+    }
+   ]
+  },
+  {
+   "bg": "front_yard",
+   "night": false,
+   "cast": [
+    "dad",
+    "max",
+    "brad"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "The car. I bet they're still in the car.",
+     "emotion": "happy",
+     "pose": "point",
+     "shot": "wide",
+     "action": "enter"
+    },
+    {
+     "who": "max",
+     "text": "Dad, the trunk is empty. I checked.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "brad",
+     "text": "Gary! Thanks again for Saturday!",
+     "emotion": "happy",
+     "pose": "wave",
+     "shot": "close",
+     "action": "enter"
+    },
+    {
+     "who": "dad",
+     "text": "Anytime, Brad. Anytime.",
+     "emotion": "happy",
+     "pose": "wave",
+     "shot": "close",
+     "beat": 0.6,
+     "beat_look": "max"
+    },
+    {
+     "who": "max",
+     "text": "What happened on Saturday?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "No idea. Brad thanks everybody. He thanks the mailman.",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "brad",
+     "text": "You're a great neighbor, Gary. A really great guy.",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "See, Max? I'm a great guy.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Great guys still need dinner.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.6,
+     "beat_look": "dad"
+    },
+    {
+     "who": "dad",
+     "text": "This isn't about Brad. This is about the dog.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "action": "exit"
+    }
+   ]
+  },
+  {
+   "bg": "backyard",
+   "night": false,
+   "cast": [
+    "dad",
+    "biscuit",
+    "leo",
+    "max"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "Biscuit. Look at me. Where are the steaks?",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "zoom": true
+    },
+    {
+     "who": "biscuit",
+     "text": "Woof.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Twelve steaks, Biscuit. Twelve.",
+     "emotion": "angry",
+     "pose": "hips",
+     "shot": "close",
+     "insert": {
+      "prop": "bones_plate",
+      "text": ""
+     }
+    },
+    {
+     "who": "max",
+     "text": "Dad, those are his toy bones.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "That's what he wants us to think.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "beat": 0.7,
+     "beat_look": "biscuit"
+    },
+    {
+     "who": "leo",
+     "text": "Biscuit can't open the fridge. He can't even open his eyes in the morning.",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Then it was you, Leo.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "react": {
+      "leo": "shocked"
+     }
+    },
+    {
+     "who": "leo",
+     "text": "I only eat food I can see. I didn't see any.",
+     "emotion": "sad",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "So the dog's innocent. Leo's innocent.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "And I'm innocent. I'm the victim here.",
+     "emotion": "sad",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "You're the one who went shopping.",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "close",
+     "beat": 0.6,
+     "beat_look": "dad"
+    },
+    {
+     "who": "dad",
+     "text": "Then where did a whole cart of food go?",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "close",
+     "action": "shake"
+    },
+    {
+     "who": "biscuit",
+     "text": "Woof woof.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.8,
+     "beat_look": "max"
+    },
+    {
+     "who": "max",
+     "text": "He's pointing at Brad's house.",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "close",
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "bg": "front_yard",
+   "night": false,
+   "cast": [
+    "dad",
+    "max",
+    "brad"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "Brad! Quick question. Big week for you?",
+     "emotion": "happy",
+     "pose": "wave",
+     "shot": "close",
+     "action": "enter"
+    },
+    {
+     "who": "brad",
+     "text": "The best week, Gary! We had steaks every night.",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Steaks. Every night. Wow.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.7,
+     "beat_look": "dad"
+    },
+    {
+     "who": "brad",
+     "text": "And milk, bread, the good cheese. You really know cheese.",
+     "emotion": "happy",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Brad, where did you get all that?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "brad",
+     "text": "The bags on my porch? I thought they were a thank-you gift.",
+     "emotion": "happy",
+     "pose": "shrug",
+     "shot": "close",
+     "insert": {
+      "prop": "note",
+      "text": "THANKS!"
+     }
+    },
+    {
+     "who": "dad",
+     "text": "Those were my groceries.",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "close",
+     "beat": 1.6,
+     "beat_look": "dad",
+     "sfx": "slide_down",
+     "action": "tremble"
+    },
+    {
+     "who": "brad",
+     "text": "That's what I was thanking you for, Gary!",
+     "emotion": "happy",
+     "pose": "wave",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Dad. We have food at Brad's.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "sfx": "rimshot",
+     "beat": 0.8,
+     "beat_look": "dad"
+    },
+    {
+     "who": "dad",
+     "text": "I carried them to the wrong porch. Didn't I?",
+     "emotion": "sad",
+     "pose": "facepalm",
+     "shot": "wide",
+     "action": "fall"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "night": true,
+   "cast": [
+    "mom",
+    "dad",
+    "max",
+    "leo"
+   ],
+   "lines": [
+    {
+     "who": "mom",
+     "text": "Dinner's here.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "insert": {
+      "prop": "pizza_box",
+      "text": "PIZZA"
+     }
+    },
+    {
+     "who": "dad",
+     "text": "Linda, you ordered pizza?",
+     "emotion": "shocked",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "I saw the bags on Brad's porch on Saturday.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 1.0,
+     "beat_look": "dad"
+    },
+    {
+     "who": "dad",
+     "text": "And you didn't say anything?",
+     "emotion": "angry",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "You said we have food at home.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.9,
+     "beat_look": "mom"
+    },
+    {
+     "who": "leo",
+     "text": "Can I put the sock back now?",
+     "emotion": "happy",
+     "pose": "wave",
+     "shot": "close",
+     "sfx": "pop"
+    }
+   ]
+  }
+ ],
+ "recipe": {
+  "engine": "chat",
+  "tropes": [
+   "Dad says 'we have food at home' when the kids want fast food"
+  ],
+  "technique": "THE CONFIDENT EXPERT: someone acts like a total expert and is completely wrong",
+  "hook": "the kid asks for fast food; Dad says the famous line",
+  "ending": "THE QUIET ONE: Mom knew the whole time"
+ },
+ "thumbnail_text": "THE FRIDGE IS EMPTY",
+ "thumbnails": [
+  {
+   "layout": "face_left",
+   "hero": "dad",
+   "hero_expr": "smug",
+   "prop": "broccoli",
+   "prop_text": null,
+   "text": "DINNER IS SERVED",
+   "color": "green",
+   "bg": "kitchen"
+  },
+  {
+   "layout": "face_right",
+   "hero": "max",
+   "hero_expr": "smug",
+   "side": "dad",
+   "side_expr": "shocked",
+   "prop": "sock",
+   "prop_text": null,
+   "text": "WHY IS THIS COLD?",
+   "color": "blue",
+   "bg": "kitchen"
+  },
+  {
+   "layout": "duel",
+   "hero": "dad",
+   "hero_expr": "shocked",
+   "side": "brad",
+   "side_expr": "happy",
+   "prop": "note",
+   "prop_text": "THANKS",
+   "text": "WHO ATE IT?",
+   "color": "orange",
+   "bg": "front_yard"
+  }
+ ],
+ "youtube": {
+  "title": "Dad Says We Have Food at Home",
+  "alt_titles": [
+   "The Groceries Dad Swears He Bought",
+   "Somebody Ate Dad's Groceries"
+  ],
+  "description": "The kids want pizza. Dad says we have food at home. The fridge has one broccoli, one coffee and a sock.\n\nDad bought a whole cart on Saturday. So who has it now?\n\nPizza or food at home? Tell us in the comments.\n\n#cartoon #comedy #family",
+  "tags": [
+   "we have food at home",
+   "dad says we have food at home",
+   "family cartoon",
+   "funny cartoon",
+   "animated comedy",
+   "dads be like",
+   "dad vs kids",
+   "empty fridge",
+   "cartoon for adults",
+   "clean comedy",
+   "max attacks"
+  ]
+ }
+}
