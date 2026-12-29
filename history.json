@@ -777,5 +777,44 @@
     "technique": "ESCALATION: a tiny problem is treated like a world disaster, getting bigger each line",
     "hook_style": "CAUGHT RED-HANDED: open at the exact second someone gets caught, with a big reaction",
     "title_frame": "Mom vs Dad when ..."
+  },
+  {
+    "date": "20261229_041843",
+    "title": "Mom Says The Full Name",
+    "topic": "Max hides his report card in the Christmas tree, Dad swears he won't tell, then tells instantly. When Mom uses Max's full name, Dad freezes and confesses to an old crime.",
+    "score": 41,
+    "cast": [
+      "dad",
+      "max",
+      "mom"
+    ],
+    "guest": null,
+    "premise": "school trouble or homework excuse",
+    "winner_role": "mom",
+    "season": true,
+    "trope": "Mom uses your full name and everyone freezes",
+    "technique": "SAY ONE THING, DO ANOTHER: a character swears they won't, then instantly does",
+    "hook_style": "CAUGHT RED-HANDED: open at the exact second someone gets caught, with a big reaction",
+    "title_frame": "Kids when ... / Parents when ..."
+  },
+  {
+    "date": "20261229_042455",
+    "title": "Everything Must Go",
+    "topic": "Max dares Brad to clean the living room before guests arrive, and Brad takes Mom's 'everything must go' literally and puts the furniture on the curb.",
+    "score": 40,
+    "cast": [
+      "biscuit",
+      "brad",
+      "max",
+      "mom"
+    ],
+    "guest": "brad",
+    "premise": "a misunderstanding that snowballs",
+    "winner_role": "biscuit",
+    "season": false,
+    "trope": "Mom cleans the whole house in a panic because guests are coming",
+    "technique": "LITERAL MISUNDERSTANDING: someone (often Leo) takes an expression literally",
+    "hook_style": "BOLD CHALLENGE: a bet or dare in the first line ('Bet you can't last one hour without your phone.')",
+    "title_frame": "When your mom ..."
   }
 ]

@@ -1,0 +1,145 @@
+{
+  "title": "Everything Must Go",
+  "topic": "Max dares Brad to clean the living room before guests arrive, and Brad takes Mom's 'everything must go' literally and puts the furniture on the curb.",
+  "premise": "a misunderstanding that snowballs",
+  "winner": "biscuit",
+  "hook_text": "EVERYTHING MUST GO... LITERALLY",
+  "comment_question": "WHO'S TO BLAME: MAX OR BRAD?",
+  "scenes": [
+    {
+      "bg": "living_room",
+      "cast": [
+        "max",
+        "brad",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "max",
+          "text": "Bet you can't clean this room alone, Brad!",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "boing",
+          "action": "jump"
+        },
+        {
+          "who": "brad",
+          "text": "Buddy, Linda said everything must go. Challenge accepted!",
+          "emotion": "happy",
+          "pose": "up",
+          "sfx": "whoosh",
+          "action": "exit"
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "bark",
+          "action": "tremble"
+        },
+        {
+          "who": "brad",
+          "text": "Done, buddy! The couch and TV are on the curb!",
+          "emotion": "happy",
+          "pose": "hips",
+          "sfx": "pop",
+          "action": "enter",
+          "react": {
+            "max": "shocked"
+          }
+        },
+        {
+          "who": "max",
+          "text": "She meant the laundry, Brad! Not the furniture!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "crash",
+          "action": "fall",
+          "zoom": true
+        }
+      ]
+    },
+    {
+      "bg": "living_room",
+      "cast": [
+        "mom",
+        "max",
+        "biscuit"
+      ],
+      "lines": [
+        {
+          "who": "mom",
+          "text": "The guests are pulling in. Why is my couch outside?",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "It's Brad's fault! He took it literally!",
+          "emotion": "sad",
+          "pose": "shrug",
+          "zoom": true,
+          "action": null
+        },
+        {
+          "who": "biscuit",
+          "text": "Woof woof woof!",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "bark",
+          "react": {
+            "mom": "smug",
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Biscuit says you dared him. Everything must go, Max. Grab a pillow.",
+          "emotion": "smug",
+          "pose": "point",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "max": "sad",
+            "biscuit": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "When your mom says 'everything must go' 😂 #shorts",
+    "description": "Max dared Brad to clean. Brad took it a little too literally. 😂\n\nWho was really to blame, Max or Brad? 👇\n\n#cartoon #funny #animation #family #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "shorts",
+      "funny shorts",
+      "mom humor",
+      "relatable family"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "punchline": 8,
+      "twist": 8,
+      "clarity": 8,
+      "characters": 9
+    },
+    "total": 40,
+    "verdict": "LAYAK",
+    "terjemahan": "Max: Bet you can't clean this room alone, Brad!\nBrad: Buddy, Linda said everything must go. Challenge accepted!\nBiscuit: Woof woof woof!\nBrad: Done, buddy! The couch and TV are on the curb!\nMax: She meant the laundry, Brad! Not the furniture!\nMom: The guests are pulling in. Why is my couch outside?\nMax: It's Brad's fault! He took it literally!\nBiscuit: Woof woof woof!\nMom: Biscuit says you dared him. Everything must go, Max. Grab a pillow.",
+    "kenapa_lucu": "Lelucon ini sangat dekat dengan keseharian keluarga di Barat yang sering menggunakan frasa 'everything must go' saat bersih-bersih rumah. Penonton akan tertawa melihat tetangga yang terlalu polos mengambil instruksi secara harfiah, dan twist di mana anjing peliharaan malah mengadu pada ibu membuat sketsa ini makin kocak.",
+    "risiko": "-",
+    "saran": "Tambahkan ekspresi kaget Max yang berlebihan saat melihat TV dan sofa benar-benar diangkut ke jalanan agar visualnya semakin mendukung kelucuan.",
+    "lolos": true
+  }
+}

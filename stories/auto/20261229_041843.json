@@ -1,0 +1,131 @@
+{
+  "title": "Mom Says The Full Name",
+  "topic": "Max hides his report card in the Christmas tree, Dad swears he won't tell, then tells instantly. When Mom uses Max's full name, Dad freezes and confesses to an old crime.",
+  "premise": "school trouble or homework excuse",
+  "winner": "mom",
+  "hook_text": "REPORT CARD IN THE TREE",
+  "comment_question": "WHO BROKE FIRST: MAX OR DAD?",
+  "scenes": [
+    {
+      "bg": "xmas_living_room",
+      "cast": [
+        "max",
+        "dad",
+        "mom"
+      ],
+      "lines": [
+        {
+          "who": "dad",
+          "text": "You hid your report card in the tree?!",
+          "emotion": "shocked",
+          "pose": "headgrab",
+          "sfx": "gasp",
+          "action": "fall"
+        },
+        {
+          "who": "max",
+          "text": "Dad, please don't tell Mom. She'll use my full name.",
+          "emotion": "sad",
+          "pose": "shrug",
+          "action": null
+        },
+        {
+          "who": "dad",
+          "text": "Relax, kid. My lips are sealed.",
+          "emotion": "smug",
+          "pose": "hips",
+          "action": null
+        },
+        {
+          "who": "mom",
+          "text": "Why is the Christmas tree leaning, boys?",
+          "emotion": "neutral",
+          "pose": "hips",
+          "sfx": "whoosh",
+          "action": "enter"
+        },
+        {
+          "who": "dad",
+          "text": "Linda, Max hid his report card in it!",
+          "emotion": "shocked",
+          "pose": "point",
+          "sfx": "pop",
+          "react": {
+            "max": "shocked"
+          },
+          "action": null
+        },
+        {
+          "who": "max",
+          "text": "You promised ten seconds ago!",
+          "emotion": "angry",
+          "pose": "headgrab",
+          "action": "jump"
+        },
+        {
+          "who": "mom",
+          "text": "Maximilian Gary Dobbs!",
+          "emotion": "angry",
+          "pose": "point",
+          "sfx": "crash",
+          "action": "shake",
+          "zoom": true,
+          "react": {
+            "max": "shocked",
+            "dad": "shocked"
+          }
+        },
+        {
+          "who": "dad",
+          "text": "I ate the whole pie in 1994! I'm sorry!",
+          "emotion": "shocked",
+          "pose": "up",
+          "action": "tremble"
+        },
+        {
+          "who": "mom",
+          "text": "I only said Max's name, Gary. But now we're discussing the pie.",
+          "emotion": "smug",
+          "pose": "hips",
+          "sfx": "rimshot",
+          "zoom": true,
+          "react": {
+            "dad": "sad",
+            "max": "happy"
+          },
+          "action": null
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Kids when Mom says the full name 😂 #shorts",
+    "description": "Max hid his report card in the Christmas tree. Dad promised to keep quiet. He lasted ten seconds. 😂\n\nWho breaks first in your house, the kid or the dad? 👇\n\n#cartoon #funny #family #christmas #animation #shorts",
+    "tags": [
+      "cartoon",
+      "funny cartoon",
+      "animation",
+      "family comedy",
+      "christmas shorts",
+      "funny shorts",
+      "mom and dad humor",
+      "report card"
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "punchline": 8,
+      "twist": 7,
+      "clarity": 9,
+      "characters": 9
+    },
+    "total": 41,
+    "verdict": "LAYAK",
+    "terjemahan": "Dad: You hid your report card in the tree?!\nMax: Dad, please don't tell Mom. She'll use my full name.\nDad: Relax, kid. My lips are sealed.\nMom: Why is the Christmas tree leaning, boys?\nDad: Linda, Max hid his report card in it!\nMax: You promised ten seconds ago!\nMom: Maximilian Gary Dobbs!\nDad: I ate the whole pie in 1994! I'm sorry!\nMom: I only said Max's name, Gary. But now we're discussing the pie.",
+    "kenapa_lucu": "Lelucon ini sangat dekat dengan kehidupan keluarga di Barat karena menggambarkan dinamika klasik di mana sang ayah yang berniat melindungi anaknya langsung panik dan mengkhianati rahasia begitu sang ibu muncul. Penonton akan tertawa melihat kepanikan berlebihan sang ayah yang bahkan berujung membongkar rahasia masa lalunya yang tidak ditanya.",
+    "risiko": "-",
+    "saran": "Percepat tempo dialog di bagian awal agar langsung masuk ke inti cerita dalam dua detik pertama.",
+    "lolos": true
+  }
+}
