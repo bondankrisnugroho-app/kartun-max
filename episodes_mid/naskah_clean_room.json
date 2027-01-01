@@ -1,0 +1,870 @@
+{
+ "title": "Max Cleaned His Room in Four Minutes",
+ "topic": "Mom says a clean room takes a whole afternoon and there are no shortcuts. Max cleans a disaster room in four minutes by shoving everything under the bed and into the closet, with Leo holding the door. When it all falls out, Max asks Mom how the house got clean in ten minutes last time Grandma came, and the locked hall closet holds Dad's lost key, remote and trophy.",
+ "open_question": "Who taught Max the four-minute cleaning trick?",
+ "plant": "A clean room takes a whole afternoon. There are no shortcuts.",
+ "payoff": "No shortcuts, Mom?",
+ "answer_line": "Then what's in the hall closet?",
+ "comment_question": "Is there a closet like this in your house?",
+ "scenes": [
+  {
+   "bg": "kitchen",
+   "night": false,
+   "cast": [
+    "mom",
+    "max",
+    "dad",
+    "leo"
+   ],
+   "lines": [
+    {
+     "who": "mom",
+     "text": "Grandma lands in one hour. Max. Your room. Now.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "two",
+     "action": "enter",
+     "insert": {
+      "prop": "clock",
+      "text": "60:00"
+     }
+    },
+    {
+     "who": "max",
+     "text": "One hour? That's plenty.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "A clean room takes a whole afternoon. There are no shortcuts.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "beat": 0.7,
+     "beat_look": "max"
+    },
+    {
+     "who": "dad",
+     "text": "Listen to your mother. No shortcuts.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "What's a shortcut?",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "It's when you go the fast way and it all goes wrong.",
+     "emotion": "smug",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "Like when you drove us to the lake?",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "We found the lake, Leo.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "We found a lake.",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "close",
+     "beat": 0.8,
+     "beat_look": "dad",
+     "sfx": "rimshot"
+    },
+    {
+     "who": "mom",
+     "text": "Sixty minutes. Go.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "zoom": true
+    },
+    {
+     "who": "max",
+     "text": "Leo. You're with me.",
+     "emotion": "smug",
+     "pose": "wave",
+     "shot": "close",
+     "action": "exit"
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "night": false,
+   "cast": [
+    "max",
+    "leo"
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Max, I can't see the floor.",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "two",
+     "action": "enter"
+    },
+    {
+     "who": "max",
+     "text": "The floor is down there. I believe in it.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "Where do we even start?",
+     "emotion": "sad",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Rule number one. If Mom can't see it, it's clean.",
+     "emotion": "smug",
+     "pose": "up",
+     "shot": "close",
+     "zoom": true
+    },
+    {
+     "who": "leo",
+     "text": "That's not a rule.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "It is now. Socks. Under the bed.",
+     "emotion": "neutral",
+     "pose": "point",
+     "shot": "close",
+     "insert": {
+      "prop": "sock",
+      "text": ""
+     }
+    },
+    {
+     "who": "max",
+     "text": "Old pizza box. Under the bed.",
+     "emotion": "neutral",
+     "pose": "point",
+     "shot": "close",
+     "insert": {
+      "prop": "pizza_box",
+      "text": "PIZZA"
+     }
+    },
+    {
+     "who": "max",
+     "text": "My report card. Very under the bed.",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "close",
+     "insert": {
+      "prop": "report_card",
+      "text": "D"
+     },
+     "sfx": "boing",
+     "react": {
+      "leo": "shocked"
+     }
+    },
+    {
+     "who": "leo",
+     "text": "You said that got lost in the mail!",
+     "emotion": "shocked",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "It did. The mail is under the bed now.",
+     "emotion": "smug",
+     "pose": "shrug",
+     "shot": "close",
+     "beat": 0.7,
+     "beat_look": "leo"
+    },
+    {
+     "who": "leo",
+     "text": "The bed is full. Now what?",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Now the closet. You get in front and hold the door.",
+     "emotion": "neutral",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "For how long?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Until Grandma goes home.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "Grandma stays a whole week!",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "close",
+     "action": "shake"
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "night": false,
+   "cast": [
+    "mom",
+    "max",
+    "leo",
+    "biscuit"
+   ],
+   "lines": [
+    {
+     "who": "mom",
+     "text": "Max, it's been four minutes. What's going on in...",
+     "emotion": "angry",
+     "pose": "hips",
+     "shot": "two",
+     "action": "enter",
+     "insert": {
+      "prop": "clock",
+      "text": "56:00"
+     }
+    },
+    {
+     "who": "mom",
+     "text": "I can see the floor.",
+     "emotion": "shocked",
+     "pose": "idle",
+     "shot": "close",
+     "zoom": true
+    },
+    {
+     "who": "max",
+     "text": "Say hi to it, Mom. It missed you.",
+     "emotion": "smug",
+     "pose": "wave",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "Honey, that's amazing. I'm so proud of you.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "Why is Leo stuck to the closet door like that?",
+     "emotion": "neutral",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "I'm not stuck. I'm leaning. I'm a leaner.",
+     "emotion": "happy",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "Leo, sweetie, step away from the door.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "I can't. I'm part of the door now.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.8,
+     "beat_look": "mom"
+    },
+    {
+     "who": "max",
+     "text": "He really loves that door. It's a whole thing.",
+     "emotion": "smug",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "biscuit",
+     "text": "Woof.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close",
+     "gag": {
+      "who": "biscuit",
+      "prop": "sock"
+     }
+    },
+    {
+     "who": "mom",
+     "text": "Biscuit just pulled a sock out from under your bed.",
+     "emotion": "neutral",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Biscuit brought that from home.",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "Biscuit lives here.",
+     "emotion": "angry",
+     "pose": "hips",
+     "shot": "close",
+     "beat": 0.9,
+     "beat_look": "max"
+    },
+    {
+     "who": "biscuit",
+     "text": "Woof woof.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close",
+     "gag": {
+      "who": "biscuit",
+      "prop": "report_card"
+     },
+     "insert": {
+      "prop": "report_card",
+      "text": "D"
+     },
+     "react": {
+      "max": "shocked"
+     }
+    },
+    {
+     "who": "max",
+     "text": "That's a D. It stands for... Delightful.",
+     "emotion": "shocked",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "Leo. Move.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "zoom": true
+    },
+    {
+     "who": "leo",
+     "text": "Mom, I'm very brave. But not this brave.",
+     "emotion": "sad",
+     "pose": "idle",
+     "shot": "close",
+     "action": "tremble"
+    },
+    {
+     "who": "leo",
+     "text": "Avalanche!",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "close",
+     "action": "fall",
+     "sfx": "slide_down",
+     "react": {
+      "mom": "shocked",
+      "max": "shocked"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "night": false,
+   "cast": [
+    "dad",
+    "mom",
+    "max",
+    "leo"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "What was that? I heard a mountain fall.",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "two",
+     "action": "enter"
+    },
+    {
+     "who": "leo",
+     "text": "I held it for four whole minutes.",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Son, I'm disappointed. What did I say? No shortcuts.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close",
+     "beat": 0.6,
+     "beat_look": "max"
+    },
+    {
+     "who": "max",
+     "text": "Yes, Dad.",
+     "emotion": "sad",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "A real man cleans the slow way. Like me.",
+     "emotion": "smug",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "You haven't cleaned anything since we got married.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.8,
+     "beat_look": "dad",
+     "sfx": "rimshot"
+    },
+    {
+     "who": "max",
+     "text": "Mom, you said no shortcuts, right?",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "That's right. No shortcuts in this house.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Then how did the whole house get clean in ten minutes last time Grandma came?",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "close",
+     "zoom": true
+    },
+    {
+     "who": "mom",
+     "text": "That's called being a mom.",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "Then what's in the hall closet?",
+     "emotion": "smug",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 1.0,
+     "beat_look": "mom",
+     "react": {
+      "dad": "shocked"
+     }
+    },
+    {
+     "who": "mom",
+     "text": "Towels. Just towels.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "action": "tremble"
+    }
+   ]
+  },
+  {
+   "bg": "living_room",
+   "night": false,
+   "cast": [
+    "dad",
+    "mom",
+    "max",
+    "leo"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "The hall closet has been locked for a year.",
+     "emotion": "neutral",
+     "pose": "point",
+     "shot": "two",
+     "action": "enter"
+    },
+    {
+     "who": "dad",
+     "text": "Linda says it's full of towels.",
+     "emotion": "neutral",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "We have four towels.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close",
+     "beat": 0.7,
+     "beat_look": "mom"
+    },
+    {
+     "who": "mom",
+     "text": "Gary, do not open that door.",
+     "emotion": "shocked",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Is that my key on the top shelf?",
+     "emotion": "shocked",
+     "pose": "point",
+     "shot": "close",
+     "insert": {
+      "prop": "key",
+      "text": ""
+     }
+    },
+    {
+     "who": "dad",
+     "text": "I've been looking for that key for a year!",
+     "emotion": "angry",
+     "pose": "headgrab",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "Gary, wait!",
+     "emotion": "shocked",
+     "pose": "up",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Whoa!",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "close",
+     "action": "fall",
+     "sfx": "slide_down",
+     "react": {
+      "max": "shocked",
+      "leo": "shocked"
+     }
+    },
+    {
+     "who": "dad",
+     "text": "My remote! I looked for this for a month!",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close",
+     "insert": {
+      "prop": "remote",
+      "text": ""
+     }
+    },
+    {
+     "who": "dad",
+     "text": "And my lucky trophy from the bowling league!",
+     "emotion": "happy",
+     "pose": "up",
+     "shot": "close",
+     "insert": {
+      "prop": "trophy",
+      "text": "#1 DAD"
+     }
+    },
+    {
+     "who": "max",
+     "text": "No shortcuts, Mom?",
+     "emotion": "smug",
+     "pose": "hips",
+     "shot": "close",
+     "zoom": true,
+     "beat": 0.9,
+     "beat_look": "mom"
+    },
+    {
+     "who": "mom",
+     "text": "Okay. Fine. I learned it from my mother.",
+     "emotion": "sad",
+     "pose": "facepalm",
+     "shot": "close"
+    }
+   ]
+  },
+  {
+   "bg": "living_room",
+   "night": false,
+   "cast": [
+    "mom",
+    "dad",
+    "max",
+    "leo",
+    "biscuit"
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "So Grandma taught you the closet trick?",
+     "emotion": "shocked",
+     "pose": "point",
+     "shot": "two"
+    },
+    {
+     "who": "mom",
+     "text": "Grandma invented the closet trick.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Wait. When she comes, she checks every closet.",
+     "emotion": "shocked",
+     "pose": "headgrab",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "Every. Single. Closet.",
+     "emotion": "shocked",
+     "pose": "up",
+     "shot": "close",
+     "action": "shake"
+    },
+    {
+     "who": "max",
+     "text": "So we need a place she never looks.",
+     "emotion": "neutral",
+     "pose": "idle",
+     "shot": "close"
+    },
+    {
+     "who": "leo",
+     "text": "Dad's garage! Nobody goes in there on purpose.",
+     "emotion": "happy",
+     "pose": "wave",
+     "shot": "close"
+    },
+    {
+     "who": "dad",
+     "text": "Hey! My garage is a very organized place.",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close"
+    },
+    {
+     "who": "biscuit",
+     "text": "Woof.",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close",
+     "gag": {
+      "who": "biscuit",
+      "prop": "sock"
+     },
+     "beat": 0.7,
+     "beat_look": "dad"
+    },
+    {
+     "who": "max",
+     "text": "Everybody grab a bag. Garage. Go.",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "close",
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "bg": "living_room",
+   "night": false,
+   "cast": [
+    "mom",
+    "dad",
+    "max",
+    "leo"
+   ],
+   "lines": [
+    {
+     "who": "mom",
+     "text": "It's Grandma.",
+     "emotion": "shocked",
+     "pose": "idle",
+     "shot": "two",
+     "hold": {
+      "prop": "phone",
+      "text": "GRANDMA"
+     },
+     "sfx": "ding"
+    },
+    {
+     "who": "mom",
+     "text": "Hiii, Mom! The house? Oh, it's spotless!",
+     "emotion": "happy",
+     "pose": "idle",
+     "shot": "close",
+     "hold": {
+      "prop": "phone",
+      "text": "GRANDMA"
+     }
+    },
+    {
+     "who": "mom",
+     "text": "The kids? Angels. Total angels. Love you, bye!",
+     "emotion": "happy",
+     "pose": "wave",
+     "shot": "close"
+    },
+    {
+     "who": "mom",
+     "text": "She's early. She's here in ten minutes. Everybody move!",
+     "emotion": "angry",
+     "pose": "point",
+     "shot": "close",
+     "zoom": true,
+     "action": "shake"
+    },
+    {
+     "who": "dad",
+     "text": "What do we put in the garage first?",
+     "emotion": "shocked",
+     "pose": "shrug",
+     "shot": "close"
+    },
+    {
+     "who": "max",
+     "text": "You, Dad. You're the biggest mess in the house.",
+     "emotion": "smug",
+     "pose": "point",
+     "shot": "close",
+     "beat": 0.9,
+     "beat_look": "dad",
+     "sfx": "rimshot"
+    }
+   ]
+  }
+ ],
+ "recipe": {
+  "engine": "chat",
+  "tropes": [
+   "Max 'cleans' his room by shoving everything under the bed or in the closet",
+   "Mom cleans the whole house in a panic because guests are coming",
+   "Mom's phone voice is suddenly super sweet, then switches back instantly"
+  ],
+  "technique": "CALLBACK: 'no shortcuts' comes back as the punchline",
+  "hook": "COUNTDOWN: Grandma lands in one hour",
+  "ending": "THE QUIET ONE: Mom invented the trick (and Grandma before her)"
+ },
+ "thumbnail_text": "4 MINUTES?!",
+ "thumbnails": [
+  {
+   "layout": "face_left",
+   "hero": "max",
+   "hero_expr": "smug",
+   "prop": "clock",
+   "prop_text": "4:00",
+   "text": "4 MINUTES?!",
+   "color": "blue",
+   "bg": "bedroom"
+  },
+  {
+   "layout": "duel",
+   "hero": "mom",
+   "hero_expr": "shocked",
+   "side": "max",
+   "side_expr": "smug",
+   "prop": "sock",
+   "prop_text": null,
+   "text": "NO SHORTCUTS",
+   "color": "purple",
+   "bg": "bedroom"
+  },
+  {
+   "layout": "face_right",
+   "hero": "dad",
+   "hero_expr": "shocked",
+   "side": "mom",
+   "side_expr": "shocked",
+   "prop": "remote",
+   "prop_text": null,
+   "text": "DON'T OPEN IT",
+   "color": "orange",
+   "bg": "living_room"
+  }
+ ],
+ "youtube": {
+  "title": "Max Cleaned His Room in Four Minutes",
+  "alt_titles": [
+   "Mom Said There Are No Shortcuts",
+   "Don't Open the Hall Closet"
+  ],
+  "description": "Grandma lands in one hour. Mom says a clean room takes all afternoon. Max does it in four minutes.\n\nSo who taught him the trick? Let's just say nobody should open the hall closet.\n\nIs there a closet like this in your house? Tell us in the comments.\n\n#cartoon #comedy #family",
+  "tags": [
+   "clean your room",
+   "kids cleaning room",
+   "hiding mess in closet",
+   "family cartoon",
+   "funny cartoon",
+   "animated comedy",
+   "mom vs kids",
+   "grandma is coming",
+   "moms be like",
+   "cartoon for adults",
+   "clean comedy",
+   "max attacks"
+  ]
+ }
+}
